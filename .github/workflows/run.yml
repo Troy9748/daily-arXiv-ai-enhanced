@@ -138,8 +138,10 @@ jobs:
                     break
                 fi
                 if [ "$attempt" -eq 3 ]; then
-                    echo "❌ arXiv 连续 3 次未发布目标日期公告 / arXiv did not publish the target announcement after 3 attempts"
-                    exit 1
+                    echo "⚠️ 日期公告页仍未刷新，改用官方提交窗口 / Dated page is still stale; using the official submission window"
+                    python scripts/fetch_arxiv_by_date.py "$today" --force
+                    python scripts/validate_daily_data.py "data/${today}.jsonl"
+                    break
                 fi
                 delay=$((attempt * 300))
                 echo "⚠️ 公告尚未刷新，${delay} 秒后重试 / Announcement not refreshed; retrying in ${delay}s"

@@ -2,10 +2,11 @@
 
 # Table of Contents
 
-- [astro-ph.GA](#astro-ph.GA) [Total: 58]
-- [astro-ph.CO](#astro-ph.CO) [Total: 39]
+- [astro-ph.GA](#astro-ph.GA) [Total: 57]
 - [astro-ph.HE](#astro-ph.HE) [Total: 1]
+- [gr-qc](#gr-qc) [Total: 1]
 - [astro-ph.IM](#astro-ph.IM) [Total: 2]
+- [astro-ph.CO](#astro-ph.CO) [Total: 39]
 
 
 <div id='astro-ph.GA'></div>
@@ -4221,81 +4222,319 @@ Key Figures:
 </details>
 
 
-### [58] [The PAU Survey: Dissecting strong-lensing systems with narrow-band photometric redshifts](https://arxiv.org/abs/2611.14229)
-*Shuaibo Geng,Pablo Renard,Qiuhan He,David Navarro-Gironés,Magherita Grespan,Agnieszka Pollo,Enrique Gaztañaga,Marek Biesiada,Ricard Casas,Juan García-Bellido,Pau Tallada-Crespí,Jieci Wang*
+<div id='astro-ph.HE'></div>
 
-Main category: astro-ph.GA
+# astro-ph.HE [[Back]](#toc)
 
-Recommendation: ★★★★★ (92/100) - 该文直接研究强引力透镜系统的成分红移恢复，属于强透镜核心方法学工作，与用户主攻的星系-星系强透镜高度契合；方法上涉及透镜模型引导的测光与成分分离，作者Qiuhan He为强透镜建模领域活跃学者。虽非高红移星系动力学或多相气体主题，但强透镜方法学优先级高，故给高分。
+### [58] [Probing the X-Ray Structure of the $z = 2.38$ Strongly Lensed Quasar J1721+8842, the First Einstein Zig-Zag Lens, Down to $140\ \mathrm{pc}$](https://arxiv.org/abs/2611.31386)
+*Charlotte A. Eades,Júlia M. Sisk-Reynés,Daniel A. Schwartz,Anna Barnacka*
 
-TL;DR: 本文利用透镜模型引导的测光方法，结合PAU Survey窄带与宽带数据，成功在8个已知强透镜系统中分离并恢复透镜星系与背景源星系的红移。
+Main category: astro-ph.HE
+
+Recommendation: ★★★★★ (92/100) - 该文是强引力透镜研究，针对z=2.38六重透镜类星体J1721+8842（首个爱因斯坦之字形透镜），用六个像建模透镜质量分布并结合Chandra射线追踪定位X射线结构，属于用户核心的强引力透镜方向，且涉及高红移（宇宙正午）天体，与画像高度契合；但科学目标偏AGN X射线结构与喷流/双AGN探测，而非用户更侧重的星系动力学、多相气体或暗物质子晕，方法上以点源透镜建模为主，故未给满分。
+
+TL;DR: 该论文利用强引力透镜放大效应，将Chandra对z=2.38六重透镜类星体J1721+8842的X射线观测与透镜模型结合，在亚千秒差距尺度上约束其X射线结构，未发现kpc级喷流、外流或双AGN的证据。
 
 
 <details>
   <summary>Details</summary>
-Motivation: Euclid等宽视场巡天将发现大量强透镜候选体，但科学利用需要同时知道透镜星系与被透镜源星系的红移。源星系红移尤其困难，因为暗弱弧线被前景光所污染和混合。
+Motivation: 亚千秒差距尺度的AGN X射线结构（外流、喷流、双AGN）对理解AGN演化及其对宿主星系的影响至关重要。但Chandra在宇宙学距离上角分辨率不足（0.5″），z>0.1时需毫角秒分辨率才能分辨sub-kpc尺度，因此需要借助强引力透镜的空间放大效应。
 
-Method: 在8个已知强透镜上测试"透镜模型引导的测光"：用宽带模型定义各成分区域，采用点反射（对称）减除降低前景污染，并结合PAU Survey窄带与五个HSC或CFHT宽带；用BCNz在不施加预期红移顺序约束的情况下分别估计透镜和源的红移分布。
+Method: 以z=2.38的六重透镜类星体J1721+8842为对象，用五个Gaia DR3像（A–E）和一个HST像（F）建模透镜质量分布，毫角秒精度重现Gaia像位置；再将Chandra archival观测的射线追踪模拟与透镜模型位置预测结合，采用双最大似然分析定位X射线质心相对于光学发射的位置。
 
-Result: 全部8个透镜红移峰与光谱一致，|δz|≤0.014；4个源红移峰（均为z_s^spec≤1.23）在|δz|≤0.025内一致。对称减除将源红移|δz|中位数从0.336降至0.071。在|δz|<0.05阈值下，窄带+宽带给出8个透镜和4个源匹配，而仅用宽带的EAZY只有3个和2个。
+Result: X射线质心被约束在0.017″×0.004″（139×30 pc）的椭圆内，距光学源位置仅0.005″（44 pc）；软/硬X射线与光学源在源平面重建中位置重合（1σ置信度）。未发现投影间距超过140 pc的kpc级X射线喷流、外流或双AGN。
 
-Conclusion: 结果证明了在混合系统中分成分恢复红移的可行性，支持在形态和颜色之外加入基于红移的透镜候选体评估；更大规模窄带巡天（如J-PAS）有望推广该方法，但仍需不确定性标定与盲测候选体检验。
+Conclusion: 该方法在宇宙学距离上将Chandra的有效角分辨率提升约30倍，使得在"宇宙正午"时期研究亚千秒差距AGN X射线结构成为可能。
 
-Abstract: Wide-field imaging surveys such as Euclid will identify large samples of strong-lens candidates, whose scientific use requires redshifts for both deflectors and lensed sources. Source redshifts are challenging because faint arcs are blended with foreground light. We test lens-model-informed photometry on eight known strong lenses, using broad-band models to define component regions, point-reflection subtraction to reduce contamination, and PAU Survey narrow bands combined with five HSC or CFHT broad bands. BCNz estimates separate lens and source redshift distributions without imposing their expected ordering. All eight lens redshift peaks agree with spectroscopy within $|δ_z|\leq0.014$, where $δ_z=(z_b-z_{\rm spec})/(1+z_{\rm spec})$. Four source peaks, all at $z_{\rm s}^{\rm spec}\leq1.23$, agree within $|δ_z|\leq0.025$. Symmetric subtraction reduces the median source $|δ_z|$ from 0.336 to 0.071. At $|δ_z|<0.05$, narrow- plus broad-band photometry yields eight lens and four source matches, versus three and two using EAZY with broad bands alone. These results demonstrate component redshift recovery in blended systems and support redshift-based lens-candidate assessment alongside morphology and colour. Larger narrow-band surveys, including J-PAS, could extend this approach, pending uncertainty calibration and blind candidate tests.
+Abstract: Sub-kiloparsec X-ray structures in active galactic nuclei (AGN), including outflows, jets, and dual AGN, provide key insights into their evolution and influence on host galaxies. In the local universe, Chandra X-ray Observatory's state-of-the-art $0.5''$ angular resolution has resolved these structures, but at $z > 0.1$, milliarcsecond resolution is required to spatially resolve sub-kpc scales. We leverage the spatial amplification by strong gravitational lensing to investigate the X-ray structure of J1721+8842, a $z=2.38$ quasar lensed into six images. To reconstruct the optical emission position, we model the lensing mass distribution using the six quasar images, five detected by Gaia Data Release 3 (A-E) and one by HST (F). Our model reproduces the five Gaia image positions to milliarcsecond precision. To locate the X-ray emission relative to the optical, we combine ray-trace simulations of archival Chandra observations with the lens model image position predictions using a double maximum-likelihood analysis. We constrain the X-ray centroid within a $0.017''\times0.004''\ (139\times30\ \mathrm{pc})$ ellipse centered $0.005''\ (44\ \mathrm{pc})$ away from the optical source position. Source-plane reconstructions of the soft-X-ray and hard-X-ray to optical sources demonstrate these emission regions are cospatial, allowing the optical source at $1σ$ confidence. These results indicate no evidence for kpc-scale X-ray jets, outflows, or dual AGN with projected separations exceeding $140\ \mathrm{pc}$. This method improves Chandra's effective angular resolution by a factor of 30 at cosmological distances, enabling studies of sub-kpc AGN X-ray structure at cosmic noon.
 
 Abstract Translation:
-诸如Euclid之类的宽场成像巡天将识别出大量强透镜候选体，其科学应用需要偏转体和透镜化源的红移。源红移具有挑战性，因为暗弱的弧与前景光混合。我们在八个已知强透镜上测试了透镜模型辅助的测光，使用宽带模型定义成分区域，使用点反射减法减少污染，并将PAU巡天窄带与五个HSC或CFHT宽带结合。BCNz估计分离的透镜和源红移分布，而不强加其预期顺序。所有八个透镜红移峰与光谱一致，在$|\delta_z|\leq0.014$内，其中$\delta_z=(z_b-z_{\rm spec})/(1+z_{\rm spec})$。四个源峰，均在$z_{\rm s}^{\rm spec}\leq1.23$，在$|\delta_z|\leq0.025$内一致。对称减法将源$|\delta_z|$中位数从0.336降低到0.071。在$|\delta_z|<0.05$处，窄带加宽带测光产生八个透镜和四个源匹配，而仅使用宽带的EAZY为三个和两个。这些结果证明了混合系统中成分红移的恢复，并支持基于红移的透镜候选体评估与形态和颜色并列。更大规模的窄带巡天，包括J-PAS，可以扩展这种方法，尚待不确定性校准和盲候选体测试。
+活动星系核（AGN）中亚千秒差距尺度的X射线结构，包括外流、喷流和双AGN，为了解其演化及对宿主星系的影响提供了关键信息。在本地宇宙中，钱德拉X射线天文台最先进的$0.5''$角分辨率已能分辨这些结构，但在$z > 0.1$时，需要毫角秒分辨率才能空间分辨亚千秒差距尺度。我们利用强引力透镜的空间放大效应来研究J1721+8842的X射线结构，这是一个$z=2.38$、被透镜成六个像的类星体。为了重建光学发射位置，我们使用六个类星体像（其中五个由Gaia Data Release 3探测到（A-E），一个由HST探测到（F））对透镜质量分布进行建模。我们的模型以毫角秒精度再现了五个Gaia像的位置。为了确定X射线发射相对于光学发射的位置，我们将档案钱德拉观测的射线追踪模拟与透镜模型像位置预测相结合，使用双最大似然分析。我们将X射线质心限制在一个$0.017''\times0.004''\ (139\times30\ \mathrm{pc})$的椭圆内，该椭圆中心距离光学源位置$0.005''\ (44\ \mathrm{pc})$。软X射线和硬X射线到光学源的源平面重建表明这些发射区域是共位的，在$1σ$置信度下允许光学源。这些结果表明没有证据表明存在投影分离超过$140\ \mathrm{pc}$的千秒差距尺度X射线喷流、外流或双AGN。该方法在宇宙学距离上将钱德拉的有效角分辨率提高了30倍，使得在宇宙正午时期研究亚千秒差距AGN X射线结构成为可能。
 
 Conclusion Translation:
-结果证明了在混合系统中分成分恢复红移的可行性，支持在形态和颜色之外加入基于红移的透镜候选体评估；更大规模窄带巡天（如J-PAS）有望推广该方法，但仍需不确定性标定与盲测候选体检验。
+基于现有摘要：该方法在宇宙学距离上将Chandra的有效角分辨率提升约30倍，使得在“宇宙正午”时期研究亚千秒差距AGN X射线结构成为可能。
 
 Key Figures:
 
 #### Figure 1
-表1：用于窄带分析的强透镜系统。光谱透镜和源红移保留原始参考文献中报告的精度。1 1 1 注。RA和Dec以度为单位给出。NB完备度是40个可用PAUS窄带中的数量。HSC和CFHT列指示是否有可用的宽带成像产品用于分析。破折号表示不可用的值。测光分析指示系统是否包含在本工作中呈现的成分测光和photo-\(z\)结果中：八个分析系统为Yes，其余六个为No。
+![Figure 1](https://arxiv.org/html/2611.31386v1/rgb_cutout_gaiapoints.png)
 
-<small>Table 1: Strong-lens systems considered for the narrow-band analysis. The spectroscopic lens and source redshifts retain the precision reported in the original references. 1 1 1 Notes. RA and Dec are given in degrees. NB completeness is the number of available PAUS narrow bands out of 40. The HSC and CFHT columns indicate whether usable broad-band imaging products are available for the analysis. A dash denotes an unavailable value. Photometric analysis indicates whether a system is included in the component photometry and photo- \(z\) results presented in this work: Yes for the eight analysed systems and No for the remaining six.</small>
+图1：J1721的HST合成图像，显示了F160W（红）、F475X（蓝）和F814W（绿）滤光片。红色十字对应于透镜类星体像，其天体测量位置由Gaia DR3报告（像A–E），像F由HST报告。两条红色弧是$z=1.885$偏转体被$z=0.184$偏转体透镜成像的结果，如正文（第II节）所述。白色虚线箭头显示了图2观察系统的方向。
 
-#### Figure 1
-![Figure 1](https://arxiv.org/html/2611.14229v1/figures/photo_flow_en.png)
-
-图1：本工作开发的强透镜测光红移估计流程的工作流。宽带透镜建模提供源检测图像和参考几何。右侧块展示了连续的区域选择步骤，其中源候选体通过质量切割和排序进行生长、清理和评估。透镜区域使用MGE等照度线定义，随后精炼以保持对称性。所得区域用于观测图像上的成分测光，如左下块所示。最后，提取的透镜和源测光分别用BCNz处理，以估计各自的红移概率分布。
-
-<small>Figure 1: Workflow of the strong-lensing photometric-redshift estimation pipeline developed in this work. Broad-band lens modelling provides the source-detection image and reference geometry. The right-hand block illustrates the successive region-selection steps, in which source candidates are grown, cleaned, and evaluated through quality cuts and ranking. The lens region is defined using an MGE isophote and subsequently refined to preserve symmetry. The resulting regions are used for component photometry on the observed images, as shown in the lower-left block. Finally, the extracted lens and source photometry is separately processed with BCNz to estimate their respective redshift probability distributions.</small>
+<small>Figure 1 : Composite HST image of J1721 showing the F160W (red), F475X (blue), and F814W (green) filters. The red crosses correspond to the lensed quasar images with the astrometric positions reported by Gaia DR3 (images A – E), and HST for image F. The two red arcs are lensed images of the \(z=1.885\) deflector by the \(z=0.184\) deflector, as described in the text (Section II ). The white dashed arrows show the direction Figure 2 looks across the system.</small>
 
 #### Figure 2
-图2：SDSSJ0912 \(+\) 0029和J0225 \(-\) 0454的结果。每个参考图像 stamp 跨度为\(9\times 9\)角秒，并显示源（实线青色）、透镜（黄色）和反射背景（虚线青色）区域。每个系统有三行：上方为区域图像和透镜/源\(p(z)\)，中间为透镜/源通量，下方为对齐的标准化残差\(r_{b}=(F_{b}-F_{b}^{model})/\sigma_{b}\)。玫瑰色和绿色高斯符号显示窄带和宽带通量，延伸到\(\pm 3\sigma\)，中心有\(\pm 1\sigma\)条。它们固定的水平宽度区分波段类别。空心菱形显示边缘化红移峰处的模型通量，包括拟合的NB/BB比例。按波长顺序的虚线连接是波段积分模型值之间的视觉引导。残差带标记\(\pm 1\sigma\)，阴影后验区域表示中心68%区间。相同的布局和单位将适用于图3和附录A。
+表1：J1721在光学波段观测到的像位置。这些位置及其不确定性被用作本工作推断的透镜模型的约束。赤经和赤纬的偏移量以像A为基准计算，如Sisk-Reynés等人[62]所述，其中赤经偏移量乘以cos(Decl.)。像A的ICRS坐标为$260.4541941^{\circ},\ 88.70621466^{\circ}$。
 
-<small>Figure 2: Results for SDSSJ0912 \(+\) 0029 and J0225 \(-\) 0454. Each reference-image stamp spans \(9\times 9\) arcsec and shows source (solid cyan), lens (yellow), and reflected-background (dashed cyan) regions. Each system has three rows: the region image and lens/source \(p(z)\) above, lens/source fluxes in the middle, and their aligned standardised residuals \(r_{b}=(F_{b}-F_{b}^{model})/\sigma_{b}\) below. Rose and green Gaussian symbols show narrow- and broad-band fluxes, extending to \(\pm 3\sigma\) with central \(\pm 1\sigma\) bars. Their fixed horizontal widths distinguish band classes. Open diamonds show model fluxes at the marginalised redshift peak, including the fitted NB/BB scale. Dashed connections in wavelength order are visual guides between band-integrated model values. The residual band marks \(\pm 1\sigma\) , while shaded posterior regions indicate the central 68% interval. The same layout and units will apply to Fig. 3 and Appendix A .</small>
+<small>Table 1 : Image positions of J1721 observed in the optical band. These positions and their uncertainties are used as constraints for the lens model inferred in this work. The shifts in RA and Decl. are calculated from image A as in Sisk-Reynés et al. [62] , where the shifts in RA are multiplied by cos(Decl.). The ICRS coordinates of image A are \(260.4541941^{\circ},\ 88.70621466^{\circ}\) .</small>
 
 #### Figure 3
-图3：J0226 \(-\) 0420和SDSSJ1416 \(+\) 5136的结果，使用与图2相同的三行布局、高斯通量符号、虚线模型连接和残差显示。
+表2：J1721的档案Chandra观测。仅ObsID 23827和26415用于第V节所述的天体测量分析。
 
-<small>Figure 3: Results for J0226 \(-\) 0420 and SDSSJ1416 \(+\) 5136, using the same three-row layout, Gaussian flux symbols,s dashed model connections, and residual display of Fig. 2 .</small>
+<small>Table 2 : Archival Chandra observations of J1721. Only ObsIDs 23827 and 26415 are used for the astrometric analysis described in Section V .</small>
 
-#### Figure 5
-表2：八系统红移摘要。L和S表示透镜和源。NB/BB计数是BCNz使用的最终波段。质量代码结合峰值一致性（A：\(|\delta_{z}| 6 ）。
+#### Figure 2
+图2：本工作假设的透镜模型配置的侧视图（沿图1中白色虚线箭头方向）。灰色圆圈代表两个偏转体，黑点代表源类星体，蓝色圆圈代表虚像，红色圆圈代表六个透镜像。蓝色点划线对应于在远处偏转体处创建的虚像，而黑色实线展示了光通过系统的路径。黑色虚线追踪到六个透镜像被观测到的位置。距离和角度未按比例绘制。
 
-<small>Table 2: Eight-system redshift summary. L and S denote lens and source. NB/BB counts are the final bands used by BCNz. Quality codes combine peak agreement (A: \(|\delta_{z}| 6 ).</small>
+<small>Figure 2 : Edge-on view (in the direction of the white dashed arrows in Figure 1 ) of the lens model configuration assumed in this work. The gray circles represent the two deflectors, the black dot represents the source quasar, the blue circles represent the virtual images, and the red circles represent the six lensed images. The blue dot-dash lines correspond to the virtual images created at the distant deflector, while the solid black lines demonstrate the path light is taking through the system. The dashed black lines trace to where the six lensed images are observed. The distances and angles are not to scale.</small>
+
+#### Figure 3
+![Figure 3](https://arxiv.org/html/2611.31386v1/full_lens_model.png)
+
+图3：本工作推断的透镜模型的源平面和像平面重建。左上：$z=0.184$偏转体的重建，其中像平面显示了观测到的（橙色）和模型预测的（蓝色）透镜像位置。对于Gaia探测到的五个透镜像，蓝色和橙色十字重叠，而天体测量不确定性太小而无法分辨。A-E的模型图像在这些不确定性范围内重现。像A-D映射到内焦散线内的源位置（绿色星号），而像E和F映射到另一个源位置。右下：$z=1.885$偏转体的重建，显示了来自先前模型的两个虚像（绿色星号）如何映射到类星体平面以提供光学源位置。
+
+<small>Figure 3 : Source-plane and image-plane reconstructions for the lens model inferred in this work. Upper left: reconstructions for the \(z=0.184\) deflector, where the image plane shows the observed (orange) and model-predicted (blue) lensed image positions. The blue and orange crosses overlap for the five lensed images detected by Gaia , while the astrometric uncertainties are too small to appreciate. The model images for A-E are reproduced within these uncertainties. Images A-D map to the source position (green star) inside the inner caustic, while images E and F map to the other source position. Lower right: reconstructions for the \(z=1.885\) deflector, showing how the two virtual images (green stars) from the previous model map into the quasar plane to provide the optical source position.</small>
+
+#### Figure 6
+表3：近处偏转体（D1）、远处偏转体（D2）、四重透镜虚像（V1）、双重透镜虚像（V2）以及透镜模型返回的源类星体的最佳拟合参数。$\theta_{E}$由Gravlens中的质量参数$b^{\prime}$通过关系$\theta_{E}=b^{\prime}\sqrt{1-e}$计算得出。误差棒来自第IV.1节讨论的MCMC分析。$\Delta{R.A.}$和$\Delta{Decl.}$是从$z=0.184$像平面中像A的位置测量的，该位置设为(0,0)。PA ϵ和PA γ从北向东测量。
+
+<small>Table 3: Best-fit parameters for the nearby deflector (D1), distant deflector (D2), quadruply lensed virtual image (V1), doubly lensed virtual image (V2), and the source quasar returned from the lens model. \(\theta_{E}\) is calculated from the mass parameter \(b^{\prime}\) in Gravlens with the relationship \(\theta_{E}=b^{\prime}\sqrt{1-e}\) . The error bars come from the MCMC analysis as discussed in Section IV.1 . \(\Delta{R.A.}\) and \(\Delta{Decl.}\) are measured from the position of image A in the \(z=0.184\) image plane, which is set to (0,0). PA ϵ and PA γ are measured east of north.</small>
 
 #### Figure 4
-![Figure 4](https://arxiv.org/html/2611.14229v1/figures/all_eight_summary.png)
+![Figure 4](https://arxiv.org/html/2611.31386v1/xray_obs_and_sim.png)
 
-图4：所有八个已知透镜，包括四个大的源峰差异。点标记红移峰，而水平段给出相对于光谱值表示的中心68%区间。段不必以峰为中心。圆圈和叉分别区分\(|\delta_{z}|<0.05\)和\(\geq 0.05\)。两个面板使用不同的水平尺度以显示小的透镜偏移和大的源不确定性。
+图4：左：J1721的$0.5-7\ {keV}$ Chandra观测（ObsID 26415），以$0\farcs 25$像素分箱。用于提取第III.2节所述光谱的区域由黑色圆圈显示。右：将ObsID 26415的1000次合并模拟放置在Gaia和HST给出的位置上的结果。当且仅当光学源和X射线源重合时，这种模拟X射线图像的配置将与观测到的X射线图像（左）相同。黑色圆圈对应于与左图相同的区域。区域与模拟图像位置之间的系统偏移是由于Chandra绝对指向的误差（本例中为$0\farcs 4$）。为了解决这一偏移，我们通过第一次ML分析将观测数据相对于预测数据在ICRS坐标中配准到约15 mas的精度，对每个假定源位置如第V节步骤(iv)所述。
 
-<small>Figure 4: All eight known lenses, including the four large source-peak discrepancies. Points mark redshift peaks, while horizontal segments give the central 68% interval expressed relative to the spectroscopic value. Segments need not be centred on the peak. Circles and crosses distinguish \(|\delta_{z}|<0.05\) and \(\geq 0.05\) , respectively. The two panels use different horizontal scales to show the small lens offsets and large source uncertainties.</small>
+<small>Figure 4 : Left: \(0.5-7\ {keV}\) Chandra observation (ObsID 26415) of J1721 binned in \(0\farcs 25\) pixels. The regions used to extract the spectra described in Section III.2 are shown by the black circles. Right: The result of 1 000 merged simulations of ObsID 26415 placed at the positions given by Gaia and HST . This configuration of simulated X-ray images would be the same as the observed X-ray image (left) if and only if the optical and X-ray sources are coincident. The black circles correspond to the same regions as the left plot. The systematic offset between the regions and the simulated image positions is due to the error in Chandra’s absolute pointing ( \(0\farcs 4\) in this case). To resolve this offset we register the observed data relative to the predicted data in ICRS coordinates to a precision of about 15 mas by the first ML analysis for each putative source position as detailed in step (iv) in Section V .</small>
 
-#### Figure 7
-表3：来自生产PAUS NB+BB拟合、无对称背景减法的PAUS NB+BB对照以及两个仅宽带对照的红移峰，均使用相同的区域几何。 “无减法”列给出BCNz从源区域测量的PAUS NB+BB通量推断的源测光红移峰，未进行点反射前景光减法，而局部天空背景仍被去除。匕首标记\(|\delta_{z}|\geq 0.05\)，最后一行计数\(|\delta_{z}| 2 。
+#### Figure 4
+表4：ObsID 26415和23827中X射线图像的流量和光子指数。显示了宽带（$0.5-7\ {keV}$）、硬带（$2-7\ {keV}$）和软带（$0.5-2\ {keV}$）流量。$\Gamma_{X}$的不确定性为$1\sigma$置信水平，流量不确定性取自$\sqrt{N}$（其中$N$为X射线计数数）。ObsID 26415和提取区域如图4所示。
 
-<small>Table 3: Redshift peaks from the production PAUS NB+BB fit, the PAUS NB+BB control without symmetric-background subtraction, and the two broad-band-only controls, all using the same region geometry. The “No subtraction” column gives the source photometric-redshift peak inferred by BCNz from PAUS NB+BB fluxes measured in the source region without point-reflected foreground-light subtraction, while the local sky background is still removed. Daggers mark \(|\delta_{z}|\geq 0.05\) and the final row counts \(|\delta_{z}| 2 .</small>
+<small>Table 4 : Fluxes and photon indices of the X-ray images in ObsIDs 26415 and 23827. The broadband ( \(0.5-7\ {keV}\) ), hard band ( \(2-7\ {keV}\) ), and soft band ( \(0.5-2\ {keV}\) ) fluxes are shown. The uncertainties in \(\Gamma_{X}\) are the \(1\sigma\) confidence level, and the flux uncertainties are taken from \(\sqrt{N}\) (where \(N\) is the number of X-ray counts). ObsID 26415 and the extraction regions are shown in Figure 4 .</small>
+
+</details>
+
+
+<div id='gr-qc'></div>
+
+# gr-qc [[Back]](#toc)
+
+### [59] [Joint Inference of Strongly Lensed Gravitational Waves and Electromagnetic Strong-Lensing Systems](https://arxiv.org/abs/2611.35893)
+*Qiyuan Yang,Hui Li,Xiaoyue Cao,Rui Li,Xilong Fan*
+
+Main category: gr-qc
+
+Recommendation: ★★★★★ (92/100) - 论文聚焦强引力透镜系统，联合引力波与电磁强透镜建模，直接涉及强透镜成像建模、放大率、爱因斯坦半径、质光偏移等核心透镜参数，与用户强引力透镜（尤其星系-星系强透镜）主兴趣高度契合；但研究对象为透镜化双黑洞引力波而非高红移星系动力学/多相气体，方法为贝叶斯后验重加权而非星系透镜建模本身，故未达最高档。
+
+TL;DR: 提出双向后验重加权贝叶斯框架，联合引力波与电磁强透镜信息，无需重拟合成像数据，显著收窄源参数与透镜参数的不确定度。
+
+
+<details>
+  <summary>Details</summary>
+Motivation: 强透镜引力波及其电磁强透镜系统可对引力波源与前景透镜提供互补约束，但两类数据通常分别分析、缺乏高效联合推断手段。
+
+Method: 构建贝叶斯双向后验重加权框架，将对电磁成像数据的拟合结果与引力波参数估计相互重加权；基于哈勃空间望远镜观测的10个强透镜系统，模拟成对的透镜化双黑洞信号，并利用电磁导出的源信息联合估计参数；同时考察引力波时间延迟约束及时间延迟建模不确定性的影响。
+
+Result: 引入电磁透镜模型后验后，两幅图像放大率的90%可信区间宽度最多分别收窄95.3%和68.0%，视角最多收窄52.2%；反向地，引力波放大率测量使归一化源-透镜偏移与质光质心偏移的区间宽度最多分别降低62.3%和54.0%，爱因斯坦半径、椭率幅度、外剪切幅度最多分别降低10.8%、40.5%、21.5%。引力波时间延迟可提供额外约束，但直接重加权导致严重权重集中，引入时间延迟建模不确定性可缓解该问题但约束变弱。
+
+Conclusion: 联合引力波-电磁分析在约束引力波源性质、源-透镜几何以及前景透镜质光分布相对对齐方面具有显著潜力。
+
+Abstract: Multimessenger observations of strongly lensed gravitational waves (GWs) and their associated electromagnetic (EM) strong-lensing systems provide complementary constraints on GW sources and foreground lenses. We develop a Bayesian framework for combining GW and EM information through two-way posterior reweighting without refitting the imaging data. Using ten strong-lensing systems observed by the Hubble Space Telescope, we simulate pairs of lensed binary-black-hole signals and jointly estimate their parameters using EM-derived source information. Across the ten systems, further incorporating EM lens-model posteriors through reweighting reduces the central 90\% credible-interval widths of the two image magnifications by up to 95.3\% and 68.0\%, respectively, and that of the viewing angle by up to 52.2\%. Conversely, GW magnification measurements yield maximum reductions of 62.3\% and 54.0\% in the interval widths of the normalized source--lens offset and mass--light centroid offset, respectively. The corresponding maximum reductions for the Einstein radius, ellipticity amplitude, and external-shear amplitude are 10.8\%, 40.5\%, and 21.5\%, respectively. GW time-delay measurements provide additional constraints, but direct reweighting causes severe weight concentration. Introducing time-delay modeling uncertainty reduces this concentration at the cost of weaker timing constraints. Our results demonstrate the potential of joint GW--EM analysis for constraining GW source properties, source--lens geometry, and the relative alignment of the mass and light distributions of foreground lenses.
+
+Abstract Translation:
+对强透镜引力波（GW）及其相关电磁（EM）强透镜系统的多信使观测为引力波源和前景透镜提供了互补约束。我们开发了一个贝叶斯框架，通过双向后验重加权结合引力波和电磁信息，而无需重新拟合成像数据。利用哈勃空间望远镜观测到的十个强透镜系统，我们模拟了成对的透镜化双黑洞信号，并使用电磁导出的源信息联合估计其参数。在十个系统中，通过重加权进一步纳入电磁透镜模型后验，将两幅图像放大率中心90\%可信区间宽度分别最多减少95.3\%和68.0\%，视角最多减少52.2\%。相反，引力波放大率测量使归一化源-透镜偏移和质量-光质心偏移的区间宽度分别最多减少62.3\%和54.0\%。爱因斯坦半径、椭率幅度和外剪切幅度的相应最大减少分别为10.8\%、40.5\%和21.5\%。引力波时间延迟测量提供了额外约束，但直接重加权会导致严重的权重集中。引入时间延迟建模不确定性可减少这种集中，但代价是时间约束变弱。我们的结果展示了联合引力波-电磁分析在约束引力波源性质、源-透镜几何以及前景透镜质量与光分布相对对齐方面的潜力。
+
+Conclusion Translation:
+联合引力波-电磁分析在约束引力波源性质、源-透镜几何以及前景透镜质光分布相对对齐方面具有显著潜力。（基于可用摘要）
+
+Key Figures:
+
+#### Figure 1
+![Figure 1](https://arxiv.org/html/2611.35893v1/plot_slacs_lenses.png)
+
+图1：经过数据约简程序后的十幅HST观测强透镜图像。假设每个系统包含一个模拟的BBH并合，引力波源的天空位置固定为对应HST强透镜系统的参考坐标（RA和DEC）。
+
+<small>Figure 1: The ten HST-observed strong lensing images after the data-reduction procedure. Each system is assumed to host a simulated BBH merger, with the sky location of the GW source fixed to the reference coordinates (RA and DEC) of the corresponding HST strong lensing system.</small>
+
+#### Figure 2
+表1：用于模拟的十个HST观测强透镜系统的性质。各列列出了系统名称、前景透镜星系的赤经（RA）和赤纬（DEC）、透镜红移（\(z_{l}\)）、源红移（\(z_{s}\)）、两幅图像的放大率（\(\mu_{0}\)和\(\mu_{1}\)）以及时间延迟（\(\Delta t\)）。RA和DEC以弧度给出。放大率和时间延迟由电磁透镜模型参数的后验分布导出，表中给出其中值，并用作透镜化引力波信号的注入参数。
+
+<small>Table 1: Properties of the ten HST-observed strong-lensing systems adopted for the simulations. The columns list the system name, right ascension (RA) and declination (DEC) of the foreground lens galaxy, lens redshift ( \(z_{l}\) ), source redshift ( \(z_{s}\) ), magnifications ( \(\mu_{0}\) and \(\mu_{1}\) ) and time delay ( \(\Delta t\) ) of two images. RA and DEC are given in radians. The magnifications and time delays are derived from the posterior distributions of the EM lens-model parameters, and their median values are presented in the table and used as the injection parameters for the lensed GW signals.</small>
+
+#### Figure 3
+表2：模拟引力波信号的参数。源框架分量质量、自旋参数、取向角、偏振角、并合相位以及第一幅图像的地心参考时间在所有十个系统中相同。第二幅图像的地心时间由\(t_{1}=t_{0}+\Delta t\)给出，其中\(\Delta t\)由电磁透镜建模导出。光度距离由源红移\(z_{s}\)计算，而天空位置近似为前景透镜星系的星表坐标（RA和DEC）。
+
+<small>Table 2: Parameters of the simulated gravitational-wave signals. The source-frame component masses, spin parameters, orientation angles, polarization angle, coalescence phase, and reference geocentric time of the first image are identical across all ten systems. The geocentric time of the second image is given by \(t_{1}=t_{0}+\Delta t\) , where \(\Delta t\) is derived from the EM lens modeling. The luminosity distance is calculated from the source redshift \(z_{s}\) , while the sky location is approximated by the catalog coordinates (RA and DEC) of the foreground lens galaxy.</small>
+
+#### Figure 4
+表3：用于两幅透镜化引力波图像联合参数估计的先验。自旋参数和偏振角固定为表2中给出的注入值，而天空位置和源红移使用相应的电磁信息固定。
+
+<small>Table 3: Priors adopted for the joint parameter estimation of the two lensed GW images. The spin parameters and polarization angle are fixed to their injection values given in Table 2 , while the sky location and source redshift are fixed using the corresponding EM information.</small>
+
+#### Figure 2
+![Figure 2](https://arxiv.org/html/2611.35893v1/PE_0039.png)
+
+图2：J0252+0039透镜系统两图像引力波参数估计得到的联合后验分布。采样参数为质量比\(q\)、探测器框架啁啾质量\(\mathcal{M}\)、视角\(\theta_{JN}\)、并合相位\(\phi_{c}\)、地心到达时间\((t_{0},t_{1})\)以及绝对放大率\((\mu_{0}^{GW},\mu_{1}^{GW})\)。对角面板显示边缘化的一维后验分布，而非对角面板显示包含\(90\%\)后验概率的相应二维后验轮廓。橙色线和标记表示注入值，蓝色虚线标记中心\(90\%\)可信区间。
+
+<small>Figure 2: Joint posterior distributions obtained from the two-image GW parameter estimation for the J0252+0039 lensing system. The sampled parameters are the mass ratio \(q\) , detector-frame chirp mass \(\mathcal{M}\) , viewing angle \(\theta_{JN}\) , coalescence phase \(\phi_{c}\) , geocentric arrival times \((t_{0},t_{1})\) , and absolute magnifications \((\mu_{0}^{GW},\mu_{1}^{GW})\) . The diagonal panels show the marginalized one-dimensional posterior distributions, while the off-diagonal panels show the corresponding two-dimensional posterior contours enclosing \(90\%\) of the posterior probability. The orange lines and markers indicate the injection values, and the dashed blue lines mark the central \(90\%\) credible intervals.</small>
+
+#### Figure 3
+![Figure 3](https://arxiv.org/html/2611.35893v1/0039_GW.png)
+
+图3：J0252+0039的示例性后验比较，显示质量比\(q\)、探测器框架啁啾质量\(\mathcal{M}\)（以太阳质量为单位）、视角\(\theta_{JN}\)（以弧度为单位）以及绝对放大率\((\mu_{0},\mu_{1})\)。橙色表示以固定外部信息\(\eta_{EM}\)为条件的引力波后验，绿色包含额外的电磁透镜模型信息。蓝色表示放大率面板中仅电磁约束。蓝色质量和视角分布是从引力波后验中抽取的显示替代物，而非电磁约束；它们与电磁放大率样本独立配对。涉及这些替代物的蓝色交叉面板没有推断意义，不代表电磁参数相关性。橙色和绿色轮廓显示了引力波相关性，电磁放大率信息通过该相关性影响视角约束。二维轮廓包含相应联合后验概率的\(90\%\)。垂直虚线标记\(90\%\)可信区间界限。
+
+<small>Figure 3: Illustrative posterior comparison for J0252+0039, showing the mass ratio \(q\) , detector-frame chirp mass \(\mathcal{M}\) (in solar masses), viewing angle \(\theta_{JN}\) (in radians), and absolute magnifications \((\mu_{0},\mu_{1})\) . Orange denotes the GW posterior conditioned on the fixed external information \(\eta_{EM}\) , and green includes the additional EM lens-model information. Blue represents EM-only constraints in the magnification panels. The blue mass and viewing-angle distributions are display substitutes drawn from the GW posterior, not EM constraints; they are independently paired with EM magnification samples. Blue cross-panels involving these substitutes have no inferential meaning and do not represent EM parameter correlations. The orange and green contours show the GW correlations through which EM magnification information affects the viewing-angle constraint. The two-dimensional contours enclose \(90\%\) of the corresponding joint posterior probability. Vertical dashed lines mark the \(90\%\) credible-interval limits.</small>
+
+#### Figure 4
+图4：从电磁透镜模型（蓝色）、条件两图像引力波分析（橙色）和电磁信息更新的引力波（绿色）推断的相对延迟\(\Delta t\)的示例性分布。横轴单位为秒。引力波和更新后的分布几乎重叠，且远窄于电磁预测，表明时间延迟约束由引力波数据主导。
+
+<small>Figure 4: Illustrative distributions of the relative delay \(\Delta t\) inferred from the EM lens model (blue), the conditional two-image GW analysis (orange), and the EM-informed GW update (green). The horizontal axis is in seconds. The GW and updated distributions nearly overlap and are much narrower than the EM prediction, indicating that the time-delay constraint is dominated by GW data.</small>
+
+#### Figure 8
+表4：十个强透镜系统中心90%可信区间宽度的减少。组合最优信噪比\(\rho_{c}\)定义于式（6）。\(\mathcal{R}^{(G)}\)列比较仅引力波和电磁重加权的引力波后验，而\(\mathcal{R}^{(E)}\)列使用仅放大率重加权比较仅电磁和引力波重加权的电磁后验。这里，\(y\)表示归一化源-透镜偏移，\(\Delta r\)表示透镜星系质量中心与光中心之间的总角偏移。所有减少量以百分比表示。
+
+<small>Table 4: Reduction in the central 90% credible-interval widths for the ten strong-lensing systems. The combined optimal SNR \(\rho_{c}\) is defined in Eq. ( 6 ). The \(\mathcal{R}^{(G)}\) columns compare the GW-only and EM-reweighted GW posteriors, while the \(\mathcal{R}^{(E)}\) columns compare the EM-only and GW-reweighted EM posteriors using magnification-only reweighting. Here, \(y\) denotes the normalized source–lens offset, and \(\Delta r\) denotes the total angular offset between the mass and light centers of the lens galaxy. All reductions are expressed as percentages.</small>
+
+</details>
+
+
+<div id='astro-ph.IM'></div>
+
+# astro-ph.IM [[Back]](#toc)
+
+### [60] [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363)
+*Xiaoyue Cao,Ran Li,Yunlong Yin,Rui Li,Liang Gao*
+
+Main category: astro-ph.IM
+
+Recommendation: ★★★★★ (96/100) - 该文直接面向星系-星系强透镜的自动化前向建模，使用椭圆幂律质量剖面、外部剪切与像素化源重建，并在Euclid Q1 A级透镜样本上完成巡天规模建模与子结构筛查，与用户核心方向（强引力透镜、Euclid、暗物质子结构）高度一致。
+
+TL;DR: 提出Lens-Orchestra，用多模态大语言模型智能体团队与多阶段强透镜前向建模耦合，实现从自然语言指令到自动化伽马星系强透镜物理建模的全流程，在185个Euclid Q1 A级候选体上无人工干预完成149次拟合，其中140个模型可用、126个达到噪声级残差的I级拟合。
+
+
+<details>
+  <summary>Details</summary>
+Motivation: 大规模巡天将发现约10^5个星系-星系强透镜，瓶颈从探测转向可靠物理建模；传统前向建模流程依赖逐例专家判断和手工调参（掩膜污染源、初始化先验、诊断非物理拟合、重配失败运行），难以扩展到巡天规模。
+
+Method: 将多模态LLM智能体团队与多阶段物理建模流程耦合：采用椭圆幂律质量剖面、外部剪切和像素化源重建；通过自然语言指令启动工作流，智能体自动完成掩膜、先验初始化、拟合诊断与失败重配；另设专用残差筛查智能体用于筛选低质量微扰体候选。对185个Euclid Q1 A级透镜候选体进行无人干预建模，并进行独立人工评估与分层贝叶斯推断。
+
+Result: 完成149次拟合，人工评估确认140个可用模型（含126个I级、残差达噪声水平），仅6.0%的完成拟合不可接受，36次中止运行均获认可；140个可用系统的有效爱因斯坦半径与官方Q1模型一致（中位偏差+0.12%，典型离散2.73%）；126个仅成像I级拟合的分层推断给出质量密度斜率均值2.002±0.009，本征散布0.074(+0.007/-0.006)；残差筛查智能体选出两个低质量微扰体候选用于参数化与自由形式子结构建模，虽均未确认，但展示了自动化筛选如何将计算密集的子结构分析聚焦到少数有希望系统。
+
+Conclusion: 将多模态智能体与显式前向建模耦合，可实现准确、巡天规模的强透镜分析，覆盖从宏观质量剖面到小尺度暗物质子结构的研究层次。
+
+Abstract: Ongoing and forthcoming wide-field surveys will discover $O(10^5)$ galaxy-galaxy strong lenses, shifting the main bottleneck from detection to reliable physical modeling. Conventional forward-modeling pipelines still rely on case-by-case expert judgment and manual tuning to mask contaminants, initialize priors, diagnose unphysical fits, and reconfigure failed runs. We present Lens-Orchestra, an automated workflow coupling a team of multimodal large language model agents to multi-stage physical modeling with elliptical power-law mass profiles, external shear, and pixelized source reconstructions. Launched via natural-language instructions, it modeled 185 Euclid Quick Data Release (Q1) grade-A lens candidates with published mass models without human intervention, completing 149 fits. Independent human evaluation confirmed 140 usable models, including 126 grade-I fits with noise-level residuals (with only 6.0% of completed fits unacceptable), and endorsed all 36 halted runs. Across the 140 usable systems, effective Einstein radii match released Q1 models (+0.12% median offset; 2.73% typical scatter), while hierarchical inference on the 126 grade-I imaging-only fits yields a mean mass-density slope of $2.002 \pm 0.009$ (intrinsic scatter $0.074^{+0.007}_{-0.006}$). A dedicated residual-screening agent also guided the selection of two candidate low-mass perturbers for parametric and free-form substructure modeling; although neither was confirmed, this end-to-end search illustrates how automated screening focuses computationally intensive substructure analyses on a few promising systems. Coupling multimodal agents to explicit forward modeling thus enables accurate, survey-scale lens analysis from macro mass profiles to small-scale dark matter structure.
+
+Abstract Translation:
+正在进行的和即将开展的宽视场巡天将发现 $O(10^5)$ 个星系-星系强透镜，使主要瓶颈从探测转向可靠的物理建模。传统的前向建模流程仍然依赖逐例专家判断和手动调参来掩蔽污染源、初始化先验、诊断非物理拟合以及重新配置失败的运行。我们提出了 Lens-Orchestra，一个自动化工作流，将一组多模态大语言模型智能体与采用椭圆幂律质量剖面、外部剪切和像素化源重建的多阶段物理建模相耦合。通过自然语言指令启动，它在无人工干预的情况下对 185 个已发表质量模型的 Euclid 快速数据发布（Q1）A 级透镜候选体进行了建模，完成了 149 次拟合。独立人工评估确认了 140 个可用模型，其中包括 126 个具有噪声水平残差的 I 级拟合（仅 6.0% 的已完成拟合不可接受），并认可了所有 36 次中止的运行。在 140 个可用系统中，有效爱因斯坦半径与已发布的 Q1 模型相匹配（中位偏移 +0.12%；典型离散 2.73%），而对 126 个 I 级纯成像拟合的层级推断得出平均质量密度斜率 $2.002 \pm 0.009$（内禀离散 $0.074^{+0.007}_{-0.006}$）。一个专门的残差筛查智能体还指导了两个候选低质量扰动体的选择，用于参数化和自由形式子结构建模；尽管两者均未被确认，这一端到端搜索说明了自动化筛查如何将计算密集的子结构分析聚焦于少数有希望的系统。因此，将多模态智能体与显式前向建模相耦合，能够实现从宏观质量剖面到小尺度暗物质结构的准确、巡天规模的透镜分析。
+
+Conclusion Translation:
+基于可用摘要：将多模态智能体与显式前向建模耦合，可实现准确、巡天规模的强透镜分析，覆盖从宏观质量剖面到小尺度暗物质子结构的研究层次。
+
+Key Figures:
+
+#### Figure 1
+图 1：Lens-Orchestra 自动化工作流示意图。一个编排智能体在无人工干预的情况下，协调专门的多模态子智能体完成建模前检查和六个建模阶段（阶段 A–M3；左侧）。三个独立的视觉检查智能体通过多数投票综合其评估，以掩蔽污染源、估计视觉爱因斯坦半径先验，并筛选出复杂或模糊的系统供人工审查。随后每个阶段执行阶段内循环（右侧）：建模步骤使用 TinyLensGPU 和 nautilus 执行物理拟合（阶段 A 和 M0–M3），或在透镜光减除后的图像上构建弧掩模（阶段 B），之后由阶段专家智能体评估掩模、图像、残差、重建源和后验，以接受该阶段并推进（在阶段 M3 后交付最终的 EPL+shear 模型）、调整允许的设置并重试（琥珀色循环），或中止运行并将系统标记供人工审查。所有配置、诊断信息和决策理由均保留以供可选的人工检查。
+
+<small>Figure 1: Schematic of the Lens-Orchestra automated workflow. An orchestrating agent coordinates specialized multimodal subagents across pre-modeling inspection and six modeling stages (Stages A–M3; left) without human intervention. Three independent visual-inspection agents combine their assessments by majority vote to mask contaminants, estimate a visual Einstein-radius prior, and screen out complex or ambiguous systems for human review. Each stage then executes the within-stage loop (right): the modeling step performs a physical fit with TinyLensGPU and nautilus (Stages A and M0–M3) or constructs the arc mask on the lens-light-subtracted image (Stage B), after which a stage-specialist agent evaluates the masks, images, residuals, reconstructed source, and posteriors to either accept the stage and advance (delivering the final EPL+shear model after Stage M3), adjust permitted settings and retry (amber loop), or halt the run and flag the system for human review. All configurations, diagnostics, and decision rationales are retained for optional human inspection.</small>
+
+#### Figure 2
+![Figure 2](https://arxiv.org/html/2611.33363v2/fig2_pipeline_products.png)
+
+图 2：I 级系统 102019595_NEG630246532498667881 的多阶段透镜建模。(a) \(Y_{E}\) / \(J_{E}\) /VIS 彩色合成图，叠加 VIS 分割轮廓和对象 ID；视觉检查智能体在 \(4^{\prime\prime}\) 半径建模孔径（绿色圆圈）内识别出片段 20、27、34、35 和 54 并将其作为污染源掩蔽。(b) 污染源掩蔽后的 VIS 图像（掩蔽区域显示为白色）。(c) 减除阶段 A MGE 透镜光模型后的 VIS 图像，青色轮廓勾勒出阶段 B 弧掩模，该掩模定义了后续像素化源拟合（阶段 M0–M3）的拟合区域。(d) 最终 EPL+shear 模型（阶段 M3）的透镜源重建，叠加临界曲线（白色虚线）。(e) 建模孔径内的归一化图像残差。(f) 在 \(80\times 80\) 像素化网格（ \(0.02^{\prime\prime}\,{pixel}^{-1}\) ）上重建的源表面亮度，焦散线显示为黄色。
+
+<small>Figure 2: Multi-stage lens modeling for the grade-I system 102019595_NEG630246532498667881 . (a) \(Y_{E}\) / \(J_{E}\) /VIS color composite with VIS segmentation contours and object IDs overlaid; segments 20, 27, 34, 35, and 54 were identified and masked as contaminants by the visual-inspection agents within the \(4^{\prime\prime}\) -radius modeling aperture (green circle). (b) VIS image after contaminant masking (masked regions shown in white). (c) VIS image after subtracting the Stage-A MGE lens-light model, with cyan contours outlining the Stage-B arc mask that defines the fitting region for the subsequent pixelized-source fits (Stages M0–M3). (d) Lensed-source reconstruction from the final EPL+shear model (Stage M3), overlaid with the critical curves (white dashed lines). (e) Normalized image residuals across the modeling aperture. (f) Reconstructed source surface brightness on the \(80\times 80\) pixelized grid ( \(0.02^{\prime\prime}\,{pixel}^{-1}\) ), with caustics shown in yellow.</small>
+
+#### Figure 3
+![Figure 3](https://arxiv.org/html/2611.33363v2/fig4_agent_decisions_v03.png)
+
+图 3：两个 I 级系统中图像引导智能体决策的示例（目标 ID 显示在每行上方）。(a–c) 初始参数化质量与 MGE 光拟合（阶段 A）中的爱因斯坦半径先验比较：(a) 透镜光减除后的 VIS 图像，(b) 使用默认均匀先验 \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) 获得的透镜源模型，(c) 使用智能体配置的视觉先验——截断高斯（ \(\mu=1.6^{\prime\prime}\) ， \(\sigma=0.2^{\prime\prime}\) ）与 \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) 的 80%/20% 混合——在相同成像、掩模和采样器设置下获得的模型。(d–f) 在透镜光减除后的 S/N 图上迭代精化弧掩模（阶段 B）：(d) 默认的 \({S/N}>2.0\) 阈值遗漏了紧凑的反像；(e) 将阈值降低至 \({S/N}>1.5\) 捕获了反像，但包含了右上方一个无关特征；(f) 移除该成分后得到最终弧掩模（青色轮廓）。虚线圆圈突出显示了反像和污染区域。
+
+<small>Figure 3: Examples of image-guided agent decisions in two grade-I systems (target IDs shown above each row). (a–c) Einstein-radius prior comparison in the initial parametric mass and MGE light fit (Stage A): (a) lens-light-subtracted VIS image, (b) lensed-source model obtained with the default uniform prior \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) , and (c) model obtained with the agent-configured visual prior—an 80%/20% mixture of a truncated Gaussian ( \(\mu=1.6^{\prime\prime}\) , \(\sigma=0.2^{\prime\prime}\) ) and \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) —using identical imaging, masks, and sampler settings. (d–f) Iterative arc-mask refinement (Stage B) on the lens-light-subtracted S/N map: (d) the default \({S/N}>2.0\) threshold missed the compact counterimage; (e) lowering the threshold to \({S/N}>1.5\) captured the counterimage but included an unrelated feature in the upper right; and (f) removing that component yielded the final arc mask (cyan contours). Dashed circles highlight the counterimage and contaminant regions.</small>
+
+#### Figure 4
+表 1：自动化建模结果与人工评估（ \(N=185\) ）
+
+<small>Table 1: Automated Modeling Results and Human Assessment ( \(N=185\) )</small>
+
+#### Figure 4
+图 4：我们的流程推断的有效爱因斯坦半径和 EPL 质量密度斜率。(a) 140 个可用模型——126 个 I 级（蓝色圆圈）和 14 个 II 级（橙色三角形）——的有效爱因斯坦半径 \(\theta_{E,eff}\) 与已发布的 Q1 SIE+shear 模型比较。点和误差棒显示后验中位数和 68% 可信区间；实线标记一对一关系。(b) 分数差异 \(\Delta\theta_{E,eff}/\theta_{E,eff}^{Q1}=(\theta_{E,eff}^{ours}-\theta_{E,eff}^{Q1})/\theta_{E,eff}^{Q1}\) 。实水平线标记中位偏移，(a) 和 (b) 中的虚线表示中位偏移周围的 \(\pm 4\,{NMAD}\) ，空心圆圈突出显示超出此阈值的离群点。(c) 所有 126 个 I 级模型的个体 EPL 质量密度斜率 \(\gamma\)（后验中位数和 68% 可信区间，按中位斜率排序）。(d) I 级透镜群体推断的 \(\gamma\) 内禀高斯分布，由平均斜率 \(\mu_{\gamma}\) 和内禀离散 \(\sigma_{int}\) 表征（实曲线和阴影 68% 可信区域）。(c) 和 (d) 中的灰色虚线标记等温斜率 \(\gamma=2\) 。
+
+<small>Figure 4: Effective Einstein radii and EPL mass-density slopes inferred by our pipeline. (a) Effective Einstein radii \(\theta_{E,eff}\) for the 140 usable models—126 grade I (blue circles) and 14 grade II (orange triangles)—compared with the released Q1 SIE+shear models. Points and error bars show posterior medians and 68% credible intervals; the solid line marks the one-to-one relation. (b) Fractional difference \(\Delta\theta_{E,eff}/\theta_{E,eff}^{Q1}=(\theta_{E,eff}^{ours}-\theta_{E,eff}^{Q1})/\theta_{E,eff}^{Q1}\) . The solid horizontal line marks the median offset, and dashed lines in (a) and (b) indicate \(\pm 4\,{NMAD}\) around the median offset, with open circles highlighting outliers beyond this threshold. (c) Individual EPL mass-density slopes \(\gamma\) (posterior medians and 68% credible intervals, ordered by median slope) for all 126 grade-I models. (d) Inferred intrinsic Gaussian distribution of \(\gamma\) for the grade-I lens population, characterized by the mean slope \(\mu_{\gamma}\) and intrinsic scatter \(\sigma_{int}\) (solid curve and shaded 68% credible region). Dashed gray lines in (c) and (d) mark the isothermal slope \(\gamma=2\) .</small>
+
+</details>
+
+
+### [61] [Euclid Data Release 1 (DR1). AstroVink-TREX: Automated strong gravitational lens segmentation as input for mass modelling pipelines](https://arxiv.org/abs/2611.17894)
+*Euclid Collaboration,S. H. Vincken,N. E. P. Lines,J. W. Nightingale,T. E. Collett,L. R. Ecker,S. Schuldt,A. Nersesian,T. Li,N. Wielders,F. Courbin,G. Despali,K. Rojas,C. J. Storfer,A. Angress,D. J. Bowden,W. J. R. Enzi,K. Finner,P. Fleury,A. Galan,R. Gavazzi,Q. He,N. B. Hogg,D. P. Johnson,S. K. Li,A. Melo,M. Meneghetti,R. B. Metcalf,M. Millon,C. Olave,C. M. O'Riordan,H. Qu,C. Saulder,D. Sluse,G. Smadja,A. Sonnenfeld,H. Srivastava,T. T. Thai,C. Tortora,Y. Xie,B. Altieri,A. Amara,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,S. Bardelli,P. Battaglia,F. Bernardeau,A. Biviano,M. Bolzonella,E. Branchini,M. Brescia,S. Camera,V. Capobianco,C. Carbone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,A. Cimatti,C. Colodro-Conde,G. Congedo,L. Conversi,Y. Copin,H. M. Courtois,M. Cropper,H. Degaudenzi,G. De Lucia,H. Dole,F. Dubath,X. Dupac,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,F. Finelli,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,J. Gracia-Carpio,A. Grazian,F. Grupp,W. G. Hartley,S. V. H. Haugan,S. Hemmati,W. Holmes,F. Hormuth,A. Hornstrup,M. Huertas-Company,K. Jahnke,M. Jhabvala,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,M. Melchior,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,S. Pires,G. Polenta,M. Poncet,L. A. Popa,L. Pozzetti,F. Raison,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,P. Tallada-Crespí,A. N. Taylor,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,I. Tutusaus,J. Valiviita,T. Vassallo,G. Verdoes Kleijn,A. Veropalumbo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,P. Bergamini,C. Burigana,R. Cabanac,A. Cappi,F. Caro,T. Castro,D. Di Ferdinando,J. A. Escartin Vigo,J. García-Bellido,V. Gautard,C. M. Gutierrez,A. Hall,A. Loureiro,R. Maoli,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,K. Tanidis,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,J. A. Acevedo Barroso,Y. Akrami,I. T. Andika,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,E. Aubourg,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,L. Blot,M. Bonici,F. Bouchè,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,Y. Charles,F. Cogato,S. Conseil,A. R. Cooray,P. Corcho-Caballero,M. Correnti,B. Csizi,O. Cucciati,T. de Boer,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,V. Duret,M. Y. Elkhashab,Y. Fang,A. Farina,A. Finoguenov,A. Franco,A. Fumagalli,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,C. Hernández-Monteagudo,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,S. Lee,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,G. Maggio,A. Manjón-García,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Miluzio,G. Morgante,K. Naidoo,A. Navarro-Alsina,S. Nesseris,L. Nicastro,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,L. Patrizii,C. Pattison,A. Pisani,L. Pizzuti,J. J. Popp,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,S. Serjeant,L. C. Smith,J. G. Sorce,I. Szapudi,M. Talia,C. Tao,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,P. Vielzeuf,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,J. Wilde,A. H. Wright,D. Scott*
+
+Main category: astro-ph.IM
+
+Recommendation: ★★★★★ (95/100) - 该论文是Euclid DR1强引力透镜自动分割网络AstroVink-TREX，直接服务于强引力透镜质量建模流程，与用户核心方向（强引力透镜、透镜建模）高度一致；作者含J. W. Nightingale、R. J. Massey等画像核心作者，方法为深度学习分割+质量建模预处理，属该领域关键工具性工作。
+
+TL;DR: 提出神经网络AstroVink-TREX，自动完成强引力透镜图像中透镜光、透镜化源光及污染物的分离，输出可直接用于质量建模的三幅流量图，为大样本透镜建模pipeline提供免人工的预处理方案。
+
+
+<details>
+  <summary>Details</summary>
+Motivation: 强引力透镜建模前必须先分离透镜光、源光与污染物；Euclid DR1/ECLIPSE目录中候选体超过15000个，此前该分离需人工完成，无法规模化。
+
+Method: 采用混合架构：复用透镜检测网络的ViT编码器，并并联一条卷积分支；设计自定义损失函数同时惩罚通量与结构误差，且可对各分量独立加权；从预测中进一步导出建模中心、拟合区域、共轭点与二值图，构成建模所需的全部输入。
+
+Result: 在约3000个DR1系统上进行检验（检查者间一致率75%），仅39个透镜模型因分割误差失败；该网络已为DR1中所有建模系统提供分量分离与建模设置。
+
+Conclusion: 自动化分割使透镜建模摆脱人工预处理瓶颈，可与透镜发现工作在同等规模上运行。
+
+Abstract: Strong gravitational lens modelling requires the lens light, lensed source light, and contaminants to be separated in each image before mass modelling codes can fit the system. Within Euclid this separation has so far been done by hand, which does not scale to the more than 15,000 candidates in the Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) catalogue of Data Release 1 (DR1). We present AstroVink-TREX , a neural network that performs this separation automatically and predicts three flux maps, in a standard format directly usable by mass-modelling pipelines. The network uses a hybrid architecture, pairing a vision transformer encoder reused from the lens detection network with a parallel convolutional branch. A custom loss function penalises both flux and structural error, while allowing independent weighting per component. From the network's predictions we also derive the modelling centre, fitting region, conjugate points, and binary maps, providing all the inputs that a modelling pipeline needs to run without manual setup. We evaluate the efficiency of the network on DR1 systems against existing fits and through expert validation. Across approximately 3000 inspected systems, taking 75% agreement between inspectors, just 39 lens models fail because of a segmentation error. Following this validation, the network provides the component separation and modelling setup for every system modelled in DR1. With automated segmentation, lens modelling is no longer limited by manual preprocessing and can now operate at the same scale as lens discovery.
+
+Abstract Translation:
+强引力透镜建模要求在每个图像中分离透镜光、透镜化源光以及污染源，之后质量建模代码才能拟合该系统。在Euclid中，迄今为止这种分离一直由人工完成，这无法扩展到Euclid透镜识别管道与科学探索（ECLIPSE）数据发布1（DR1）目录中超过15,000个候选体。我们提出AstroVink-TREX，一个神经网络，能自动执行这种分离并预测三个通量图，其标准格式可直接用于质量建模管道。该网络采用混合架构，将复用自透镜检测网络的视觉Transformer编码器与并行的卷积分支配对。自定义损失函数同时惩罚通量和结构误差，同时允许每个组件独立加权。从网络的预测中，我们还推导出建模中心、拟合区域、共轭点和二值图，提供建模管道无需手动设置即可运行所需的所有输入。我们在DR1系统上对照现有拟合并通过专家验证评估网络的效率。在约3000个检查系统中，检查者之间达成75%一致，仅有39个透镜模型因分割错误而失败。经过此验证，网络为DR1中建模的每个系统提供组件分离和建模设置。通过自动分割，透镜建模不再受限于手动预处理，现在可以与透镜发现以相同规模运行。
+
+Conclusion Translation:
+基于可用摘要：自动化分割使透镜建模摆脱人工预处理瓶颈，可与透镜发现工作在同等规模上运行。
+
+Key Figures:
+
+#### Figure 1
+![Figure 1](https://arxiv.org/html/2611.17894v1/training-example-grid.png)
+
+图1：训练数据集中的示例对象。输入图像（第一列），目标源图（第二列），目标透镜图（第三列）和目标污染源图（第四列）。目标图使用颜色渐变进行可视化；在训练期间，目标以灰度使用。
+
+<small>Figure 1: Example objects from the training data set. With the input image (column one), the target source map (column two), the target lens map (column three) and the target contaminants map (column four). Target maps are displayed using a colour gradient for visualisation purposes; during training the targets are used in grey-scale.</small>
+
+#### Figure 2
+![Figure 2](https://arxiv.org/html/2611.17894v1/radius_mosaic.png)
+
+图2：在十个DR1透镜系统上叠加的衍生分割输出。红色十字标记建模区域的中心，虚线圆标记建模区域，蓝色十字标记共轭点。这些示例说明了自动化程序在随机透镜配置子集上的性能，其中可能包括更复杂的形态，例如具有多个源的星系群尺度系统或双源平面透镜。
+
+<small>Figure 2: Derived segmentation outputs overlayed on ten DR1 lens systems. The red cross marks the centre of the modelling region, the dashed circle marks the modelling region, and the blue crosses mark the conjugate points. These examples illustrate the performance of the automated procedure across a random subset of lens configurations, which may include more complex morphologies such as group scale systems with multiple sources or double-source-plane lenses.</small>
+
+#### Figure 3
+图3：在测试集上，源（左）和透镜（右）通道三种损失配置的Pearson \(r\) 分布。\(x\) 轴显示Pearson \(r\)，\(y\) 轴显示达到至少该相关性的样本比例。\(L_{\text{structure}}\)（蓝色）使用仅结构项，\(L_{\text{flux}}\)（橙色）使用仅通量项，\(L_{\text{total}}\)（绿色）使用两者的组合。
+
+<small>Figure 3: Distribution of Pearson \(r\) , on the test set for three loss configurations on the source (left) and lens (right) channels. The \(x\) -axis shows Pearson \(r\) and the \(y\) -axis shows the fraction of samples achieving at least that correlation. With \(L_{\text{structure}}\) (blue) using the structure-only term, \(L_{\text{flux}}\) (orange) using the flux-only term, and \(L_{\text{total}}\) (green) using the combination of both.</small>
+
+#### Figure 4
+图4：AstroVink-TREX预测的透镜和源通量与PyAutoLens模型中的透镜和源光之间的Pearson相关 \(r\)，在DR1测试集上对源（左）和透镜（右）通道进行评估。\(x\) 轴显示 \(r\)，\(y\) 轴显示达到至少该值的测试样本比例。蓝线是 \(\lambda\) 十个值的中位数，阴影带是它们之间的第16至84百分位数。绿线和红线显示最佳和最差的单个 \(\lambda\) 运行。
+
+<small>Figure 4: Pearson correlation \(r\) between the predicted lens and source fluxes of AstroVink-TREX , and the lens and source light from the PyAutoLens models, evaluated on the DR1 test set for the source (left) and lens (right) channels. The \(x\) -axis shows \(r\) and the \(y\) -axis the fraction of test samples reaching at least that value. The blue line is the median over the ten values of \(\lambda\) and the shaded band the 16th–84th percentile across them. The green and red lines show the best and worst individual \(\lambda\) runs.</small>
 
 #### Figure 5
-![Figure 5](https://arxiv.org/html/2611.14229v1/satellite_photo-z.png)
+![Figure 5](https://arxiv.org/html/2611.17894v1/manual_auto_mosaic.png)
 
-图5：J0226 \(-\) 0420中源和邻近物体的测光红移比较。上方面板显示透镜减影图像，带有源（青色）和卫星（品红色）区域。下方面板显示两个物体的归一化红移分布。源后验峰值在1.240，而卫星后验峰值在0.721，并具有包括透镜红移0.494的宽分布。将两个后验视为独立，\(P(z_{sat}<z_{s})=0.965\)，它们的重叠系数为0.005。在采用的模型下，该物体因此不太可能与弧共享红移，但其宽后验并不确立与透镜的物理关联。
+图5：三个强透镜系统的手动绘制污染掩膜与AstroVink-TREX自动分割的比较。每行显示一个系统，左侧为手动绘制的掩膜，右侧为自动预测。绿色轮廓表示污染掩膜，而右侧面板还显示预测的透镜和源光、预测源的二值轮廓、估计的透镜中心、共轭点以及相关建模区域。所有面板使用由 \(I_{\scriptscriptstyleE}\)、\(Y_{\scriptscriptstyleE}\) 和 \(J_{\scriptscriptstyleE}\) 构建的彩色裁剪图，并采用MTF缩放进行可视化。
 
-<small>Figure 5: Photometric redshift comparison for the source and a neighbouring object in J0226 \(-\) 0420. The upper panel shows the lens-subtracted image with the source (cyan) and satellite (magenta) regions. The lower panel shows the normalised redshift distributions of the two objects. The source posterior peaks at 1.240, while the satellite posterior peaks at 0.721 and has a broad distribution that includes the lens redshift of 0.494. Treating the two posteriors as independent, \(P(z_{sat}<z_{s})=0.965\) and their overlap coefficient is 0.005. Under the adopted model, the object is therefore unlikely to share the arc’s redshift, but its broad posterior does not establish physical association with the lens.</small>
+<small>Figure 5: Comparison of manually drawn contaminant masks and the automated segmentation from AstroVink-TREX for three strong lens systems. Each row shows one system, with the manually drawn mask on the left and the automated prediction on the right. The green outlines indicate the contaminant masks, while the right panels additionally show the predicted lens and source light, their binary outline of the predicted source, the estimated lens centre, conjugate points, and relevant modelling region. All panels use colour cutouts constructed from \(I_{\scriptscriptstyleE}\) , \(Y_{\scriptscriptstyleE}\) , and \(J_{\scriptscriptstyleE}\) with MTF scaling for visualisation.</small>
+
+#### Figure 6
+![Figure 6](https://arxiv.org/html/2611.17894v1/successfull-segmentation_examples.png)
+
+图6：最终网络预测及其在透镜建模中的应用，展示了Euclid DR1系统上成功分割的示例，每行以四个面板显示一个系统。这显示了观测系统（面板一）在 \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) 中采用MTF缩放进行可视化，基于预测通量（面板三）的每个分割图的二值轮廓（面板二）。最后，我们展示了每个分割输出作为建模管道输入的方式（面板四），分割图用于检测共轭点、定义相关区域的半径以及掩膜以去除附近的污染源。
+
+<small>Figure 6: Final network predictions and their application to lens modelling, showing examples of successful segmentation on Euclid DR1 systems with each row showing one system in four panels. This shows the observed system (panel one) in \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) in MTF scaling for visualisation purposes, the binary outline for each segmented map (panel two) based on predicted flux (panel three). Finally we show the way that each segmentation output is used as input for the modelling pipeline (panel four), with the segmentation maps used to detect conjugate points, define the radius for the relevant region, and mask to remove nearby contaminants.</small>
+
+#### Figure 7
+![Figure 7](https://arxiv.org/html/2611.17894v1/failures-segmentation_examples.png)
+
+图7：最终网络预测及其在透镜建模中的应用，展示了根据专家验证定义的分割DR1系统上的常见失败模式示例，每行以四个面板显示一个系统。显示观测系统（面板一）在 \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) 中采用MTF缩放进行可视化，基于预测通量（面板三）的每个分割图的二值轮廓（面板二）。最后，我们展示了每个分割输出作为建模管道输入的方式（面板四），分割图用于检测共轭点、定义相关区域的半径以及掩膜以去除附近的污染源。前两行显示缺失源或透镜的示例，接下来两行显示污染源与透镜光的混淆，最后两行显示更复杂的形态，显示与（潜在）源图像的混淆。
+
+<small>Figure 7: Final network predictions and their application to lens modelling, showing examples of common failure modes on segmented DR1 systems as defined by expert validation, with each row showing one system in four panels. Displaying the observed system (panel one) in \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) in MTF scaling for visualisation purposes, the binary outline for each segmented map (panel two) based on predicted flux (panel three). Finally we show the way each segmentation output is used as input for the modelling pipeline (panel four), with the segmentation maps used to detect conjugate points, define the radius for the relevant region, and mask to remove nearby contaminants. The first two rows display examples of a missing source or lens, the next two rows display contaminant confusion with lens light, and the final two rows show more complex morphologies that display the confusion with (potential) source images.</small>
+
+#### Figure 8
+![Figure 8](https://arxiv.org/html/2611.17894v1/threshold-comparison-mosaic.png)
+
+图8：三个透镜系统的信号提取。左侧面板显示S/N直方图，带有拟合的高斯噪声模型（橙色曲线）和自适应FDR阈值（虚线）。中间面板显示观测到的 \(I_{\scriptscriptstyleE}\) 通量。右侧面板显示应用阈值后的 \(I_{\scriptscriptstyleE}\) 通量，每个面板中指示了相应的阈值 \(t\)。所有图像以灰度显示，强度缩放由 \(v_{\max}\)（原始通量的第99百分位数）和 \(v_{\min}=0\) 定义。
+
+<small>Figure 8: Signal extraction for three lens systems. The left panels show the S/N histograms with fitted Gaussian noise models (orange curves) and adaptive FDR thresholds (dashed lines). The central panels show the observed \(I_{\scriptscriptstyleE}\) flux. The right panels show the \(I_{\scriptscriptstyleE}\) flux after applying the threshold, with the corresponding threshold value \(t\) indicated in each panel. All images are displayed in gray-scale with an intensity scaling defined by \(v_{\max}\) (99th percentile of the raw flux) and \(v_{\min}=0\) .</small>
 
 </details>
 
@@ -4304,7 +4543,7 @@ Key Figures:
 
 # astro-ph.CO [[Back]](#toc)
 
-### [59] [Probing Dark Matter Substructure with Wave-Optics Distortions of Strongly Lensed LISA Gravitational Waves](https://arxiv.org/abs/2607.22787)
+### [62] [Probing Dark Matter Substructure with Wave-Optics Distortions of Strongly Lensed LISA Gravitational Waves](https://arxiv.org/abs/2607.22787)
 *Tonghua Liu,Kai Liao,Marek Biesiada,Jieci Wang*
 
 Main category: astro-ph.CO
@@ -4393,7 +4632,7 @@ Key Figures:
 </details>
 
 
-### [60] [A new $H_0$ measurement with SNe Requiem and Encore using Gravity.jl](https://arxiv.org/abs/2606.25205)
+### [63] [A new $H_0$ measurement with SNe Requiem and Encore using Gravity.jl](https://arxiv.org/abs/2606.25205)
 *L. Bazzanini,G. Di Rosa,A. Acebron,P. Bergamini,M. Lombardi,P. Rosati,G. Angora,G. B. Caminha,S. Ertl,G. Granata,A. M. Koekemoer,S. H. Suyu,J. Pierel,A. B. Newman,C. Grillo,S. Schuldt,M. Bulla,S. Cha,M. D'Addona,J. M. Diego,M. Fogliardi,B. L. Frye,M. J. Jee,P. S. Kamieneski,M. Meneghetti,A. Mercurio,E. Vanzella*
 
 Main category: astro-ph.CO
@@ -4478,7 +4717,7 @@ Key Figures:
 </details>
 
 
-### [61] [TDCOSMO XXV: A "soup-to-nuts" 6.5% $H_0$ measurement $-$ strong lensing and dynamics with a maximally flexible mass sheet](https://arxiv.org/abs/2604.14145)
+### [64] [TDCOSMO XXV: A "soup-to-nuts" 6.5% $H_0$ measurement $-$ strong lensing and dynamics with a maximally flexible mass sheet](https://arxiv.org/abs/2604.14145)
 *William Sheu,Tommaso Treu,Martin Millon,Frédéric Dux,Devon Williams,Shawn Knabel,Simon Birrer,Pritom Mozumdar,Giacomo Queirolo,Anowar J. Shajib,Michele Cappellari,Kenneth C. Wong,Ildar M. Asfandiyarov,Otabek A. Burkhonov,Frédéric Courbin,Shuhrat A. Ehgamberdiev,Sofía Rojas-Ruiz,Asadulla M. Shaymanov,Talat A. Akhunov*
 
 Main category: astro-ph.CO
@@ -4565,7 +4804,7 @@ Key Figures:
 </details>
 
 
-### [62] [LSST Strong Lensing Systems Dark Matter Sensitivity Analysis with Neural Ratio Estimators](https://arxiv.org/abs/2604.07438)
+### [65] [LSST Strong Lensing Systems Dark Matter Sensitivity Analysis with Neural Ratio Estimators](https://arxiv.org/abs/2604.07438)
 *Andreas Filipp,Yashar Hezaveh,Laurence Perreault-Levasseur,Daniel Gilman,LSST Dark Energy Science Collaboration*
 
 Main category: astro-ph.CO
@@ -4650,7 +4889,7 @@ Key Figures:
 </details>
 
 
-### [63] [JWST Lensed Quasar Dark Matter Survey V: Measuring the minimum halo mass with strong gravitational lensing](https://arxiv.org/abs/2604.05237)
+### [66] [JWST Lensed Quasar Dark Matter Survey V: Measuring the minimum halo mass with strong gravitational lensing](https://arxiv.org/abs/2604.05237)
 *A. M. Nierenberg,D. Gilman,T. Treu,X. Du,C. Gannon,H. Paugnat,S. Birrer,A. J. Benson,K. N. Abazajian,T. Anguita,S. G. Djorgovski,S. F. Hoenig,R. E. Keeley,A. Kusenko,H. R. Larsson,L. A. Moustakas,P. Mozumdar,W. Sheu,D. Sluse,D. Stern,D. Williams,K. C. Wong*
 
 Main category: astro-ph.CO
@@ -4709,7 +4948,7 @@ Key Figures:
 </details>
 
 
-### [64] [Consistency relations of amplitude and phase fluctuations of gravitational waves magnified by strong gravitational lensing](https://arxiv.org/abs/2604.02216)
+### [67] [Consistency relations of amplitude and phase fluctuations of gravitational waves magnified by strong gravitational lensing](https://arxiv.org/abs/2604.02216)
 *Yuta Nakazono,Teruaki Suyama*
 
 Main category: astro-ph.CO
@@ -4756,7 +4995,7 @@ Key Figures:
 </details>
 
 
-### [65] [Wave-Optics Imprints of Dark Matter Subhalos on Strongly Lensed Gravitational Waves](https://arxiv.org/abs/2603.04267)
+### [68] [Wave-Optics Imprints of Dark Matter Subhalos on Strongly Lensed Gravitational Waves](https://arxiv.org/abs/2603.04267)
 *Shin'ichiro Ando*
 
 Main category: astro-ph.CO
@@ -4838,7 +5077,7 @@ Key Figures:
 </details>
 
 
-### [66] [Cosmology with the line-of-sight shear of strong gravitational lenses](https://arxiv.org/abs/2603.03441)
+### [69] [Cosmology with the line-of-sight shear of strong gravitational lenses](https://arxiv.org/abs/2603.03441)
 *Pierre Fleury,Daniel Johnson,Théo Duboscq,Natalie B. Hogg,Julien Larena*
 
 Main category: astro-ph.CO
@@ -4925,7 +5164,7 @@ Key Figures:
 </details>
 
 
-### [67] [VENUS: Strong-lensing model of MACS J1931.8-2635 -- revealing the farthest multiply imaged supernova](https://arxiv.org/abs/2602.14074)
+### [70] [VENUS: Strong-lensing model of MACS J1931.8-2635 -- revealing the farthest multiply imaged supernova](https://arxiv.org/abs/2602.14074)
 *Joseph F. V. Allingham,Adi Zitrin,Vasily Kokorev,Hiroto Yanagisawa,Jose M. Diego,Lukas J. Furtak,Yoshihisa Asada,Dan Coe,David A. Coulter,Seiji Fujimoto,Conor Larison,Masamune Oguri,Justin D. R. Pierel,Fengwu Sun,Marusa Bradac,Pratika Dayal,Paulo A. A. Lopes,Ashish K. Meena,Massimo Pascale,Hollis B. Akins,Franz E. Bauer,Larry D. Bradley,Gabriel Brammer,John Chisholm,Guillaume Desprez,Qinyue Fei,Henry C. Ferguson,Steven L. Finkelstein,Brenda Frye,Miriam Golubchik,Kohei Inayoshi,Anton M. Koekemoer,Ray A. Lucas,Georgios E. Magdis,Nicholas S. Martis,Richard Pan,Johan Richard,Massimo Ricotti,Gregor Rihtarsic,Luke Robbins,William Sheu,Brian Welch,Chris Willott,Rogier A. Windhorst*
 
 Main category: astro-ph.CO
@@ -5008,7 +5247,7 @@ Key Figures:
 </details>
 
 
-### [68] [CSST Strong Lensing Preparation: Cosmological constraints from double-source-plane strong lensing systems in era of CSST](https://arxiv.org/abs/2601.14675)
+### [71] [CSST Strong Lensing Preparation: Cosmological constraints from double-source-plane strong lensing systems in era of CSST](https://arxiv.org/abs/2601.14675)
 *Bei-Chen Wu,Xiaoyue Cao,Nan Li,Yan Gong,Shenzhe Cui,Di Wu,Tong Zhao,Junhui Yan*
 
 Main category: astro-ph.CO
@@ -5079,7 +5318,7 @@ Key Figures:
 </details>
 
 
-### [69] [Cooling, conduction, compact objects: Gravothermal evolution of dissipative self-interacting dark matter halos](https://arxiv.org/abs/2606.19428)
+### [72] [Cooling, conduction, compact objects: Gravothermal evolution of dissipative self-interacting dark matter halos](https://arxiv.org/abs/2606.19428)
 *Ludwig D. Schmidt,Moritz S. Fischer,Mathias Garny*
 
 Main category: astro-ph.CO
@@ -5166,7 +5405,7 @@ Key Figures:
 </details>
 
 
-### [70] [Using Strong Lensing to Detect Subhalos with Steep Inner Density Profiles](https://arxiv.org/abs/2510.17956)
+### [73] [Using Strong Lensing to Detect Subhalos with Steep Inner Density Profiles](https://arxiv.org/abs/2510.17956)
 *Kassidy E. Kollmann,James W. Nightingale,Mariangela Lisanti,Andrew Robertson,Oren Slone*
 
 Main category: astro-ph.CO
@@ -5241,7 +5480,7 @@ Key Figures:
 </details>
 
 
-### [71] [Confirming HSC strong lens candidates with DESI Spectroscopy. II. Analysis of 80 galaxy-scale systems with lens redshifts above 0.8](https://arxiv.org/abs/2611.07524)
+### [74] [Confirming HSC strong lens candidates with DESI Spectroscopy. II. Analysis of 80 galaxy-scale systems with lens redshifts above 0.8](https://arxiv.org/abs/2611.07524)
 *Shen Li,Yiping Shu,Lin Nie*
 
 Main category: astro-ph.CO
@@ -5330,7 +5569,7 @@ Key Figures:
 </details>
 
 
-### [72] [$\texttt{LensFactory.jl}$: A general-purpose strong lens modeling package](https://arxiv.org/abs/2609.08649)
+### [75] [$\texttt{LensFactory.jl}$: A general-purpose strong lens modeling package](https://arxiv.org/abs/2609.08649)
 *Ashish Kumar Meena*
 
 Main category: astro-ph.CO
@@ -5417,7 +5656,7 @@ Key Figures:
 </details>
 
 
-### [73] [TDCOSMO XXIX: JWST/NIRSpec IFU Spatially Resolved Kinematics of Three Time-delay Lenses](https://arxiv.org/abs/2609.03089)
+### [76] [TDCOSMO XXIX: JWST/NIRSpec IFU Spatially Resolved Kinematics of Three Time-delay Lenses](https://arxiv.org/abs/2609.03089)
 *Shawn Knabel,Pritom Mozumdar,Anowar J. Shajib,Tommaso Treu,Devon M. Williams,Michele Cappellari,David Law,Simon Birrer,Takahiro Morishita,William Sheu,Massimo Stiavelli*
 
 Main category: astro-ph.CO
@@ -5496,7 +5735,7 @@ Key Figures:
 </details>
 
 
-### [74] [Host Dependence and Line-of-Sight Effects on Galaxy-Galaxy Strong Lensing in Clusters](https://arxiv.org/abs/2608.30079)
+### [77] [Host Dependence and Line-of-Sight Effects on Galaxy-Galaxy Strong Lensing in Clusters](https://arxiv.org/abs/2608.30079)
 *Cian Roche,Michael McDonald,Priyamvada Natarajan,Keren Sharon,Isaque Dutra,Massimo Meneghetti,Mark Vogelsberger*
 
 Main category: astro-ph.CO
@@ -5571,7 +5810,7 @@ Key Figures:
 </details>
 
 
-### [75] [Model independent lensing sub-structure detection with multiply-imaged star clusters constellations](https://arxiv.org/abs/2608.21253)
+### [78] [Model independent lensing sub-structure detection with multiply-imaged star clusters constellations](https://arxiv.org/abs/2608.21253)
 *Leo W. H. Fung,Tom Broadhurst,Sung Kei Li,Jeremy Lim,Giorgio Manzoni,George F. Smoot*
 
 Main category: astro-ph.CO
@@ -5648,7 +5887,7 @@ Key Figures:
 </details>
 
 
-### [76] [On what scales does strong lensing robustly constrain the mass profile of low-mass perturbers?](https://arxiv.org/abs/2608.20454)
+### [79] [On what scales does strong lensing robustly constrain the mass profile of low-mass perturbers?](https://arxiv.org/abs/2608.20454)
 *Maryam Tajalli,Simona Vegetti*
 
 Main category: astro-ph.CO
@@ -5700,7 +5939,7 @@ Key Figures:
 </details>
 
 
-### [77] [Cosmic CORALS: Timing the Universe with high-z star clusters](https://arxiv.org/abs/2607.19472)
+### [80] [Cosmic CORALS: Timing the Universe with high-z star clusters](https://arxiv.org/abs/2607.19472)
 *Elena Tomasetti,Martin Millon,Licia Verde,Frédéric Courbin,Raul Jimenez,Michele Moresco,Carmela Lardo,Andrea Cimatti*
 
 Main category: astro-ph.CO
@@ -5789,7 +6028,7 @@ Key Figures:
 </details>
 
 
-### [78] [Strong Lensing Tomography: Double and pseudo multi-source plane strong gravitational lensing to constrain dark energy](https://arxiv.org/abs/2607.01005)
+### [81] [Strong Lensing Tomography: Double and pseudo multi-source plane strong gravitational lensing to constrain dark energy](https://arxiv.org/abs/2607.01005)
 *Paras Sharma,Simon Birrer,Narayan Khadka,Timo Anguita,Adam Bolton,Sydney Erickson,Phil Holloway,Tian Li,Phil Marshall,Dieu D. Nguyen,Graham P. Smith,Crescenzo Tortora,Bryce Wedig,the Strong Lensing Science Collaboration,the LSST Dark Energy Science Collaboration*
 
 Main category: astro-ph.CO
@@ -5872,7 +6111,7 @@ Key Figures:
 </details>
 
 
-### [79] [GIGA-Lens 2.0: Strong-Lens Modeling on Multiple GPU Nodes](https://arxiv.org/abs/2606.30633)
+### [82] [GIGA-Lens 2.0: Strong-Lens Modeling on Multiple GPU Nodes](https://arxiv.org/abs/2606.30633)
 *Xiaosheng Huang,Linus Upson,Nicolas Ratier-Werbin,Harry Lu,Sean Xu,Elden Yap,Evan Odell,Ansel Parke,Harsh Ambardekar,Saul Baltasar,Nestor Demeure,Bradley Richardson,Andi Gu,Yuan-Ming Hsu,Junyi Liu*
 
 Main category: astro-ph.CO
@@ -5957,7 +6196,7 @@ Key Figures:
 </details>
 
 
-### [80] [The free-streaming length of dark matter from JWST observations of 28 strong gravitational lenses](https://arxiv.org/abs/2606.05277)
+### [83] [The free-streaming length of dark matter from JWST observations of 28 strong gravitational lenses](https://arxiv.org/abs/2606.05277)
 *D. Gilman,A. M. Nierenberg,T. Treu,K. N. Abazajian,T. Anguita,V. N. Bennert,A. J. Benson,S. Birrer,S. G. Djorgovski,X. Du,C. Gannon,S. F. Hoenig,R. E. Keeley,A. Kusenko,H. R. Larsson,M. Malkan,T. Morishita,V. Motta,L. A. Moustakas,P. Mozumdar,H. Paugnat,W. Sheu,D. Sluse,D. Stern,M. Stiavelli,D. Williams,K. C. Wong*
 
 Main category: astro-ph.CO
@@ -6009,7 +6248,7 @@ Key Figures:
 </details>
 
 
-### [81] [Reassessing the Statistical Necessity of Stellar Velocity Anisotropy in Strong-Lensing Cosmology with Lens-by-Lens Photometric Constraints](https://arxiv.org/abs/2605.19615)
+### [84] [Reassessing the Statistical Necessity of Stellar Velocity Anisotropy in Strong-Lensing Cosmology with Lens-by-Lens Photometric Constraints](https://arxiv.org/abs/2605.19615)
 *Jian Hu,Yi Liu,Jian-Ping Hu,Zhongmu Li*
 
 Main category: astro-ph.CO
@@ -6088,7 +6327,7 @@ Key Figures:
 </details>
 
 
-### [82] [Strong Gravitational Lensing with the James Webb Space Telescope](https://arxiv.org/abs/2605.15189)
+### [85] [Strong Gravitational Lensing with the James Webb Space Telescope](https://arxiv.org/abs/2605.15189)
 *Adi Zitrin*
 
 Main category: astro-ph.CO
@@ -6177,7 +6416,7 @@ Key Figures:
 </details>
 
 
-### [83] [Beyond collective fluctuations: probing micro-image swarms in lensed quasars with intensity interferometry](https://arxiv.org/abs/2605.02181)
+### [86] [Beyond collective fluctuations: probing micro-image swarms in lensed quasars with intensity interferometry](https://arxiv.org/abs/2605.02181)
 *Ashish Kumar Meena,Prasenjit Saha*
 
 Main category: astro-ph.CO
@@ -6266,7 +6505,7 @@ Key Figures:
 </details>
 
 
-### [84] [A Natural $\gtrsim 100\times$ Telescope: Discovery of the Strongly Lensed Type II SN 2025mkn at $z=1.37$](https://arxiv.org/abs/2604.07983)
+### [87] [A Natural $\gtrsim 100\times$ Telescope: Discovery of the Strongly Lensed Type II SN 2025mkn at $z=1.37$](https://arxiv.org/abs/2604.07983)
 *Cameron Lemon,Ariel Goobar,Joel Johansson,Edvard Mörtsell,Steve Schulze,Igor Andreoni,Aleksandra Bochenek,Seán J. Brennan,Malte Busmann,Michael Coughlin,Kaustav K. Das,Suhail Dhawan,Christoffer Fremling,Anjasha Gangopadhyay,Daniel Gruen,Xander J. Hall,Anna Y. Q. Ho,Mansi M. Kasliwal,Daniel A. Perley,Mickael Rigault,Genevieve Schroeder,Mathew Smith,Jesper Sollerman,Jean J. Somalwar,Robert Stein,Stephen Thorp,Alice Townsend,Jacob L. Wise,Lin Yan,Nikki Arendse,Eric C. Bellm,Tracy X. Chen,Andrew Drake,Frank J. Masci,Josiah Purdum,Roger Smith,Jason T. Hinkle,T. Emil Rivera-Thorsen,Benjamin J. Shappee,Michael A. Tucker,Jessica Aguilar,Steven Ahlen,Greg Aldering,Segev Benzvi,Davide Bianchi,David Brooks,Todd Claybaugh,Axel de la Macorra,John Della Costa,Arjun Dey,Peter Doel,Brenna Flaugher,Andreu Font-Ribera,Jaime E. Forero-Romero,Enrique Gaztañaga,Satya Gontcho A. Gontcho,Gaston Gutierrez,Dragan Huterer,Mustapha Ishak,Jorge Jimenez,Dick Joyce,Stephanie Juneau,Robert Kehoe,Alex G. Kim,David Kirkby,Theodore Kisner,Anthony Kremin,Ofer Lahav,Martin Landriau,Laurent Le Guillou,Michael E. Levi,Marc Manera,Aaron Meisner,Ramon Miquel,John Moustakas,Seshadri Nadathur,Brendan O'Connor,Nathalie Palanque-Delabrouille,Antonella Palmese,Will J. Percival,Ignasi Pérez-Ràfols,Claire Poppett,Francisco Prada,Graziano Rossi,Eusebio Sanchez,David Schlegel,Michael Schubnell,Arman Shafieloo,Joseph Silber,David Sprayberry,Gregory Tarlé,Benjamin A. Weaver,Hu Zou*
 
 Main category: astro-ph.CO
@@ -6332,7 +6571,7 @@ Key Figures:
 </details>
 
 
-### [85] [Improved dark matter measurements with flexible modeling of resolved strongly-lensed quasar narrow-line emission](https://arxiv.org/abs/2603.20563)
+### [88] [Improved dark matter measurements with flexible modeling of resolved strongly-lensed quasar narrow-line emission](https://arxiv.org/abs/2603.20563)
 *Maria F. Perez Mendoza,Anna M. Nierenberg,Vardha N. Bennert*
 
 Main category: astro-ph.CO
@@ -6419,7 +6658,7 @@ Key Figures:
 </details>
 
 
-### [86] [SLSim: a strong lensing population simulation package](https://arxiv.org/abs/2603.17138)
+### [89] [SLSim: a strong lensing population simulation package](https://arxiv.org/abs/2603.17138)
 *Narayan Khadka,Simon Birrer,Henry Best,Paras Sharma,Katsuya T. Abe,Xianzhe Tang,Carly Mistick,Felipe Urcelay,Emrecan M. Sonmez,Nikki Arendse,Sydney Erickson,Jacob O. Hjortlund,Phil Holloway,Alan Huang,Rahul Karthik,Mia Lamontagne,Vibhore Negi,Justin R. Pierel,Bruno Sanchez,Aysu Ece Saricaoglu,Anowar Shajib,Yixuan Shao,Padma Venkatraman,Bryce Wedig,Aadya Agrawal,Timo Anguita,Pedro Bessa,Clecio R. Bom,Sofia Castillo,Thomas Collett,Tansu Daylan,Steven Dillmann,Margherita Grespan,Erin E. Hayes,Remy Joseph,Richard Kessler,Tian Li,Phil Marshall,Anupreeta More,Veronica Motta,Gautham Narayan,Matt O'Dowd,Masamune Oguri,Aprajita Verma,Giorgos Vernardos,the Strong Lensing Science Collaboration,the LSST Dark Energy Science Collaboration*
 
 Main category: astro-ph.CO
@@ -6454,7 +6693,7 @@ Key Figures:
 </details>
 
 
-### [87] [Kinematic cosmic dipole from a large sample of strong lenses](https://arxiv.org/abs/2603.11152)
+### [90] [Kinematic cosmic dipole from a large sample of strong lenses](https://arxiv.org/abs/2603.11152)
 *Martin Millon,Charles Dalang,Thomas Collett,Camille Bonvin*
 
 Main category: astro-ph.CO
@@ -6535,7 +6774,7 @@ Key Figures:
 </details>
 
 
-### [88] [Reliable Tests of Faint-end UV Luminosity Functions in Strong Lensing Fields](https://arxiv.org/abs/2603.09308)
+### [91] [Reliable Tests of Faint-end UV Luminosity Functions in Strong Lensing Fields](https://arxiv.org/abs/2603.09308)
 *Jiashuo Zhang*
 
 Main category: astro-ph.CO
@@ -6624,7 +6863,7 @@ Figure 4 : 在给定输入图像（最左面板）用NoiseChisel获得最终检�
 </details>
 
 
-### [89] [Massive stars as gravitationally lensed transients -- Insights on the high-mass initial mass function](https://arxiv.org/abs/2602.10909)
+### [92] [Massive stars as gravitationally lensed transients -- Insights on the high-mass initial mass function](https://arxiv.org/abs/2602.10909)
 *Sung Kei Li*
 
 Main category: astro-ph.CO
@@ -6671,7 +6910,7 @@ Key Figures:
 </details>
 
 
-### [90] [Flux-ratio anomalies in cusp quasars reveal dark matter beyond CDM](https://arxiv.org/abs/2601.16818)
+### [93] [Flux-ratio anomalies in cusp quasars reveal dark matter beyond CDM](https://arxiv.org/abs/2601.16818)
 *Siyuan Hou,Shucheng Xiang,Yue-Lin Sming Tsai,Daneng Yang,Yiping Shu,Nan Li,Jiang Dong,Zizhao He,Guoliang Li,Yizhong Fan*
 
 Main category: astro-ph.CO
@@ -6754,7 +6993,7 @@ Key Figures:
 </details>
 
 
-### [91] [New CDM Crisis Revealed by Multi-Scale Cluster Lensing](https://arxiv.org/abs/2601.07909)
+### [94] [New CDM Crisis Revealed by Multi-Scale Cluster Lensing](https://arxiv.org/abs/2601.07909)
 *Priyamvada Natarajan,Barry T. Chiang,Isaque Dutra*
 
 Main category: astro-ph.CO
@@ -6834,7 +7073,82 @@ Key Figures:
 </details>
 
 
-### [92] [VENUS: A Census of Strong Lensing in a 60-Cluster JWST Survey](https://arxiv.org/abs/2611.33142)
+### [95] [Strong Lensing in a non-homogeneous Universe: I. Lensing effective distance](https://arxiv.org/abs/2611.36560)
+*D. Bento,I. Tereno,A. Da Silva,J. P. Mimoso*
+
+Main category: astro-ph.CO
+
+Recommendation: ★★★★★ (92/100) - 论文属于强引力透镜领域，与用户核心方向一致，但研究重点是LLTB非均匀宇宙模型对爱因斯坦半径的宇宙学检验，而非用户更关注的星系-星系强透镜、暗物质子晕、高红移星系动力学与多相气体。方法为Sachs方程距离积分与透镜模拟，与用户常用的透镜建模/子晕探测方法部分相关，但科学问题偏纯宇宙学。
+
+TL;DR: 本文构建了强引力透镜模拟框架，通过积分Sachs方程计算LLTB非均匀宇宙模型下的角直径距离，研究非均匀性对爱因斯坦半径观测量的印记，并评估未来空间望远镜数据区分LLTB与均匀宇宙模型的能力。
+
+
+<details>
+  <summary>Details</summary>
+Motivation: 宇宙学原理是标准宇宙学范式的基本假设之一，而Euclid、Roman等空间高分辨率宽视场观测将提供大量强引力透镜数据，为检验该假设提供了契机，因此需要研究非均匀宇宙在强透镜观测量上的可探测印记。
+
+Method: 开发强引力透镜模拟框架，通过积分Sachs方程推导包括透镜-源距离在内的角直径距离，并将观察者置于LLTB欠密度中心，分析LLTB模型（含宇宙学常数的Lemaitre-Tolman-Bondi模型）在爱因斯坦半径上的表现。
+
+Result: 爱因斯坦半径中的模型印记主要由透镜-源距离驱动；与观察者出发的距离不同，透镜-源距离即使在远超出欠密度半径处仍保留相对均匀情形的偏离。研究还确定了最大化该观测量约束能力的最佳源红移与透镜红移。
+
+Conclusion: 在引入对透镜质量的独立约束的前提下，未来空间观测数据的精度水平有可能区分LLTB模型与均匀宇宙模型。
+
+Abstract: Strong gravitational lensing is facing a surge of data from space-based high-resolution wide-field observatories, such as Euclid and Roman. Among a plethora of applications enabled by the current and near-future data is the test of the cosmological principle, one of the fundamental assumptions of the standard cosmological paradigm. We aim to investigate imprints from the non-homogeneous Universe in the Einstein radius strong lensing observable, for the case of a Lemaitre-Tolman-Bondi non-homogeneous background with a cosmological constant (a LLTB model). We develop a strong lensing simulator framework in which the angular diameter distances, including the lens-source distance, are derived by integrating the Sachs equations, and apply it for a LLTB model with an observer placed at the center of the LLTB underdensity. We find the imprint of the model in the Einstein radius is driven by the lens-source distance, which, unlike the distances from the observer, retains a deviation from its homogeneous counterpart, even well-beyond the underdensity radius. We find the optimal source and lens redshifts that maximise the constraining power of the observable and find there is potential to disentangle the models at the precision-level achieved by the space-based data, subject to the introduction of independent constraints on the lens mass.
+
+Abstract Translation:
+强引力透镜正面临着来自天基高分辨率宽视场观测站（如Euclid和Roman）的大量数据。在当前和未来数据所支持的众多应用中，对宇宙学原理——标准宇宙学范式的基本假设之一——的检验是其中之一。我们旨在研究非均匀宇宙在爱因斯坦半径强透镜观测量中的印记，针对具有宇宙学常数的Lemaitre-Tolman-Bondi非均匀背景（LLTB模型）的情况。我们开发了一个强透镜模拟器框架，其中角直径距离（包括透镜-源距离）通过积分Sachs方程得到，并将其应用于观测者位于LLTB欠密度中心的LLTB模型。我们发现模型在爱因斯坦半径中的印记由透镜-源距离驱动，与来自观测者的距离不同，即使在远超欠密度半径的地方，透镜-源距离仍保持对均匀对应物的偏离。我们找到了最大化观测量约束能力的最佳源和透镜红移，并发现有可能在空间数据所达到的精度水平上区分模型，前提是引入对透镜质量的独立约束。
+
+Conclusion Translation:
+在引入对透镜质量的独立约束的前提下，未来空间观测数据的精度水平有可能区分LLTB模型与均匀宇宙模型。
+
+Key Figures:
+
+#### Figure 1
+图1：基准\(\Lambda\) LTB模型（\(\delta_{0}=-0.65\)，\(z_{B}=1.5\)）的局部密度反差\(\delta(t_{0},r)\)和积分密度反差\(\Delta(t_{0},r)\)作为红移的函数。\(\Lambda\) CDM背景对应于\(\delta=\Delta=0\)。
+
+<small>Figure 1 : Local, \(\delta(t_{0},r)\) , and integrated, \(\Delta(t_{0},r)\) , density contrasts of the fiducial \(\Lambda\) LTB model ( \(\delta_{0}=-0.65\) , \(z_{B}=1.5\) ) as functions of redshift. The \(\Lambda\) CDM background corresponds to \(\delta=\Delta=0\) .</small>
+
+#### Figure 2
+表1：vd2020计算中使用的输入参数和导出量。3 3 3 注：上部分对应于渐近FLRW背景的参数，为\(\Lambda\) CDM和\(\Lambda\) LTB模型所共有，而下部分包含表征LTB非均匀性的参数。
+
+<small>Table 1 : Input parameters and derived quantities used in the vd2020 calculations. 3 3 3 Notes. The upper block corresponds to the parameters of the asymptotic FLRW background, common to the \(\Lambda\) CDM and \(\Lambda\) LTB models, while the lower block contains the parameters that characterise the LTB inhomogeneity.</small>
+
+#### Figure 2
+图2：从观测者测量的角直径距离\(D_{A}(0,z)\)，针对三种非均匀性：大过密度（\(\delta_{0}=0.65\)，\(z_{B}=1.5\)；左图）、采用的欠密度（\(\delta_{0}=-0.65\)，\(z_{B}=1.5\)；中图）和较小的欠密度（\(\delta_{0}=-0.65\)，\(z_{B}=0.5\)；右图）。上图：\(\Lambda\) CDM（橙色）和\(\Lambda\) LTB（蓝色）模型的以Mpc为单位的距离。下图：\(\Lambda\) LTB模型相对于\(\Lambda\) CDM参考的百分比相对偏差。虚线垂直线标记每种情况下非均匀性的边界。
+
+<small>Figure 2 : Angular diameter distance measured from the observer, \(D_{A}(0,z)\) , for three inhomogeneities: a large overdensity ( \(\delta_{0}=0.65\) , \(z_{B}=1.5\) ; left panel ), the adopted large underdensity ( \(\delta_{0}=-0.65\) , \(z_{B}=1.5\) ; central panel ), and a smaller underdensity ( \(\delta_{0}=-0.65\) , \(z_{B}=0.5\) ; right panel ). Top panels : Distances in Mpc for the \(\Lambda\) CDM (orange) and \(\Lambda\) LTB (blue) models. Bottom panels : Percentage relative deviation of the \(\Lambda\) LTB model with respect to the \(\Lambda\) CDM reference. The dotted vertical line marks the boundary of the inhomogeneity in each case.</small>
+
+#### Figure 3
+图3：固定透镜在\(z_{L}=0.3\)时，透镜-源角直径距离\(D_{LS}(z_{L},z_{S})\)作为源红移\(z_{S}\)的函数。上图：\(\Lambda\) CDM（橙色）和\(\Lambda\) LTB（蓝色）模型的以Mpc为单位的绝对距离。下图：\(\Lambda\) LTB模型相对于\(\Lambda\) CDM参考的百分比相对偏差。虚线垂直线标记在\(z_{B}=1.5\)处球形欠密度的边界。
+
+<small>Figure 3 : Lens–source angular diameter distances \(D_{LS}(z_{L},z_{S})\) for a fixed lens at \(z_{L}=0.3\) as a function of the source redshift \(z_{S}\) . Top panel : Absolute distance in Mpc for the \(\Lambda\) CDM (orange) and \(\Lambda\) LTB (blue) models. Bottom panel : Percentage relative deviation of the \(\Lambda\) LTB model with respect to the \(\Lambda\) CDM reference. The dotted vertical line marks the boundary of the spherical underdensity at \(z_{B}=1.5\) .</small>
+
+#### Figure 4
+图4：有效透镜距离\(D_{eff}=D_{L}D_{LS}/D_{S}\)，定义于Eq. (15)，作为透镜红移\(z_{L}\)的函数，针对三个示例源在\(z_{S}=1\)（实线）、\(2\)（虚线）和\(3\)（点线）。上图：\(\Lambda\) CDM（橙色）和\(\Lambda\) LTB（蓝色）模型的\(D_{eff}\)以Mpc为单位，每条曲线的最大值用点标记。下图：\(\Lambda\) LTB模型相对于\(\Lambda\) CDM参考的百分比相对偏差。虚线垂直线标记在\(z_{B}=1.5\)处欠密度的边界。
+
+<small>Figure 4 : Effective lensing distance \(D_{eff}=D_{L}D_{LS}/D_{S}\) , defined in Eq. ( 15 ), as a function of lens redshift \(z_{L}\) , for three illustrative sources at \(z_{S}=1\) (solid line), \(2\) (dashed), and \(3\) (dotted). Top panel: \(D_{eff}\) in Mpc for the \(\Lambda\) CDM (orange) and \(\Lambda\) LTB (blue) models, with the maximum of each curve marked by a dot. Bottom panel : Percentage relative deviation of the \(\Lambda\) LTB model with respect to the \(\Lambda\) CDM reference. The dotted vertical line marks the boundary of the underdensity at \(z_{B}=1.5\) .</small>
+
+#### Figure 5
+![Figure 5](https://arxiv.org/html/2611.36560v1/caso_especial.png)
+
+图5：所选配置（\(z_{S}=1.031\)，\(z_{L}=0.542\)）在\(\Lambda\) CDM（上）和\(\Lambda\) LTB（下）模型中的引力透镜映射模拟。左图：源平面，显示Sérsic源，其中虚线曲线界定径向焦散；由于系统的圆对称性，切向焦散在中心退化为一个点。右图：像平面，显示在切向临界曲线（最外层红色虚线）上形成爱因斯坦环；径向临界曲线（最内层红色虚线）由于透镜核心（\(r_{c}>0\)）而存在。
+
+<small>Figure 5 : Gravitational lens mapping simulation for the selected configuration ( \(z_{S}=1.031\) , \(z_{L}=0.542\) ) for the \(\Lambda\) CDM ( top ) and \(\Lambda\) LTB ( bottom ) models. Left panels : Source plane, showing the Sérsic source, where the dashed curve delimits the radial caustic; the tangential caustic degenerates into a point at the centre due to the circular symmetry of the system. Right panels : Image plane, showing the formation of the Einstein ring over the tangential critical curve (outermost red dashed line); the radial critical curve (innermost red dashed line) exists due to the lens core ( \(r_{c}>0\) ).</small>
+
+#### Figure 7
+表2：每个宇宙学模型中最佳配置（\(z_{S}=1.031\)，\(z_{L}=0.542\)）的模拟图像属性。7 7 7 注：列表示角直径距离（以Mpc为单位）、由Eq. 22计算的SIS爱因斯坦半径\(\theta_{E}\)，以及从图像测量的切向临界曲线半径\(\theta_{crit}\)。
+
+<small>Table 2 : Properties of the simulated images for the optimal configuration ( \(z_{S}=1.031\) , \(z_{L}=0.542\) ) in each cosmological model. 7 7 7 Notes. Columns indicate angular diameter distances (in Mpc), SIS Einstein radius \(\theta_{E}\) computed from Eq. 22 , and tangential critical curve radius \(\theta_{crit}\) , measured from the images.</small>
+
+#### Figure 6
+图6：所选配置下爱因斯坦环的平均径向亮度分布（任意单位），针对\(\Lambda\) CDM（橙色）和\(\Lambda\) LTB（蓝色）模型，未显示PSF，对于\(\theta 0\)，因为系统的圆对称性\(I(-\theta)=I(\theta)\)。虚线垂直线标记\(\pm\theta_{crit}\)，即每个模型的切向临界曲线半径，两个峰之间的间隔\(\Delta\theta_{peak}\)在每一半中指示，中心峰对应于强烈去放大的中心像。
+
+<small>Figure 6 : Mean radial brightness profile, in arbitrary units, of the Einstein ring for the selected configuration for the \(\Lambda\) CDM (orange) and \(\Lambda\) LTB (blue) models, shown without PSF for \(\theta 0\) , since by the circular symmetry of the system \(I(-\theta)=I(\theta)\) . The dashed vertical lines mark \(\pm\theta_{crit}\) , the tangential critical curve radius of each model, the separation \(\Delta\theta_{peak}\) between the two peaks is indicated in each half, and the central peak corresponds to the strongly demagnified central image.</small>
+
+</details>
+
+
+### [96] [VENUS: A Census of Strong Lensing in a 60-Cluster JWST Survey](https://arxiv.org/abs/2611.33142)
 *Joseph F. V. Allingham,Lukas J. Furtak,Miriam Golubchik,Ashish K. Meena,Adi Zitrin,John Chisholm,Seiji Fujimoto,Vasily Kokorev,Abdurro'uf,Franz E. Bauer,Maruša Bradač,Gabriel Brammer,Dan Coe,José M. Diego,Henry C. Ferguson,Steven L. Finkelstein,Tiger Yu-Yang Hsiao,Yolanda Jiménez-Teja,José M. Palencia,Gregor Rihtaršič,Chris Willott,Rogier A. Windhorst,Hollis B. Akins,Ricardo O. Amorín,Larry D. Bradley,Chloe M. Cheng,Christopher J. Conselice,David A. Coulter,Pratika Dayal,Guillaume Desprez,Miroslava Dessauges-Zavadsky,Andreas L. Faisst,Qinyue Fei,Brenda Frye,Yuichi Harikane,Jeyhan S. Kartaltepe,Tomokazu Kiyota,Conor Larison,Paulo A. A. Lopes,Ray A. Lucas,Georgios E. Magdis,Nicholas S. Martis,Masami Ouchi,Richard Pan,Casey Papovich,Massimo Pascale,Justin D. R. Pierel,Tom Resseguier,Johan Richard,Massimo Ricotti,Luke Robbins,William Sheu,Fengwu Sun,Felix Vecchi,Brian Welch,Hiroto Yanagisawa*
 
 Main category: astro-ph.CO
@@ -6913,7 +7227,7 @@ Key Figures:
 </details>
 
 
-### [93] [Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos](https://arxiv.org/abs/2611.27249)
+### [97] [Baryon-Enhanced Strong Lensing Signatures of Self-Interacting Dark Matter Subhalos](https://arxiv.org/abs/2611.27249)
 *Meiwen Yang,Daneng Yang,Siyuan Hou,Yi-Ying Wang,Yiping Shu,Yue-Lin Sming Tsai*
 
 Main category: astro-ph.CO
@@ -6992,7 +7306,7 @@ Key Figures:
 </details>
 
 
-### [94] [Multipoles in the IllustrisTNG simulation galaxies and implications for Strong Gravitational Lens modelling in Time-delay Cosmography](https://arxiv.org/abs/2611.17538)
+### [98] [Multipoles in the IllustrisTNG simulation galaxies and implications for Strong Gravitational Lens modelling in Time-delay Cosmography](https://arxiv.org/abs/2611.17538)
 *Abdullah Al Zaif,Suhail Dhawan,Vasily Belokurov,Erin E. Hayes*
 
 Main category: astro-ph.CO
@@ -7079,7 +7393,7 @@ Key Figures:
 </details>
 
 
-### [95] [Euclid Data Release 1 (DR1). Enhancing deep-learning models: the impact of image processing and training data selection for strong-lens detection](https://arxiv.org/abs/2611.17420)
+### [99] [Euclid Data Release 1 (DR1). Enhancing deep-learning models: the impact of image processing and training data selection for strong-lens detection](https://arxiv.org/abs/2611.17420)
 *Euclid Collaboration,M. Fogliardi,P. Holloway,S. Schuldt,P. Rosati,S. H. Vincken,T. Li,N. E. P. Lines,M. Meneghetti,J. W. Nightingale,A. Nersesian,T. E. Collett,A. Verma,L. Bazzanini,G. Angora,P. Bergamini,H. Degaudenzi,G. Despali,R. B. Metcalf,K. Rojas,P. Casenove,L. R. Ecker,M. Grespan,F. Courbin,R. Gavazzi,A. Acebron,G. Di Rosa,B. Altieri,S. Andreon,C. Baccigalupi,M. Baldi,A. Balestra,S. Bardelli,P. Battaglia,A. Biviano,E. Branchini,M. Brescia,S. Camera,V. Capobianco,C. Carbone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,A. Cimatti,C. Colodro-Conde,G. Congedo,L. Conversi,Y. Copin,H. M. Courtois,M. Cropper,A. Da Silva,G. De Lucia,H. Dole,F. Dubath,X. Dupac,S. Escoffier,M. Fabricius,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,F. Finelli,M. Frailis,E. Franceschi,M. Fumana,S. Galeotta,K. George,C. Giocoli,P. Gómez-Alvarez,J. Gracia-Carpio,A. Grazian,F. Grupp,L. Guzzo,W. G. Hartley,S. V. H. Haugan,S. Hemmati,W. Holmes,F. Hormuth,A. Hornstrup,K. Jahnke,M. Jhabvala,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,O. Mansutti,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,E. Merlin,G. Meylan,P. Monaco,M. Moresco,C. Moretti,L. Moscardini,C. Neissner,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,S. Pires,G. Polenta,M. Poncet,L. A. Popa,F. Raison,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,M. Schirmer,P. Schneider,A. Secroun,E. Sihvola,C. Sirignano,G. Sirri,L. Stanco,P. Tallada-Crespí,A. N. Taylor,I. Tereno,S. Toft,R. Toledo-Moreo,F. Torradeflot,I. Tutusaus,J. Valiviita,T. Vassallo,G. Verdoes Kleijn,A. Veropalumbo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,V. Allevato,I. T. Andika,M. Ballardini,S. Borgani,E. Bozzo,C. Burigana,M. Calabrese,A. Cappi,F. Caro,T. Castro,D. Di Ferdinando,J. A. Escartin Vigo,J. García-Bellido,C. M. Gutierrez,A. Hall,Y. Kang,G. Leroy,A. Loureiro,J. F. Macias-Perez,R. Maoli,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,K. Tanidis,M. Tenti,A. Troja,M. Tucci,M. Viel,M. Wiesmann,Abdurro'uf,J. A. Acevedo Barroso,Y. Akrami,M. Archidiacono,G. Aricò,F. Atrio-Barandela,M. Aubert,M. Baes,N. Bartolo,J. R. Bermejo-Climent,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,H. Böhringer,F. Bouchè,M. L. Brown,S. Bruton,A. Calabro,C. S. Carvalho,N. Chartab,F. Cogato,P. Corcho-Caballero,M. Correnti,B. Csizi,O. Cucciati,T. de Boer,F. De Paolis,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,P. -A. Duc,V. Duret,A. Enia,Y. Fang,A. Farina,A. Finoguenov,A. Franco,N. Frusciante,A. Fumagalli,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,C. Hernández-Monteagudo,J. Hjorth,M. Jauzac,J. J. E. Kajava,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,S. Lee,M. D. Lepinzan,G. F. Lesci,J. Lesgourgues,T. I. Liaudat,L. Linke,E. A. Magnier,A. Manjón-García,F. Mannucci,C. J. A. P. Martins,M. Miluzio,G. Morgante,K. Naidoo,P. Natoli,A. Navarro-Alsina,S. Nesseris,L. Nicastro,F. Oppizzi,F. Pace,D. Paoletti,K. Paterson,C. Pattison,A. Pisani,L. Pizzuti,J. J. Popp,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,E. Sellentin,S. Serjeant,L. C. Smith,I. Szapudi,M. Talia,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,C. Uhlemann,C. Valieri,D. Vergani,G. Vernardos,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,A. H. Wright*
 
 Main category: astro-ph.CO
@@ -7154,7 +7468,7 @@ Key Figures:
 </details>
 
 
-### [96] [Euclid Data Release 1 (DR1). NISP spectroscopy of gravitational arcs and multiple images](https://arxiv.org/abs/2611.15891)
+### [100] [Euclid Data Release 1 (DR1). NISP spectroscopy of gravitational arcs and multiple images](https://arxiv.org/abs/2611.15891)
 *Euclid Collaboration,P. Bergamini,P. Rosati,M. Meneghetti,M. Melloni,B. R. Granett,L. Tortorelli,A. Acebron,M. Annunziatella,G. Angora,M. Fogliardi,M. Fumana,M. Scodeggio,M. Talia,M. Bolzonella,A. Enia,E. Franceschi,C. Grillo,L. Bazzanini,S. M. Callegaro,G. Di Rosa,M. D'Addona,L. R. Ecker,R. Gavazzi,G. Granata,N. E. P. Lines,M. Lombardi,J. W. Nightingale,S. Schuldt,S. Serjeant,C. J. Storfer,S. H. Vincken,B. Altieri,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,A. Balestra,S. Bardelli,P. Battaglia,A. Biviano,E. Branchini,M. Brescia,J. Brinchmann,S. Camera,V. Capobianco,C. Carbone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,K. C. Chambers,A. Cimatti,C. Colodro-Conde,G. Congedo,C. J. Conselice,L. Conversi,Y. Copin,A. Costille,F. Courbin,H. M. Courtois,J. -G. Cuby,H. Degaudenzi,S. de la Torre,G. De Lucia,H. Dole,F. Dubath,X. Dupac,S. Dusini,S. Escoffier,M. Farina,R. Farinelli,S. Ferriol,F. Finelli,N. Fourmanoit,M. Frailis,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,J. Gracia-Carpio,A. Grazian,F. Grupp,L. Guzzo,S. Gwyn,W. G. Hartley,S. V. H. Haugan,G. Helou,S. Hemmati,J. Hoar,H. Hoekstra,W. Holmes,F. Hormuth,A. Hornstrup,K. Jahnke,M. Jhabvala,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,V. Le Brun,D. Le Mignant,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,E. Merlin,G. Meylan,J. J. Mohr,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,E. Munari,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,S. Pires,G. Polenta,M. Poncet,L. A. Popa,L. Pozzetti,F. Raison,R. Rebolo,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,C. Surace,P. Tallada-Crespí,A. N. Taylor,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,A. Tsyganov,I. Tutusaus,J. Valiviita,T. Vassallo,A. Veropalumbo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,E. Zucca,M. Ballardini,S. Borgani,E. Bozzo,C. Burigana,R. Cabanac,A. Cappi,F. Caro,T. Castro,D. Di Ferdinando,J. A. Escartin Vigo,J. García-Bellido,T. Gasparetto,C. M. Gutierrez,A. Loureiro,J. Macias-Perez,R. Maoli,R. B. Metcalf,A. A. Nucita,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,J. A. Acevedo Barroso,Y. Akrami,I. T. Andika,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,M. Baes,D. Bertacca,M. Bethermin,F. Beutler,L. Blot,H. Böhringer,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,Y. Charles,F. Cogato,T. E. Collett,S. Conseil,A. R. Cooray,P. Corcho-Caballero,B. Csizi,O. Cucciati,H. Dannerbauer,T. de Boer,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,P. -A. Duc,V. Duret,M. Y. Elkhashab,Y. Fang,A. Farina,A. Finoguenov,A. Franco,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,A. Hall,N. A. Hatch,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,G. Maggio,E. A. Magnier,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Miluzio,G. Morgante,K. Naidoo,P. Natoli,A. Navarro-Alsina,A. Nersesian,S. Nesseris,L. Nicastro,F. Oppizzi,F. Pace,E. Palazzi,D. Paoletti,F. Passalacqua,K. Paterson,C. Pattison,A. Pisani,D. Potter,G. W. Pratt,S. Quai,M. Radovich,F. Ricci,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,F. Shankar,L. C. Smith,J. G. Sorce,S. A. Stanford,I. Szapudi,K. Tanidis,C. Tao,G. Testera,R. Teyssier,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,P. Vielzeuf,E. Vilenius,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,A. H. Wright,H. W. Yeung,D. Scott*
 
 Main category: astro-ph.CO
@@ -7212,314 +7526,5 @@ Key Figures:
 表1：所分析强透镜系统的天球坐标和红移。1 1 1 注。系统 ID 和引力透镜中心的天球坐标列于前三列。第四列报告来自文献的偏转体红移 \(z_{{d}}\)，第五列给出从 Euclid 数据导出的透镜背景源的光谱红移 \(z_{{s}}^{{sp}}\)。第六列列出光谱曝光次数 \(N_{{exp}}\)，每次积分时间为 550 秒，堆叠以生成图1、2、3和4中所示的发射线图。最后一列给出透镜像的 \(H_{\scriptscriptstyleE}\) 星等，分别在图1、2和3的左下方面板所示的绿色孔径内测量。对于 PS1J1821+7130，所引值对应于爱因斯坦环的积分星等。参考文献。(a) 来自 Bayliss et al. (2016) 的光谱红移，(b) 来自 Gioia et al. (1995) 的光谱红移，(c) 来自 Wen and Han (2024) 的测光红移，(d) 来自 DESI DR1（DESI Collaboration et al. 2026）的光谱红移。
 
 <small>Table 1: Celestial coordinates and redshifts of the analysed strong lensing systems. 1 1 1 Notes. The system IDs and celestial coordinates of the gravitational lens centres are listed in the first three columns. The fourth column reports the deflector redshifts, \(z_{{d}}\) , from the literature, while the fifth column gives the spectroscopic redshifts of the lensed background sources, \(z_{{s}}^{{sp}}\) , derived from the Euclid data. The sixth column lists the number of spectroscopic exposure, \(N_{{exp}}\) , each with an integration time of 550 seconds, stacked to generate the emission-line maps shown in Figs. 1 , 2 , 3 , and 4 . The last column gives the \(H_{\scriptscriptstyleE}\) magnitudes of the lensed images, measured within the green apertures shown in the bottom-left panels of Figs. 1 , 2 , and 3 , respectively. For PS1J1821+7130, the quoted value corresponds to the integrated magnitude of the Einstein ring. References. (a) Spectroscopic redshift from Bayliss et al. (2016) , (b) Spectroscopic redshift from Gioia et al. (1995) , (c) Photometric redshift from Wen and Han (2024) , and (d) Spectroscopic redshift from DESI DR1 ( DESI Collaboration et al. 2026 ) .</small>
-
-</details>
-
-
-### [97] [VENUS: Strong Lens Mass Models and Einstein Radii of 60 Galaxy Clusters](https://arxiv.org/abs/2611.08630)
-*Masamune Oguri,Vasily Kokorev,Shun Nishida,Yoshinobu Fudamoto,Seiji Fujimoto,Dan Coe,Johan Richard,Jose M. Diego,Fengwu Sun,Lukas J. Furtak,Maruša Bradač,Larry D. Bradley,John Chisholm,Christopher J. Conselice,Miroslava Dessauges-Zavadsky,Henry C. Ferguson,Steven L. Finkelstein,Brenda L. Frye,Mauro González-Otero,Tiger Yu-Yang Hsiao,Kotaro Kohno,Ray A. Lucas,José M. Palencia,Richard Pan,Massimo Ricotti,Gregor Rihtaršič,Luke Robbins,Chris Willott*
-
-Main category: astro-ph.CO
-
-Recommendation: ★★★★★ (92/100) - 该文是JWST VENUS计划对60个星系团开展强引力透镜质量建模，拟合约4500个多重像并统计爱因斯坦半径分布，直接落在用户核心领域强引力透镜之内；作者Seiji Fujimoto为画像核心作者，方法（glafic参数化质量建模、多重像拟合）与用户透镜研究高度一致，且为后续高红移源研究提供透镜参考，与用户高红移星系研究兴趣衔接良好。
-
-TL;DR: 本文利用JWST VENUS计划对60个星系团进行强引力透镜质量建模，约4500个多重像（其中约1150个为JWST新发现）拟合得到高透镜强度星系团的精细质量模型，爱因斯坦半径中位数约30''、最大可达60''（源红移9），与标准冷暗物质模型完全一致。
-
-
-<details>
-  <summary>Details</summary>
-Motivation: VENUS（Vast Exploration for Nascent, Unexplored Sources）是JWST多轮次Treasury计划，其目标星系团依据高透镜强度挑选，因此具备大量多重像，为在极高放大区域研究早期宇宙暗弱源提供理想实验室；本文旨在为这60个星系团建立精细强透镜质量模型，以支撑后续高红移源的科学分析。
-
-Method: 使用glafic软件对60个星系团做参数化强透镜质量建模，拟合约4500个多重像的位置（其中约1150个借助JWST多波段图像新证认），每个星系团平均约50个多重像；采用Jackknife方法对模型进行验证，并统计爱因斯坦半径分布、高放大（|μ|>10）区域面积，与标准冷暗物质模型的预言进行比较。
-
-Result: 模型通过Jackknife检验；在源红移z=9下爱因斯坦半径中位数约30''，分布延伸至约60''，确认其透镜强度居已知星系团前列。MACS J0717.5+3745、MACS J0600.1−2008和PLCK G287.0+32.9具有最大的爱因斯坦半径及最大的高放大区域面积。观测到的爱因斯坦半径分布与标准冷暗物质模型完全相符。
-
-Conclusion: VENUS 60个星系团的强透镜质量建模给出了迄今透镜强度最高的一批星系团模型，可作为JWST高红移源研究的透镜参考；其爱因斯坦半径统计与标准冷暗物质宇宙学预言一致，未发现需要偏离该模型的证据。
-
-Abstract: We present the strong lens mass modeling result of 60 galaxy clusters targeted by Vast Exploration for Nascent, Unexplored Sources (VENUS), the James Webb Space Telescope (JWST) multi-epoch Treasury program. We obtain refined mass models for the 60 clusters with the glafic software by fitting positions of $\sim 4500$ multiple images, $\sim 1150$ of which are newly identified multiple images with help of multi-band JWST images. Each cluster contains typically $\sim 50$ multiple images, thanks to the selection of target clusters based on their high lensing strengths. We validate our models with the Jackknife method. The median Einstein radius is $\sim 30''$ and the distribution of the Einstein radii extends out to $\sim 60''$ for the source redshift of 9, which confirms that their lensing strengths are indeed among the highest known to date. For the source redshift of 9, we identify MACS J0717.5+3745, MACS J0600.1$-$2008, and PLCK G287.0+32.9 as clusters with the largest Einstein radii as well as the largest areas of the high-magnification ($|μ|>10$) regions. We find that the observed Einstein radii of VENUS clusters are fully compatible with the standard cold dark matter model.
-
-Abstract Translation:
-我们展示了由詹姆斯·韦布空间望远镜（JWST）多历元财政部项目“新生未探索源大规模探索”（VENUS）所观测的60个星系团的强透镜质量建模结果。我们利用glafic软件，通过拟合约4500个多重像的位置，获得了这60个星系团的精细质量模型，其中约1150个多重像是借助JWST多波段图像新识别出的。由于目标星系团是基于其高透镜强度筛选的，每个星系团通常包含约50个多重像。我们采用Jackknife方法验证了模型。对于源红移为9的情况，爱因斯坦半径的中位数约为30角秒，且爱因斯坦半径分布延伸至约60角秒，这证实了它们的透镜强度确实属于迄今已知的最高之列。对于源红移为9，我们确定MACS J0717.5+3745、MACS J0600.1$-$2008和PLCK G287.0+32.9为具有最大爱因斯坦半径以及最大高放大率（$|\mu|>10$）区域面积的星系团。我们发现VENUS星系团观测到的爱因斯坦半径与标准冷暗物质模型完全一致。
-
-Conclusion Translation:
-VENUS 60个星系团的强透镜质量建模给出了迄今透镜强度最高的一批星系团模型，可作为JWST高红移源研究的透镜参考；其爱因斯坦半径统计与标准冷暗物质宇宙学预言一致，未发现需要偏离该模型的证据。（基于可用摘要）
-
-Key Figures:
-
-#### Figure 1
-![Figure 1](https://arxiv.org/html/2611.08630v1/jwst_images.png)
-
-图1：60个VENUS星系团的JWST F200W图像，叠加了源红移\(z_{{s}}=9\)时最佳拟合模型的临界曲线。北向上，东向左。每个面板的大小为\(120^{\prime\prime}\times 120^{\prime\prime}\)，并以表2.3中列出的参考坐标为中心。
-
-<small>Figure 1: JWST F200W images of 60 VENUS clusters with critical curves of best-fitting models for the source redshift \(z_{{s}}=9\) overlaid. North is up and east is to the left. Each panel has the size of \(120^{\prime\prime}\times 120^{\prime\prime}\) and is centered at the reference coordinates listed in Table 2.3 .</small>
-
-#### Figure 2
-图2：多重像数量\(N_{{img}}\)的直方图。垂直虚线表示中位数。
-
-<small>Figure 2: The histogram of the numbers of multiple images \(N_{{img}}\) . The vertical dashed line indicates the median value.</small>
-
-#### Figure 3
-图3：强透镜系统数量\(N_{{sys}}\)和具有光谱红移的系统数量\(N_{{spec}}\)的直方图。垂直虚线表示中位数。
-
-<small>Figure 3: The histograms of the numbers of strongly lensed systems \(N_{{sys}}\) and those with spectroscopic redshifts \(N_{{spec}}\) . The vertical dashed lines indicate the median values.</small>
-
-#### Figure 4
-图4：观测与模型预测的多重像位置差异的均方根\(\Delta_{{rms}}\)的直方图。垂直虚线表示中位数。
-
-<small>Figure 4: The histograms of the root-mean-square of differences between observed and model-predicted multiple image positions \(\Delta_{{rms}}\) . The vertical dashed line indicates the median value.</small>
-
-#### Figure 5
-图5：多重像数量\(N_{{img}}\)与观测和模型预测的多重像位置差异的均方根\(\Delta_{{rms}}\)的分布。
-
-<small>Figure 5: The distribution of the numbers of multiple images \(N_{{img}}\) and the root-mean-square of differences between observed and model-predicted multiple image positions \(\Delta_{{rms}}\) .</small>
-
-#### Figure 6
-图6：观测与模型预测的多重像差异的均方根\(\Delta_{{rms}}\)作为源红移\(z_{{s}}\)的函数，其中\(z_{{s}}\)取自最佳拟合质量模型得到的值。我们使用\(\Delta(\log z_{{s}})=0.2\)的箱宽来推导每个箱的\(\Delta_{{rms}}\)。单个多重像的偏移用灰色圆圈表示。
-
-<small>Figure 6: The root-mean-square of differences between observed and model-predicted multiple image \(\Delta_{{rms}}\) as a function of the source redshift \(z_{{s}}\) , where \(z_{{s}}\) are taken from values obtained by the best-fitting mass model. We use the bin width of \(\Delta(\log z_{{s}})=0.2\) to derive \(\Delta_{{rms}}\) for each bin. The offsets for individual multiple images are shown by gray circles.</small>
-
-#### Figure 7
-图7：多重像数量\(N_{{img}}\)与Jackknife分布的标准差\(\sigma_{{JK}}\)的分布。水平点线显示\(\sigma_{{JK}}=1\)，这是当质量模型没有过拟合时\(\sigma_{{JK}}\)的预期值。
-
-<small>Figure 7: The distribution of the numbers of multiple images \(N_{{img}}\) and the standard deviation of the Jackknife distribution \(\sigma_{{JK}}\) . The horizontal dotted line shows \(\sigma_{{JK}}=1\) , which is an expected value of \(\sigma_{{JK}}\) when the mass model does not suffer from overfitting.</small>
-
-#### Figure 8
-图8：源红移\(z_{{s}}=1\)（红色）和\(9\)（蓝色）时爱因斯坦半径的直方图。垂直虚线表示中位数。
-
-<small>Figure 8: The histogram of the Einstein radii for the source redshifts of \(z_{{s}}=1\) ( red ) and \(9\) ( blue ). The vertical dashed lines indicate the median values.</small>
-
-</details>
-
-
-<div id='astro-ph.HE'></div>
-
-# astro-ph.HE [[Back]](#toc)
-
-### [98] [Probing the X-Ray Structure of the $z = 2.38$ Strongly Lensed Quasar J1721+8842, the First Einstein Zig-Zag Lens, Down to $140\ \mathrm{pc}$](https://arxiv.org/abs/2611.31386)
-*Charlotte A. Eades,Júlia M. Sisk-Reynés,Daniel A. Schwartz,Anna Barnacka*
-
-Main category: astro-ph.HE
-
-Recommendation: ★★★★★ (92/100) - 该文是强引力透镜研究，针对z=2.38六重透镜类星体J1721+8842（首个爱因斯坦之字形透镜），用六个像建模透镜质量分布并结合Chandra射线追踪定位X射线结构，属于用户核心的强引力透镜方向，且涉及高红移（宇宙正午）天体，与画像高度契合；但科学目标偏AGN X射线结构与喷流/双AGN探测，而非用户更侧重的星系动力学、多相气体或暗物质子晕，方法上以点源透镜建模为主，故未给满分。
-
-TL;DR: 该论文利用强引力透镜放大效应，将Chandra对z=2.38六重透镜类星体J1721+8842的X射线观测与透镜模型结合，在亚千秒差距尺度上约束其X射线结构，未发现kpc级喷流、外流或双AGN的证据。
-
-
-<details>
-  <summary>Details</summary>
-Motivation: 亚千秒差距尺度的AGN X射线结构（外流、喷流、双AGN）对理解AGN演化及其对宿主星系的影响至关重要。但Chandra在宇宙学距离上角分辨率不足（0.5″），z>0.1时需毫角秒分辨率才能分辨sub-kpc尺度，因此需要借助强引力透镜的空间放大效应。
-
-Method: 以z=2.38的六重透镜类星体J1721+8842为对象，用五个Gaia DR3像（A–E）和一个HST像（F）建模透镜质量分布，毫角秒精度重现Gaia像位置；再将Chandra archival观测的射线追踪模拟与透镜模型位置预测结合，采用双最大似然分析定位X射线质心相对于光学发射的位置。
-
-Result: X射线质心被约束在0.017″×0.004″（139×30 pc）的椭圆内，距光学源位置仅0.005″（44 pc）；软/硬X射线与光学源在源平面重建中位置重合（1σ置信度）。未发现投影间距超过140 pc的kpc级X射线喷流、外流或双AGN。
-
-Conclusion: 该方法在宇宙学距离上将Chandra的有效角分辨率提升约30倍，使得在"宇宙正午"时期研究亚千秒差距AGN X射线结构成为可能。
-
-Abstract: Sub-kiloparsec X-ray structures in active galactic nuclei (AGN), including outflows, jets, and dual AGN, provide key insights into their evolution and influence on host galaxies. In the local universe, Chandra X-ray Observatory's state-of-the-art $0.5''$ angular resolution has resolved these structures, but at $z > 0.1$, milliarcsecond resolution is required to spatially resolve sub-kpc scales. We leverage the spatial amplification by strong gravitational lensing to investigate the X-ray structure of J1721+8842, a $z=2.38$ quasar lensed into six images. To reconstruct the optical emission position, we model the lensing mass distribution using the six quasar images, five detected by Gaia Data Release 3 (A-E) and one by HST (F). Our model reproduces the five Gaia image positions to milliarcsecond precision. To locate the X-ray emission relative to the optical, we combine ray-trace simulations of archival Chandra observations with the lens model image position predictions using a double maximum-likelihood analysis. We constrain the X-ray centroid within a $0.017''\times0.004''\ (139\times30\ \mathrm{pc})$ ellipse centered $0.005''\ (44\ \mathrm{pc})$ away from the optical source position. Source-plane reconstructions of the soft-X-ray and hard-X-ray to optical sources demonstrate these emission regions are cospatial, allowing the optical source at $1σ$ confidence. These results indicate no evidence for kpc-scale X-ray jets, outflows, or dual AGN with projected separations exceeding $140\ \mathrm{pc}$. This method improves Chandra's effective angular resolution by a factor of 30 at cosmological distances, enabling studies of sub-kpc AGN X-ray structure at cosmic noon.
-
-Abstract Translation:
-活动星系核（AGN）中亚千秒差距尺度的X射线结构，包括外流、喷流和双AGN，为了解其演化及对宿主星系的影响提供了关键信息。在本地宇宙中，钱德拉X射线天文台最先进的$0.5''$角分辨率已能分辨这些结构，但在$z > 0.1$时，需要毫角秒分辨率才能空间分辨亚千秒差距尺度。我们利用强引力透镜的空间放大效应来研究J1721+8842的X射线结构，这是一个$z=2.38$、被透镜成六个像的类星体。为了重建光学发射位置，我们使用六个类星体像（其中五个由Gaia Data Release 3探测到（A-E），一个由HST探测到（F））对透镜质量分布进行建模。我们的模型以毫角秒精度再现了五个Gaia像的位置。为了确定X射线发射相对于光学发射的位置，我们将档案钱德拉观测的射线追踪模拟与透镜模型像位置预测相结合，使用双最大似然分析。我们将X射线质心限制在一个$0.017''\times0.004''\ (139\times30\ \mathrm{pc})$的椭圆内，该椭圆中心距离光学源位置$0.005''\ (44\ \mathrm{pc})$。软X射线和硬X射线到光学源的源平面重建表明这些发射区域是共位的，在$1σ$置信度下允许光学源。这些结果表明没有证据表明存在投影分离超过$140\ \mathrm{pc}$的千秒差距尺度X射线喷流、外流或双AGN。该方法在宇宙学距离上将钱德拉的有效角分辨率提高了30倍，使得在宇宙正午时期研究亚千秒差距AGN X射线结构成为可能。
-
-Conclusion Translation:
-基于现有摘要：该方法在宇宙学距离上将Chandra的有效角分辨率提升约30倍，使得在“宇宙正午”时期研究亚千秒差距AGN X射线结构成为可能。
-
-Key Figures:
-
-#### Figure 1
-![Figure 1](https://arxiv.org/html/2611.31386v1/rgb_cutout_gaiapoints.png)
-
-图1：J1721的HST合成图像，显示了F160W（红）、F475X（蓝）和F814W（绿）滤光片。红色十字对应于透镜类星体像，其天体测量位置由Gaia DR3报告（像A–E），像F由HST报告。两条红色弧是$z=1.885$偏转体被$z=0.184$偏转体透镜成像的结果，如正文（第II节）所述。白色虚线箭头显示了图2观察系统的方向。
-
-<small>Figure 1 : Composite HST image of J1721 showing the F160W (red), F475X (blue), and F814W (green) filters. The red crosses correspond to the lensed quasar images with the astrometric positions reported by Gaia DR3 (images A – E), and HST for image F. The two red arcs are lensed images of the \(z=1.885\) deflector by the \(z=0.184\) deflector, as described in the text (Section II ). The white dashed arrows show the direction Figure 2 looks across the system.</small>
-
-#### Figure 2
-表1：J1721在光学波段观测到的像位置。这些位置及其不确定性被用作本工作推断的透镜模型的约束。赤经和赤纬的偏移量以像A为基准计算，如Sisk-Reynés等人[62]所述，其中赤经偏移量乘以cos(Decl.)。像A的ICRS坐标为$260.4541941^{\circ},\ 88.70621466^{\circ}$。
-
-<small>Table 1 : Image positions of J1721 observed in the optical band. These positions and their uncertainties are used as constraints for the lens model inferred in this work. The shifts in RA and Decl. are calculated from image A as in Sisk-Reynés et al. [62] , where the shifts in RA are multiplied by cos(Decl.). The ICRS coordinates of image A are \(260.4541941^{\circ},\ 88.70621466^{\circ}\) .</small>
-
-#### Figure 3
-表2：J1721的档案Chandra观测。仅ObsID 23827和26415用于第V节所述的天体测量分析。
-
-<small>Table 2 : Archival Chandra observations of J1721. Only ObsIDs 23827 and 26415 are used for the astrometric analysis described in Section V .</small>
-
-#### Figure 2
-图2：本工作假设的透镜模型配置的侧视图（沿图1中白色虚线箭头方向）。灰色圆圈代表两个偏转体，黑点代表源类星体，蓝色圆圈代表虚像，红色圆圈代表六个透镜像。蓝色点划线对应于在远处偏转体处创建的虚像，而黑色实线展示了光通过系统的路径。黑色虚线追踪到六个透镜像被观测到的位置。距离和角度未按比例绘制。
-
-<small>Figure 2 : Edge-on view (in the direction of the white dashed arrows in Figure 1 ) of the lens model configuration assumed in this work. The gray circles represent the two deflectors, the black dot represents the source quasar, the blue circles represent the virtual images, and the red circles represent the six lensed images. The blue dot-dash lines correspond to the virtual images created at the distant deflector, while the solid black lines demonstrate the path light is taking through the system. The dashed black lines trace to where the six lensed images are observed. The distances and angles are not to scale.</small>
-
-#### Figure 3
-![Figure 3](https://arxiv.org/html/2611.31386v1/full_lens_model.png)
-
-图3：本工作推断的透镜模型的源平面和像平面重建。左上：$z=0.184$偏转体的重建，其中像平面显示了观测到的（橙色）和模型预测的（蓝色）透镜像位置。对于Gaia探测到的五个透镜像，蓝色和橙色十字重叠，而天体测量不确定性太小而无法分辨。A-E的模型图像在这些不确定性范围内重现。像A-D映射到内焦散线内的源位置（绿色星号），而像E和F映射到另一个源位置。右下：$z=1.885$偏转体的重建，显示了来自先前模型的两个虚像（绿色星号）如何映射到类星体平面以提供光学源位置。
-
-<small>Figure 3 : Source-plane and image-plane reconstructions for the lens model inferred in this work. Upper left: reconstructions for the \(z=0.184\) deflector, where the image plane shows the observed (orange) and model-predicted (blue) lensed image positions. The blue and orange crosses overlap for the five lensed images detected by Gaia , while the astrometric uncertainties are too small to appreciate. The model images for A-E are reproduced within these uncertainties. Images A-D map to the source position (green star) inside the inner caustic, while images E and F map to the other source position. Lower right: reconstructions for the \(z=1.885\) deflector, showing how the two virtual images (green stars) from the previous model map into the quasar plane to provide the optical source position.</small>
-
-#### Figure 6
-表3：近处偏转体（D1）、远处偏转体（D2）、四重透镜虚像（V1）、双重透镜虚像（V2）以及透镜模型返回的源类星体的最佳拟合参数。$\theta_{E}$由Gravlens中的质量参数$b^{\prime}$通过关系$\theta_{E}=b^{\prime}\sqrt{1-e}$计算得出。误差棒来自第IV.1节讨论的MCMC分析。$\Delta{R.A.}$和$\Delta{Decl.}$是从$z=0.184$像平面中像A的位置测量的，该位置设为(0,0)。PA ϵ和PA γ从北向东测量。
-
-<small>Table 3: Best-fit parameters for the nearby deflector (D1), distant deflector (D2), quadruply lensed virtual image (V1), doubly lensed virtual image (V2), and the source quasar returned from the lens model. \(\theta_{E}\) is calculated from the mass parameter \(b^{\prime}\) in Gravlens with the relationship \(\theta_{E}=b^{\prime}\sqrt{1-e}\) . The error bars come from the MCMC analysis as discussed in Section IV.1 . \(\Delta{R.A.}\) and \(\Delta{Decl.}\) are measured from the position of image A in the \(z=0.184\) image plane, which is set to (0,0). PA ϵ and PA γ are measured east of north.</small>
-
-#### Figure 4
-![Figure 4](https://arxiv.org/html/2611.31386v1/xray_obs_and_sim.png)
-
-图4：左：J1721的$0.5-7\ {keV}$ Chandra观测（ObsID 26415），以$0\farcs 25$像素分箱。用于提取第III.2节所述光谱的区域由黑色圆圈显示。右：将ObsID 26415的1000次合并模拟放置在Gaia和HST给出的位置上的结果。当且仅当光学源和X射线源重合时，这种模拟X射线图像的配置将与观测到的X射线图像（左）相同。黑色圆圈对应于与左图相同的区域。区域与模拟图像位置之间的系统偏移是由于Chandra绝对指向的误差（本例中为$0\farcs 4$）。为了解决这一偏移，我们通过第一次ML分析将观测数据相对于预测数据在ICRS坐标中配准到约15 mas的精度，对每个假定源位置如第V节步骤(iv)所述。
-
-<small>Figure 4 : Left: \(0.5-7\ {keV}\) Chandra observation (ObsID 26415) of J1721 binned in \(0\farcs 25\) pixels. The regions used to extract the spectra described in Section III.2 are shown by the black circles. Right: The result of 1 000 merged simulations of ObsID 26415 placed at the positions given by Gaia and HST . This configuration of simulated X-ray images would be the same as the observed X-ray image (left) if and only if the optical and X-ray sources are coincident. The black circles correspond to the same regions as the left plot. The systematic offset between the regions and the simulated image positions is due to the error in Chandra’s absolute pointing ( \(0\farcs 4\) in this case). To resolve this offset we register the observed data relative to the predicted data in ICRS coordinates to a precision of about 15 mas by the first ML analysis for each putative source position as detailed in step (iv) in Section V .</small>
-
-#### Figure 4
-表4：ObsID 26415和23827中X射线图像的流量和光子指数。显示了宽带（$0.5-7\ {keV}$）、硬带（$2-7\ {keV}$）和软带（$0.5-2\ {keV}$）流量。$\Gamma_{X}$的不确定性为$1\sigma$置信水平，流量不确定性取自$\sqrt{N}$（其中$N$为X射线计数数）。ObsID 26415和提取区域如图4所示。
-
-<small>Table 4 : Fluxes and photon indices of the X-ray images in ObsIDs 26415 and 23827. The broadband ( \(0.5-7\ {keV}\) ), hard band ( \(2-7\ {keV}\) ), and soft band ( \(0.5-2\ {keV}\) ) fluxes are shown. The uncertainties in \(\Gamma_{X}\) are the \(1\sigma\) confidence level, and the flux uncertainties are taken from \(\sqrt{N}\) (where \(N\) is the number of X-ray counts). ObsID 26415 and the extraction regions are shown in Figure 4 .</small>
-
-</details>
-
-
-<div id='astro-ph.IM'></div>
-
-# astro-ph.IM [[Back]](#toc)
-
-### [99] [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363)
-*Xiaoyue Cao,Ran Li,Yunlong Yin,Rui Li,Liang Gao*
-
-Main category: astro-ph.IM
-
-Recommendation: ★★★★★ (96/100) - 该文直接面向星系-星系强透镜的自动化前向建模，使用椭圆幂律质量剖面、外部剪切与像素化源重建，并在Euclid Q1 A级透镜样本上完成巡天规模建模与子结构筛查，与用户核心方向（强引力透镜、Euclid、暗物质子结构）高度一致。
-
-TL;DR: 提出Lens-Orchestra，用多模态大语言模型智能体团队与多阶段强透镜前向建模耦合，实现从自然语言指令到自动化伽马星系强透镜物理建模的全流程，在185个Euclid Q1 A级候选体上无人工干预完成149次拟合，其中140个模型可用、126个达到噪声级残差的I级拟合。
-
-
-<details>
-  <summary>Details</summary>
-Motivation: 大规模巡天将发现约10^5个星系-星系强透镜，瓶颈从探测转向可靠物理建模；传统前向建模流程依赖逐例专家判断和手工调参（掩膜污染源、初始化先验、诊断非物理拟合、重配失败运行），难以扩展到巡天规模。
-
-Method: 将多模态LLM智能体团队与多阶段物理建模流程耦合：采用椭圆幂律质量剖面、外部剪切和像素化源重建；通过自然语言指令启动工作流，智能体自动完成掩膜、先验初始化、拟合诊断与失败重配；另设专用残差筛查智能体用于筛选低质量微扰体候选。对185个Euclid Q1 A级透镜候选体进行无人干预建模，并进行独立人工评估与分层贝叶斯推断。
-
-Result: 完成149次拟合，人工评估确认140个可用模型（含126个I级、残差达噪声水平），仅6.0%的完成拟合不可接受，36次中止运行均获认可；140个可用系统的有效爱因斯坦半径与官方Q1模型一致（中位偏差+0.12%，典型离散2.73%）；126个仅成像I级拟合的分层推断给出质量密度斜率均值2.002±0.009，本征散布0.074(+0.007/-0.006)；残差筛查智能体选出两个低质量微扰体候选用于参数化与自由形式子结构建模，虽均未确认，但展示了自动化筛选如何将计算密集的子结构分析聚焦到少数有希望系统。
-
-Conclusion: 将多模态智能体与显式前向建模耦合，可实现准确、巡天规模的强透镜分析，覆盖从宏观质量剖面到小尺度暗物质子结构的研究层次。
-
-Abstract: Ongoing and forthcoming wide-field surveys will discover $O(10^5)$ galaxy-galaxy strong lenses, shifting the main bottleneck from detection to reliable physical modeling. Conventional forward-modeling pipelines still rely on case-by-case expert judgment and manual tuning to mask contaminants, initialize priors, diagnose unphysical fits, and reconfigure failed runs. We present Lens-Orchestra, an automated workflow coupling a team of multimodal large language model agents to multi-stage physical modeling with elliptical power-law mass profiles, external shear, and pixelized source reconstructions. Launched via natural-language instructions, it modeled 185 Euclid Quick Data Release (Q1) grade-A lens candidates with published mass models without human intervention, completing 149 fits. Independent human evaluation confirmed 140 usable models, including 126 grade-I fits with noise-level residuals (with only 6.0% of completed fits unacceptable), and endorsed all 36 halted runs. Across the 140 usable systems, effective Einstein radii match released Q1 models (+0.12% median offset; 2.73% typical scatter), while hierarchical inference on the 126 grade-I imaging-only fits yields a mean mass-density slope of $2.002 \pm 0.009$ (intrinsic scatter $0.074^{+0.007}_{-0.006}$). A dedicated residual-screening agent also guided the selection of two candidate low-mass perturbers for parametric and free-form substructure modeling; although neither was confirmed, this end-to-end search illustrates how automated screening focuses computationally intensive substructure analyses on a few promising systems. Coupling multimodal agents to explicit forward modeling thus enables accurate, survey-scale lens analysis from macro mass profiles to small-scale dark matter structure.
-
-Abstract Translation:
-正在进行的和即将开展的宽视场巡天将发现 $O(10^5)$ 个星系-星系强透镜，使主要瓶颈从探测转向可靠的物理建模。传统的前向建模流程仍然依赖逐例专家判断和手动调参来掩蔽污染源、初始化先验、诊断非物理拟合以及重新配置失败的运行。我们提出了 Lens-Orchestra，一个自动化工作流，将一组多模态大语言模型智能体与采用椭圆幂律质量剖面、外部剪切和像素化源重建的多阶段物理建模相耦合。通过自然语言指令启动，它在无人工干预的情况下对 185 个已发表质量模型的 Euclid 快速数据发布（Q1）A 级透镜候选体进行了建模，完成了 149 次拟合。独立人工评估确认了 140 个可用模型，其中包括 126 个具有噪声水平残差的 I 级拟合（仅 6.0% 的已完成拟合不可接受），并认可了所有 36 次中止的运行。在 140 个可用系统中，有效爱因斯坦半径与已发布的 Q1 模型相匹配（中位偏移 +0.12%；典型离散 2.73%），而对 126 个 I 级纯成像拟合的层级推断得出平均质量密度斜率 $2.002 \pm 0.009$（内禀离散 $0.074^{+0.007}_{-0.006}$）。一个专门的残差筛查智能体还指导了两个候选低质量扰动体的选择，用于参数化和自由形式子结构建模；尽管两者均未被确认，这一端到端搜索说明了自动化筛查如何将计算密集的子结构分析聚焦于少数有希望的系统。因此，将多模态智能体与显式前向建模相耦合，能够实现从宏观质量剖面到小尺度暗物质结构的准确、巡天规模的透镜分析。
-
-Conclusion Translation:
-基于可用摘要：将多模态智能体与显式前向建模耦合，可实现准确、巡天规模的强透镜分析，覆盖从宏观质量剖面到小尺度暗物质子结构的研究层次。
-
-Key Figures:
-
-#### Figure 1
-图 1：Lens-Orchestra 自动化工作流示意图。一个编排智能体在无人工干预的情况下，协调专门的多模态子智能体完成建模前检查和六个建模阶段（阶段 A–M3；左侧）。三个独立的视觉检查智能体通过多数投票综合其评估，以掩蔽污染源、估计视觉爱因斯坦半径先验，并筛选出复杂或模糊的系统供人工审查。随后每个阶段执行阶段内循环（右侧）：建模步骤使用 TinyLensGPU 和 nautilus 执行物理拟合（阶段 A 和 M0–M3），或在透镜光减除后的图像上构建弧掩模（阶段 B），之后由阶段专家智能体评估掩模、图像、残差、重建源和后验，以接受该阶段并推进（在阶段 M3 后交付最终的 EPL+shear 模型）、调整允许的设置并重试（琥珀色循环），或中止运行并将系统标记供人工审查。所有配置、诊断信息和决策理由均保留以供可选的人工检查。
-
-<small>Figure 1: Schematic of the Lens-Orchestra automated workflow. An orchestrating agent coordinates specialized multimodal subagents across pre-modeling inspection and six modeling stages (Stages A–M3; left) without human intervention. Three independent visual-inspection agents combine their assessments by majority vote to mask contaminants, estimate a visual Einstein-radius prior, and screen out complex or ambiguous systems for human review. Each stage then executes the within-stage loop (right): the modeling step performs a physical fit with TinyLensGPU and nautilus (Stages A and M0–M3) or constructs the arc mask on the lens-light-subtracted image (Stage B), after which a stage-specialist agent evaluates the masks, images, residuals, reconstructed source, and posteriors to either accept the stage and advance (delivering the final EPL+shear model after Stage M3), adjust permitted settings and retry (amber loop), or halt the run and flag the system for human review. All configurations, diagnostics, and decision rationales are retained for optional human inspection.</small>
-
-#### Figure 2
-![Figure 2](https://arxiv.org/html/2611.33363v2/fig2_pipeline_products.png)
-
-图 2：I 级系统 102019595_NEG630246532498667881 的多阶段透镜建模。(a) \(Y_{E}\) / \(J_{E}\) /VIS 彩色合成图，叠加 VIS 分割轮廓和对象 ID；视觉检查智能体在 \(4^{\prime\prime}\) 半径建模孔径（绿色圆圈）内识别出片段 20、27、34、35 和 54 并将其作为污染源掩蔽。(b) 污染源掩蔽后的 VIS 图像（掩蔽区域显示为白色）。(c) 减除阶段 A MGE 透镜光模型后的 VIS 图像，青色轮廓勾勒出阶段 B 弧掩模，该掩模定义了后续像素化源拟合（阶段 M0–M3）的拟合区域。(d) 最终 EPL+shear 模型（阶段 M3）的透镜源重建，叠加临界曲线（白色虚线）。(e) 建模孔径内的归一化图像残差。(f) 在 \(80\times 80\) 像素化网格（ \(0.02^{\prime\prime}\,{pixel}^{-1}\) ）上重建的源表面亮度，焦散线显示为黄色。
-
-<small>Figure 2: Multi-stage lens modeling for the grade-I system 102019595_NEG630246532498667881 . (a) \(Y_{E}\) / \(J_{E}\) /VIS color composite with VIS segmentation contours and object IDs overlaid; segments 20, 27, 34, 35, and 54 were identified and masked as contaminants by the visual-inspection agents within the \(4^{\prime\prime}\) -radius modeling aperture (green circle). (b) VIS image after contaminant masking (masked regions shown in white). (c) VIS image after subtracting the Stage-A MGE lens-light model, with cyan contours outlining the Stage-B arc mask that defines the fitting region for the subsequent pixelized-source fits (Stages M0–M3). (d) Lensed-source reconstruction from the final EPL+shear model (Stage M3), overlaid with the critical curves (white dashed lines). (e) Normalized image residuals across the modeling aperture. (f) Reconstructed source surface brightness on the \(80\times 80\) pixelized grid ( \(0.02^{\prime\prime}\,{pixel}^{-1}\) ), with caustics shown in yellow.</small>
-
-#### Figure 3
-![Figure 3](https://arxiv.org/html/2611.33363v2/fig4_agent_decisions_v03.png)
-
-图 3：两个 I 级系统中图像引导智能体决策的示例（目标 ID 显示在每行上方）。(a–c) 初始参数化质量与 MGE 光拟合（阶段 A）中的爱因斯坦半径先验比较：(a) 透镜光减除后的 VIS 图像，(b) 使用默认均匀先验 \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) 获得的透镜源模型，(c) 使用智能体配置的视觉先验——截断高斯（ \(\mu=1.6^{\prime\prime}\) ， \(\sigma=0.2^{\prime\prime}\) ）与 \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) 的 80%/20% 混合——在相同成像、掩模和采样器设置下获得的模型。(d–f) 在透镜光减除后的 S/N 图上迭代精化弧掩模（阶段 B）：(d) 默认的 \({S/N}>2.0\) 阈值遗漏了紧凑的反像；(e) 将阈值降低至 \({S/N}>1.5\) 捕获了反像，但包含了右上方一个无关特征；(f) 移除该成分后得到最终弧掩模（青色轮廓）。虚线圆圈突出显示了反像和污染区域。
-
-<small>Figure 3: Examples of image-guided agent decisions in two grade-I systems (target IDs shown above each row). (a–c) Einstein-radius prior comparison in the initial parametric mass and MGE light fit (Stage A): (a) lens-light-subtracted VIS image, (b) lensed-source model obtained with the default uniform prior \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) , and (c) model obtained with the agent-configured visual prior—an 80%/20% mixture of a truncated Gaussian ( \(\mu=1.6^{\prime\prime}\) , \(\sigma=0.2^{\prime\prime}\) ) and \(\mathcal{U}(0.5^{\prime\prime},3.0^{\prime\prime})\) —using identical imaging, masks, and sampler settings. (d–f) Iterative arc-mask refinement (Stage B) on the lens-light-subtracted S/N map: (d) the default \({S/N}>2.0\) threshold missed the compact counterimage; (e) lowering the threshold to \({S/N}>1.5\) captured the counterimage but included an unrelated feature in the upper right; and (f) removing that component yielded the final arc mask (cyan contours). Dashed circles highlight the counterimage and contaminant regions.</small>
-
-#### Figure 4
-表 1：自动化建模结果与人工评估（ \(N=185\) ）
-
-<small>Table 1: Automated Modeling Results and Human Assessment ( \(N=185\) )</small>
-
-#### Figure 4
-图 4：我们的流程推断的有效爱因斯坦半径和 EPL 质量密度斜率。(a) 140 个可用模型——126 个 I 级（蓝色圆圈）和 14 个 II 级（橙色三角形）——的有效爱因斯坦半径 \(\theta_{E,eff}\) 与已发布的 Q1 SIE+shear 模型比较。点和误差棒显示后验中位数和 68% 可信区间；实线标记一对一关系。(b) 分数差异 \(\Delta\theta_{E,eff}/\theta_{E,eff}^{Q1}=(\theta_{E,eff}^{ours}-\theta_{E,eff}^{Q1})/\theta_{E,eff}^{Q1}\) 。实水平线标记中位偏移，(a) 和 (b) 中的虚线表示中位偏移周围的 \(\pm 4\,{NMAD}\) ，空心圆圈突出显示超出此阈值的离群点。(c) 所有 126 个 I 级模型的个体 EPL 质量密度斜率 \(\gamma\)（后验中位数和 68% 可信区间，按中位斜率排序）。(d) I 级透镜群体推断的 \(\gamma\) 内禀高斯分布，由平均斜率 \(\mu_{\gamma}\) 和内禀离散 \(\sigma_{int}\) 表征（实曲线和阴影 68% 可信区域）。(c) 和 (d) 中的灰色虚线标记等温斜率 \(\gamma=2\) 。
-
-<small>Figure 4: Effective Einstein radii and EPL mass-density slopes inferred by our pipeline. (a) Effective Einstein radii \(\theta_{E,eff}\) for the 140 usable models—126 grade I (blue circles) and 14 grade II (orange triangles)—compared with the released Q1 SIE+shear models. Points and error bars show posterior medians and 68% credible intervals; the solid line marks the one-to-one relation. (b) Fractional difference \(\Delta\theta_{E,eff}/\theta_{E,eff}^{Q1}=(\theta_{E,eff}^{ours}-\theta_{E,eff}^{Q1})/\theta_{E,eff}^{Q1}\) . The solid horizontal line marks the median offset, and dashed lines in (a) and (b) indicate \(\pm 4\,{NMAD}\) around the median offset, with open circles highlighting outliers beyond this threshold. (c) Individual EPL mass-density slopes \(\gamma\) (posterior medians and 68% credible intervals, ordered by median slope) for all 126 grade-I models. (d) Inferred intrinsic Gaussian distribution of \(\gamma\) for the grade-I lens population, characterized by the mean slope \(\mu_{\gamma}\) and intrinsic scatter \(\sigma_{int}\) (solid curve and shaded 68% credible region). Dashed gray lines in (c) and (d) mark the isothermal slope \(\gamma=2\) .</small>
-
-</details>
-
-
-### [100] [Euclid Data Release 1 (DR1). AstroVink-TREX: Automated strong gravitational lens segmentation as input for mass modelling pipelines](https://arxiv.org/abs/2611.17894)
-*Euclid Collaboration,S. H. Vincken,N. E. P. Lines,J. W. Nightingale,T. E. Collett,L. R. Ecker,S. Schuldt,A. Nersesian,T. Li,N. Wielders,F. Courbin,G. Despali,K. Rojas,C. J. Storfer,A. Angress,D. J. Bowden,W. J. R. Enzi,K. Finner,P. Fleury,A. Galan,R. Gavazzi,Q. He,N. B. Hogg,D. P. Johnson,S. K. Li,A. Melo,M. Meneghetti,R. B. Metcalf,M. Millon,C. Olave,C. M. O'Riordan,H. Qu,C. Saulder,D. Sluse,G. Smadja,A. Sonnenfeld,H. Srivastava,T. T. Thai,C. Tortora,Y. Xie,B. Altieri,A. Amara,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,S. Bardelli,P. Battaglia,F. Bernardeau,A. Biviano,M. Bolzonella,E. Branchini,M. Brescia,S. Camera,V. Capobianco,C. Carbone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,A. Cimatti,C. Colodro-Conde,G. Congedo,L. Conversi,Y. Copin,H. M. Courtois,M. Cropper,H. Degaudenzi,G. De Lucia,H. Dole,F. Dubath,X. Dupac,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,F. Finelli,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,J. Gracia-Carpio,A. Grazian,F. Grupp,W. G. Hartley,S. V. H. Haugan,S. Hemmati,W. Holmes,F. Hormuth,A. Hornstrup,M. Huertas-Company,K. Jahnke,M. Jhabvala,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,M. Melchior,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,S. Pires,G. Polenta,M. Poncet,L. A. Popa,L. Pozzetti,F. Raison,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,P. Tallada-Crespí,A. N. Taylor,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,I. Tutusaus,J. Valiviita,T. Vassallo,G. Verdoes Kleijn,A. Veropalumbo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,P. Bergamini,C. Burigana,R. Cabanac,A. Cappi,F. Caro,T. Castro,D. Di Ferdinando,J. A. Escartin Vigo,J. García-Bellido,V. Gautard,C. M. Gutierrez,A. Hall,A. Loureiro,R. Maoli,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,K. Tanidis,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,J. A. Acevedo Barroso,Y. Akrami,I. T. Andika,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,E. Aubourg,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,L. Blot,M. Bonici,F. Bouchè,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,Y. Charles,F. Cogato,S. Conseil,A. R. Cooray,P. Corcho-Caballero,M. Correnti,B. Csizi,O. Cucciati,T. de Boer,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,V. Duret,M. Y. Elkhashab,Y. Fang,A. Farina,A. Finoguenov,A. Franco,A. Fumagalli,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,C. Hernández-Monteagudo,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,S. Lee,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,G. Maggio,A. Manjón-García,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Miluzio,G. Morgante,K. Naidoo,A. Navarro-Alsina,S. Nesseris,L. Nicastro,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,L. Patrizii,C. Pattison,A. Pisani,L. Pizzuti,J. J. Popp,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,S. Serjeant,L. C. Smith,J. G. Sorce,I. Szapudi,M. Talia,C. Tao,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,P. Vielzeuf,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,J. Wilde,A. H. Wright,D. Scott*
-
-Main category: astro-ph.IM
-
-Recommendation: ★★★★★ (95/100) - 该论文是Euclid DR1强引力透镜自动分割网络AstroVink-TREX，直接服务于强引力透镜质量建模流程，与用户核心方向（强引力透镜、透镜建模）高度一致；作者含J. W. Nightingale、R. J. Massey等画像核心作者，方法为深度学习分割+质量建模预处理，属该领域关键工具性工作。
-
-TL;DR: 提出神经网络AstroVink-TREX，自动完成强引力透镜图像中透镜光、透镜化源光及污染物的分离，输出可直接用于质量建模的三幅流量图，为大样本透镜建模pipeline提供免人工的预处理方案。
-
-
-<details>
-  <summary>Details</summary>
-Motivation: 强引力透镜建模前必须先分离透镜光、源光与污染物；Euclid DR1/ECLIPSE目录中候选体超过15000个，此前该分离需人工完成，无法规模化。
-
-Method: 采用混合架构：复用透镜检测网络的ViT编码器，并并联一条卷积分支；设计自定义损失函数同时惩罚通量与结构误差，且可对各分量独立加权；从预测中进一步导出建模中心、拟合区域、共轭点与二值图，构成建模所需的全部输入。
-
-Result: 在约3000个DR1系统上进行检验（检查者间一致率75%），仅39个透镜模型因分割误差失败；该网络已为DR1中所有建模系统提供分量分离与建模设置。
-
-Conclusion: 自动化分割使透镜建模摆脱人工预处理瓶颈，可与透镜发现工作在同等规模上运行。
-
-Abstract: Strong gravitational lens modelling requires the lens light, lensed source light, and contaminants to be separated in each image before mass modelling codes can fit the system. Within Euclid this separation has so far been done by hand, which does not scale to the more than 15,000 candidates in the Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) catalogue of Data Release 1 (DR1). We present AstroVink-TREX , a neural network that performs this separation automatically and predicts three flux maps, in a standard format directly usable by mass-modelling pipelines. The network uses a hybrid architecture, pairing a vision transformer encoder reused from the lens detection network with a parallel convolutional branch. A custom loss function penalises both flux and structural error, while allowing independent weighting per component. From the network's predictions we also derive the modelling centre, fitting region, conjugate points, and binary maps, providing all the inputs that a modelling pipeline needs to run without manual setup. We evaluate the efficiency of the network on DR1 systems against existing fits and through expert validation. Across approximately 3000 inspected systems, taking 75% agreement between inspectors, just 39 lens models fail because of a segmentation error. Following this validation, the network provides the component separation and modelling setup for every system modelled in DR1. With automated segmentation, lens modelling is no longer limited by manual preprocessing and can now operate at the same scale as lens discovery.
-
-Abstract Translation:
-强引力透镜建模要求在每个图像中分离透镜光、透镜化源光以及污染源，之后质量建模代码才能拟合该系统。在Euclid中，迄今为止这种分离一直由人工完成，这无法扩展到Euclid透镜识别管道与科学探索（ECLIPSE）数据发布1（DR1）目录中超过15,000个候选体。我们提出AstroVink-TREX，一个神经网络，能自动执行这种分离并预测三个通量图，其标准格式可直接用于质量建模管道。该网络采用混合架构，将复用自透镜检测网络的视觉Transformer编码器与并行的卷积分支配对。自定义损失函数同时惩罚通量和结构误差，同时允许每个组件独立加权。从网络的预测中，我们还推导出建模中心、拟合区域、共轭点和二值图，提供建模管道无需手动设置即可运行所需的所有输入。我们在DR1系统上对照现有拟合并通过专家验证评估网络的效率。在约3000个检查系统中，检查者之间达成75%一致，仅有39个透镜模型因分割错误而失败。经过此验证，网络为DR1中建模的每个系统提供组件分离和建模设置。通过自动分割，透镜建模不再受限于手动预处理，现在可以与透镜发现以相同规模运行。
-
-Conclusion Translation:
-基于可用摘要：自动化分割使透镜建模摆脱人工预处理瓶颈，可与透镜发现工作在同等规模上运行。
-
-Key Figures:
-
-#### Figure 1
-![Figure 1](https://arxiv.org/html/2611.17894v1/training-example-grid.png)
-
-图1：训练数据集中的示例对象。输入图像（第一列），目标源图（第二列），目标透镜图（第三列）和目标污染源图（第四列）。目标图使用颜色渐变进行可视化；在训练期间，目标以灰度使用。
-
-<small>Figure 1: Example objects from the training data set. With the input image (column one), the target source map (column two), the target lens map (column three) and the target contaminants map (column four). Target maps are displayed using a colour gradient for visualisation purposes; during training the targets are used in grey-scale.</small>
-
-#### Figure 2
-![Figure 2](https://arxiv.org/html/2611.17894v1/radius_mosaic.png)
-
-图2：在十个DR1透镜系统上叠加的衍生分割输出。红色十字标记建模区域的中心，虚线圆标记建模区域，蓝色十字标记共轭点。这些示例说明了自动化程序在随机透镜配置子集上的性能，其中可能包括更复杂的形态，例如具有多个源的星系群尺度系统或双源平面透镜。
-
-<small>Figure 2: Derived segmentation outputs overlayed on ten DR1 lens systems. The red cross marks the centre of the modelling region, the dashed circle marks the modelling region, and the blue crosses mark the conjugate points. These examples illustrate the performance of the automated procedure across a random subset of lens configurations, which may include more complex morphologies such as group scale systems with multiple sources or double-source-plane lenses.</small>
-
-#### Figure 3
-图3：在测试集上，源（左）和透镜（右）通道三种损失配置的Pearson \(r\) 分布。\(x\) 轴显示Pearson \(r\)，\(y\) 轴显示达到至少该相关性的样本比例。\(L_{\text{structure}}\)（蓝色）使用仅结构项，\(L_{\text{flux}}\)（橙色）使用仅通量项，\(L_{\text{total}}\)（绿色）使用两者的组合。
-
-<small>Figure 3: Distribution of Pearson \(r\) , on the test set for three loss configurations on the source (left) and lens (right) channels. The \(x\) -axis shows Pearson \(r\) and the \(y\) -axis shows the fraction of samples achieving at least that correlation. With \(L_{\text{structure}}\) (blue) using the structure-only term, \(L_{\text{flux}}\) (orange) using the flux-only term, and \(L_{\text{total}}\) (green) using the combination of both.</small>
-
-#### Figure 4
-图4：AstroVink-TREX预测的透镜和源通量与PyAutoLens模型中的透镜和源光之间的Pearson相关 \(r\)，在DR1测试集上对源（左）和透镜（右）通道进行评估。\(x\) 轴显示 \(r\)，\(y\) 轴显示达到至少该值的测试样本比例。蓝线是 \(\lambda\) 十个值的中位数，阴影带是它们之间的第16至84百分位数。绿线和红线显示最佳和最差的单个 \(\lambda\) 运行。
-
-<small>Figure 4: Pearson correlation \(r\) between the predicted lens and source fluxes of AstroVink-TREX , and the lens and source light from the PyAutoLens models, evaluated on the DR1 test set for the source (left) and lens (right) channels. The \(x\) -axis shows \(r\) and the \(y\) -axis the fraction of test samples reaching at least that value. The blue line is the median over the ten values of \(\lambda\) and the shaded band the 16th–84th percentile across them. The green and red lines show the best and worst individual \(\lambda\) runs.</small>
-
-#### Figure 5
-![Figure 5](https://arxiv.org/html/2611.17894v1/manual_auto_mosaic.png)
-
-图5：三个强透镜系统的手动绘制污染掩膜与AstroVink-TREX自动分割的比较。每行显示一个系统，左侧为手动绘制的掩膜，右侧为自动预测。绿色轮廓表示污染掩膜，而右侧面板还显示预测的透镜和源光、预测源的二值轮廓、估计的透镜中心、共轭点以及相关建模区域。所有面板使用由 \(I_{\scriptscriptstyleE}\)、\(Y_{\scriptscriptstyleE}\) 和 \(J_{\scriptscriptstyleE}\) 构建的彩色裁剪图，并采用MTF缩放进行可视化。
-
-<small>Figure 5: Comparison of manually drawn contaminant masks and the automated segmentation from AstroVink-TREX for three strong lens systems. Each row shows one system, with the manually drawn mask on the left and the automated prediction on the right. The green outlines indicate the contaminant masks, while the right panels additionally show the predicted lens and source light, their binary outline of the predicted source, the estimated lens centre, conjugate points, and relevant modelling region. All panels use colour cutouts constructed from \(I_{\scriptscriptstyleE}\) , \(Y_{\scriptscriptstyleE}\) , and \(J_{\scriptscriptstyleE}\) with MTF scaling for visualisation.</small>
-
-#### Figure 6
-![Figure 6](https://arxiv.org/html/2611.17894v1/successfull-segmentation_examples.png)
-
-图6：最终网络预测及其在透镜建模中的应用，展示了Euclid DR1系统上成功分割的示例，每行以四个面板显示一个系统。这显示了观测系统（面板一）在 \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) 中采用MTF缩放进行可视化，基于预测通量（面板三）的每个分割图的二值轮廓（面板二）。最后，我们展示了每个分割输出作为建模管道输入的方式（面板四），分割图用于检测共轭点、定义相关区域的半径以及掩膜以去除附近的污染源。
-
-<small>Figure 6: Final network predictions and their application to lens modelling, showing examples of successful segmentation on Euclid DR1 systems with each row showing one system in four panels. This shows the observed system (panel one) in \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) in MTF scaling for visualisation purposes, the binary outline for each segmented map (panel two) based on predicted flux (panel three). Finally we show the way that each segmentation output is used as input for the modelling pipeline (panel four), with the segmentation maps used to detect conjugate points, define the radius for the relevant region, and mask to remove nearby contaminants.</small>
-
-#### Figure 7
-![Figure 7](https://arxiv.org/html/2611.17894v1/failures-segmentation_examples.png)
-
-图7：最终网络预测及其在透镜建模中的应用，展示了根据专家验证定义的分割DR1系统上的常见失败模式示例，每行以四个面板显示一个系统。显示观测系统（面板一）在 \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) 中采用MTF缩放进行可视化，基于预测通量（面板三）的每个分割图的二值轮廓（面板二）。最后，我们展示了每个分割输出作为建模管道输入的方式（面板四），分割图用于检测共轭点、定义相关区域的半径以及掩膜以去除附近的污染源。前两行显示缺失源或透镜的示例，接下来两行显示污染源与透镜光的混淆，最后两行显示更复杂的形态，显示与（潜在）源图像的混淆。
-
-<small>Figure 7: Final network predictions and their application to lens modelling, showing examples of common failure modes on segmented DR1 systems as defined by expert validation, with each row showing one system in four panels. Displaying the observed system (panel one) in \(I_{\scriptscriptstyleE}\) + \(J_{\scriptscriptstyleE}\) in MTF scaling for visualisation purposes, the binary outline for each segmented map (panel two) based on predicted flux (panel three). Finally we show the way each segmentation output is used as input for the modelling pipeline (panel four), with the segmentation maps used to detect conjugate points, define the radius for the relevant region, and mask to remove nearby contaminants. The first two rows display examples of a missing source or lens, the next two rows display contaminant confusion with lens light, and the final two rows show more complex morphologies that display the confusion with (potential) source images.</small>
-
-#### Figure 8
-![Figure 8](https://arxiv.org/html/2611.17894v1/threshold-comparison-mosaic.png)
-
-图8：三个透镜系统的信号提取。左侧面板显示S/N直方图，带有拟合的高斯噪声模型（橙色曲线）和自适应FDR阈值（虚线）。中间面板显示观测到的 \(I_{\scriptscriptstyleE}\) 通量。右侧面板显示应用阈值后的 \(I_{\scriptscriptstyleE}\) 通量，每个面板中指示了相应的阈值 \(t\)。所有图像以灰度显示，强度缩放由 \(v_{\max}\)（原始通量的第99百分位数）和 \(v_{\min}=0\) 定义。
-
-<small>Figure 8: Signal extraction for three lens systems. The left panels show the S/N histograms with fitted Gaussian noise models (orange curves) and adaptive FDR thresholds (dashed lines). The central panels show the observed \(I_{\scriptscriptstyleE}\) flux. The right panels show the \(I_{\scriptscriptstyleE}\) flux after applying the threshold, with the corresponding threshold value \(t\) indicated in each panel. All images are displayed in gray-scale with an intensity scaling defined by \(v_{\max}\) (99th percentile of the raw flux) and \(v_{\min}=0\) .</small>
 
 </details>

@@ -4639,7 +4639,84 @@ Key Figures:
 </details>
 
 
-### [62] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) D: Photometric redshifts and the first census of strong lenses in the galaxy evolution framework](https://arxiv.org/abs/2611.15877)
+### [62] [Strong Gravitational Lensing at Faint Magnitudes in Euclid DR1 using a Multi-Stage Machine-Learning Search](https://arxiv.org/abs/2612.10219)
+*Rui Li,Xu Huang,Hui Li,Xiaoyue Cao,Ran Li,Liqing Chen,Xianghao Ma,Zheng Fang,Dingfeng Huang,Yunlong Yin,Liang Gao*
+
+Main category: astro-ph.GA
+
+Recommendation: ★★★★★ (95/100) - 该论文在Euclid DR1中构建了4432个星系尺度强引力透镜候选体星表，将搜寻扩展到更暗（I_E≤25）和更高红移（中位z≈1.11）的透镜系统，直接契合用户以星系-星系强引力透镜为核心的研究方向，并涉及Euclid、强透镜搜寻与透镜质量分布等核心主题。
+
+TL;DR: 本文在Euclid DR1中构建了包含4432个星系尺度强引力透镜候选体的星表，其中980个为可能候选、3452个为疑似候选。
+
+
+<details>
+  <summary>Details</summary>
+Motivation: 现有强透镜搜寻多集中在较亮的透镜系统（如ECLIPSE选样I_E<23或H_E<22.5），较暗、较远的透镜系统样本不足，限制了利用透镜研究其质量分布等工作，因此需要把搜寻扩展到更暗的探测并给出大规模候选星表。
+
+Method: 采用三阶段方法：先用MER星表的测光与形态做初选；再用Euclid VIS裁剪图进行候选筛查；最后结合VIS与近红外图像排序。搜寻范围扩展到I_E≤25的VIS探测，共检索3.207亿个MER探测源，剔除中心位于已知ECLIPSE A/B级候选5角秒内的裁剪图，评审员目视检查46,824幅裁剪图；并用五个天区分折、以ECLIPSE专家分级为参考评估排序效果。
+
+Result: 最终得到980个probable和3452个possible强透镜候选，总计4432个。在排序前20,000位中，方法回收了93.86%的ECLIPSE A级参考系统。在有VIS星等的候选中，probable样本62.7%满足I_E>23，而ECLIPSE A级参考系统仅4.6%。关联MER探测源的中位光度红移：probable样本1.11，ECLIPSE A级参考样本0.65。
+
+Conclusion: 该星表显著偏向更暗、更高红移的透镜系统，为研究较暗和较远强透镜系统的质量分布提供了有前景的目标样本。
+
+Abstract: We present a catalogue of 4,432 galaxy-scale strong-lens candidates in Euclid Data Release 1. Our three-stage method begins with a selection based on MER catalogue photometry and morphology, followed by candidate screening using Euclid VIS cutouts and ranking using VIS and near-infrared images. We extend the search to VIS detections with \(I_{\rm E}\leq25\), compared with the main ECLIPSE selection of \(I_{\rm E}<23\) or \(H_{\rm E}<22.5\). After searching 320.7 million MER detections and excluding cutouts centred within \(5''\) of known ECLIPSE grade-A or grade-B candidates, our reviewers inspect 46,824 cutouts, yielding 980 probable and 3,452 possible strong-lens candidates in the final catalogue. We evaluate the ranking using five sky-region folds, with systems graded by ECLIPSE experts as references. Among the first 20,000 ranked positions, our method recovers 93.86\% of the ECLIPSE grade-A reference systems. Among candidates with measured VIS magnitudes, 62.7\% of our probable candidates and 4.6\% of the ECLIPSE grade-A reference systems have \(I_{\rm E}>23\). The median catalogue photometric redshift of the associated MER detections is 1.11 for our probable sample and 0.65 for the ECLIPSE grade-A reference sample. This catalogue provides promising targets for studying the mass distributions of fainter and more distant lens systems.
+
+Abstract Translation:
+我们给出了Euclid数据发布1中4,432个星系尺度强透镜候选体的星表。我们的三阶段方法首先基于MER星表测光和形态进行筛选，然后使用Euclid VIS裁剪图像进行候选体筛查，并利用VIS和近红外图像进行排序。我们将搜索扩展到\(I_{\rm E}\leq25\)的VIS探测，而ECLIPSE主选择为\(I_{\rm E}<23\)或\(H_{\rm E}<22.5\)。在搜索了3.207亿个MER探测并排除了中心位于已知ECLIPSE A级或B级候选体\(5''\)以内的裁剪图像后，我们的审查人员检查了46,824个裁剪图像，最终星表中得到980个可能的和3,452个潜在的强透镜候选体。我们使用五个天区分折评估排序，并以ECLIPSE专家评级的系统作为参考。在前20,000个排序位置中，我们的方法回收了93.86\%的ECLIPSE A级参考系统。在具有测量VIS星等的候选体中，62.7\%的可能候选体和4.6\%的ECLIPSE A级参考系统具有\(I_{\rm E}>23\)。相关MER探测的星表中位测光红移对于我们的可能样本为1.11，对于ECLIPSE A级参考样本为0.65。该星表为研究更暗和更远透镜系统的质量分布提供了有前景的目标。
+
+Conclusion Translation:
+基于可用摘要：该星表显著偏向更暗、更高红移的透镜系统，为研究较暗和较远强透镜系统的质量分布提供了有前景的目标样本。
+
+Key Figures:
+
+#### Figure 1
+表1：我们的MER搜索样本（\(I_{E}\leq 25\)）与ECLIPSE母样本的重叠。
+
+<small>Table 1: Overlap of our MER search sample ( \(I_{E}\leq 25\) ) with the ECLIPSE parent sample.</small>
+
+#### Figure 2
+表2：在每个搜索阶段对ECLIPSE A级和B级候选体的回收。
+
+<small>Table 2: Recovery of ECLIPSE grade-A and grade-B candidates at each search stage.</small>
+
+#### Figure 1
+图1：随着检查位置数量的增加，ECLIPSE A级和B级候选体的回收。实线青色曲线显示我们的三阶段搜索，虚线灰色曲线显示已发表的ECLIPSE排序。两者都从ECLIPSE母样本中具有可用MER测量的同一子集开始。面板(a)、(b)和(c)分别显示A级（6 073个候选体）、B级（8 999个候选体）以及两级合并（15 072个候选体）的回收。百分比基于完整ECLIPSE专家星表中的这些总数。圆圈显示在20 000个位置处的回收。在面板(a)中，虚线标记90%的A级回收。菱形显示每个排序达到该水平所需的最小位置数。
+
+<small>Figure 1: Recovery of ECLIPSE grade-A and grade-B candidates as the number of positions inspected increases. The solid teal curves show our three-stage search, and the dashed grey curves show the published ECLIPSE ranking. Both start from the same subset of the ECLIPSE parent sample with usable MER measurements. Panels (a), (b) and (c) show recovery for grade A (6 073 candidates), grade B (8 999 candidates) and both grades combined (15 072 candidates). The percentages are based on these totals from the full ECLIPSE expert catalogue. Circles show the recovery at 20 000 positions. In panel (a), the dotted line marks 90% grade-A recovery. The diamonds show the smallest number of positions each ranking needs to reach that level.</small>
+
+#### Figure 4
+表3：三个VIS星等范围内每个搜索阶段的样本大小。
+
+<small>Table 3: Sample sizes at each search stage for the three VIS magnitude ranges.</small>
+
+#### Figure 5
+表4：三个VIS星等范围内每个搜索阶段对ECLIPSE候选体的回收。
+
+<small>Table 4: Recovery of ECLIPSE candidates at each search stage in three VIS magnitude ranges.</small>
+
+#### Figure 2
+![Figure 2](https://arxiv.org/html/2612.10219v1/v11-grade-a-review.png)
+
+图2：六个强透镜候选体，说明了我们星表中“可能”类别的标准。前三个面板显示了中心星系周围的候选多重图像。最右边的两个面板显示了显著弧的示例。每个面板显示了完整的\(201\times 201\)像素检查裁剪图像，由Euclid VIS和\(J_{E}\)图像制成。第一个面板中的白色条跨越\(2^{\prime\prime}\)。
+
+<small>Figure 2: Six strong-lens candidates that illustrate the criteria for the probable category in our catalogue. The first three panels show candidate multiple images around the central galaxies. The two rightmost panels show examples of prominent arcs. Each panel shows the full \(201\times 201\) -pixel inspection cutout, made from Euclid VIS and \(J_{E}\) images. The white bar in the first panel spans \(2^{\prime\prime}\) .</small>
+
+#### Figure 3
+![Figure 3](https://arxiv.org/html/2612.10219v1/v11-intermediate-candidates.png)
+
+图3：在两个较暗VIS星等范围内视觉审查期间分类为可能强透镜的十二个裁剪图像。上排显示\(23<I_{E}\leq 24\)的探测，下排显示\(24<I_{E}\leq 25\)的探测。上排第三个面板和下排第四个面板显示同一视场，中心位于不同的MER探测。示例包括在重复去除期间识别的替代裁剪图像。许多中心星系呈现红色且致密。每个面板显示由Euclid VIS和\(J_{E}\)图像制成的完整\(201\times 201\)像素彩色裁剪图像，覆盖\(20.1^{\prime\prime}\times 20.1^{\prime\prime}\)。左上方面板中的白色条跨越\(2^{\prime\prime}\)。
+
+<small>Figure 3: Twelve cutouts classified as probable strong lenses during visual review in the two fainter VIS magnitude ranges. The upper row shows detections with \(23<I_{E}\leq 24\) , and the lower row shows detections with \(24<I_{E}\leq 25\) . The third panel in the upper row and the fourth in the lower row show the same field, centred on different MER detections. The examples include alternate cutouts identified during duplicate removal. Many of the central galaxies appear red and compact. Each panel shows a full \(201\times 201\) -pixel colour cutout made from Euclid VIS and \(J_{E}\) images and covers \(20.1^{\prime\prime}\times 20.1^{\prime\prime}\) . The white bar in the upper left panel spans \(2^{\prime\prime}\) .</small>
+
+#### Figure 4
+图4：本工作的可能透镜候选体与ECLIPSE A级候选体的比较。左侧面板显示VIS AB星等，右侧面板显示星表测光红移。两个测量均指与候选体相关的MER探测。每个直方图归一化为单位面积。右侧面板包括本工作的894个候选体和5 477个具有有效星系测光红移（PHZ_FLAGS \(=0\)，PHZ_CLASSIFICATION \(=2\)）的ECLIPSE系统。
+
+<small>Figure 4: Comparison of probable lens candidates from this work with grade-A candidates from ECLIPSE. The left panel shows VIS AB magnitudes, and the right panel shows catalogue photometric redshifts. Both measurements refer to the MER detections associated with the candidates. Each histogram is normalised to unit area. The right panel includes 894 candidates from this work and 5 477 ECLIPSE systems with valid galaxy photometric redshifts ( PHZ_FLAGS \(=0\) , PHZ_CLASSIFICATION \(=2\) ).</small>
+
+</details>
+
+
+### [63] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) D: Photometric redshifts and the first census of strong lenses in the galaxy evolution framework](https://arxiv.org/abs/2611.15877)
 *Euclid Collaboration,A. Nersesian,J. W. Nightingale,D. Sluse,M. Bolzonella,N. E. P. Lines,P. Holloway,S. Schuldt,A. Sonnenfeld,C. Tortora,T. E. Collett,G. Despali,M. Fogliardi,S. H. Vincken,R. Cañameras,R. B. Metcalf,D. J. Bowden,L. R. Ecker,A. L. Faisst,A. Galan,R. Gavazzi,Q. He,T. Li,L. A. Moustakas,L. Quilley,K. Rojas,D. Scott,G. Smadja,C. J. Storfer,B. Altieri,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,A. Balestra,S. Bardelli,P. Battaglia,A. Biviano,E. Branchini,M. Brescia,S. Camera,V. Capobianco,C. Carbone,V. F. Cardone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,K. C. Chambers,A. Cimatti,C. Colodro-Conde,G. Congedo,C. J. Conselice,L. Conversi,Y. Copin,A. Costille,F. Courbin,H. M. Courtois,M. Cropper,H. Degaudenzi,G. De Lucia,C. Dolding,H. Dole,F. Dubath,X. Dupac,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,P. Gómez-Alvarez,J. Gracia-Carpio,A. Grazian,F. Grupp,S. Gwyn,W. G. Hartley,S. V. H. Haugan,S. Hemmati,H. Hoekstra,W. Holmes,F. Hormuth,A. Hornstrup,M. Huertas-Company,K. Jahnke,M. Jhabvala,B. Joachimi,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,D. Maino,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,M. Meneghetti,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,R. Nakajima,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,G. Polenta,M. Poncet,L. A. Popa,L. Pozzetti,F. Raison,R. Rebolo,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,P. Tallada-Crespí,A. N. Taylor,H. I. Teplitz,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,A. Tsyganov,I. Tutusaus,J. Valiviita,T. Vassallo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,K. Benson,P. Bergamini,E. Bozzo,C. Burigana,R. Cabanac,A. Cappi,F. Caro,T. Castro,J. A. Escartin Vigo,J. García-Bellido,T. Gasparetto,V. Gautard,C. M. Gutierrez,J. Macias-Perez,R. Maoli,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,J. A. Acevedo Barroso,Y. Akrami,I. T. Andika,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,L. Blot,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,F. Cogato,A. R. Cooray,P. Corcho-Caballero,B. Csizi,O. Cucciati,H. Dannerbauer,T. de Boer,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,P. -A. Duc,V. Duret,M. Y. Elkhashab,A. Enia,Y. Fang,A. Farina,A. Finoguenov,A. Franco,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,A. Hall,N. A. Hatch,C. Hernández-Monteagudo,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,L. Legrand,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,S. J. Liu,G. Maggio,E. A. Magnier,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Migliaccio,M. Miluzio,G. Morgante,K. Naidoo,A. Navarro-Alsina,S. Nesseris,L. Nicastro,M. Oguri,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,C. Pattison,A. Pisani,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,S. Serjeant,F. Shankar,L. C. Smith,I. Szapudi,M. Talia,K. Tanidis,C. Tao,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,P. Vielzeuf,E. Vilenius,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,J. Wilde,A. H. Wright*
 
 Main category: astro-ph.GA
@@ -4718,7 +4795,7 @@ Key Figures:
 </details>
 
 
-### [63] [LEGGOS: Direct abundances of N, O, Ne, S, and Ar in five lensed galaxies at Cosmic Noon](https://arxiv.org/abs/2609.07851)
+### [64] [LEGGOS: Direct abundances of N, O, Ne, S, and Ar in five lensed galaxies at Cosmic Noon](https://arxiv.org/abs/2609.07851)
 *Brian Welch,Gourav Khullar,Taylor A. Hutchison,Keren Sharon,Pedram Abedi,Matthew B. Bayliss,Michael Florian,Dylan Berry,Jacqueline Antwi-Danso,Nikko J. Cleri,Håkon Dahle,Aleena Ebey Panzer,Michael D. Gladders,Rion Oh,Cole Panzer,Jane R. Rigby,T. Emil Rivera-Thorsen*
 
 Main category: astro-ph.GA
@@ -4795,7 +4872,7 @@ Key Figures:
 </details>
 
 
-### [64] [Measuring Extragalactic Microlens Masses and Motions in Strongly Lensed Quasar Systems with Intensity Interferometry](https://arxiv.org/abs/2608.27577)
+### [65] [Measuring Extragalactic Microlens Masses and Motions in Strongly Lensed Quasar Systems with Intensity Interferometry](https://arxiv.org/abs/2608.27577)
 *Abigail Moran,Ken Van Tilburg*
 
 Main category: astro-ph.GA
@@ -4872,7 +4949,7 @@ Key Figures:
 </details>
 
 
-### [65] [The Koi Pond: A Strongly Lensed Protocluster Core hosting a Diverse Population of DSFGs](https://arxiv.org/abs/2608.15997)
+### [66] [The Koi Pond: A Strongly Lensed Protocluster Core hosting a Diverse Population of DSFGs](https://arxiv.org/abs/2608.15997)
 *Nicholas Foo,Kevin C. Harrington,Brenda L. Frye,Patrick S. Kamieneski,Melanie Kaasinen,Rafael Ortiz,Alex Pigarelli,Gibson B. Bowling,Belén Alcalde Pampliega,Joe Bhangal,Timothy Carleton,Jianhang Chen,Seth H. Cohen,Camila de Sá-Freitas,Jose Diego,Román Fernández Aranda,Carlos Garcia Diaz,Nikhil Garuda,Eric F. Jiménez-Andrade,Daizhong Liu,James D. Lowenthal,Allison Man,Allison Noble,Massimo Pascale,Francesca Rizzo,Hannah R. Stacey,Amit Vishwas,Q. Daniel Wang,Rogier A. Windhorst,Ilsang Yoon,Min S. Yun,Dazhi Zhou*
 
 Main category: astro-ph.GA
@@ -4952,7 +5029,7 @@ Key Figures:
 </details>
 
 
-### [66] [Galaxy-LRD Strong Lenses: A Missing Population?](https://arxiv.org/abs/2608.02739)
+### [67] [Galaxy-LRD Strong Lenses: A Missing Population?](https://arxiv.org/abs/2608.02739)
 *Zizhao He,Nan Li,Simon Dye,Xinzhong Er,Fuwen Shu*
 
 Main category: astro-ph.GA
@@ -5011,7 +5088,7 @@ Key Figures:
 </details>
 
 
-### [67] [Vz-GAL Dusty Star-Forming Galaxies: Revisiting the CO-H2 Conversion Factor Tension](https://arxiv.org/abs/2607.18440)
+### [68] [Vz-GAL Dusty Star-Forming Galaxies: Revisiting the CO-H2 Conversion Factor Tension](https://arxiv.org/abs/2607.18440)
 *Prachi Prajapati,Axel Weiss,Dominik Riechers,Tom J. L. C. Bakx,Leindert A. Boogaard,Diana Ismail,Pierre Cox,Andrew J. Baker,Roberto Neri,Matthew Lehnert,Chentao Yang,Emilio Romano-Diaz,Hiddo S. B. Algera,Stefano Berta,Edoardo Borsato,Kirsty M. Butler,Asantha Cooray,Bethany Jones,Amelie Saintonge,Paul van der Werf*
 
 Main category: astro-ph.GA
@@ -5094,7 +5171,7 @@ Key Figures:
 </details>
 
 
-### [68] [Disentangling the dark and stellar mass through precise lens modelling of the JWST observation of lensed quasar WFI2033--4723](https://arxiv.org/abs/2607.08576)
+### [69] [Disentangling the dark and stellar mass through precise lens modelling of the JWST observation of lensed quasar WFI2033--4723](https://arxiv.org/abs/2607.08576)
 *Tian Li,Thomas E. Collett,Coleman M. Krawczyk,Wolfgang J. R. Enzi,Aymeric Galan*
 
 Main category: astro-ph.GA
@@ -5179,7 +5256,7 @@ Key Figures:
 </details>
 
 
-### [69] [Probing Magnetic Fields In and Around Galaxies Near and Far](https://arxiv.org/abs/2606.30025)
+### [70] [Probing Magnetic Fields In and Around Galaxies Near and Far](https://arxiv.org/abs/2606.30025)
 *S. A. Mao,Rainer Beck,Aritra Basu,Lerato Baidoo,Andrea Bracco,Ralf-Jürgen Dettmar,Volker Hessen,Cathy Horellou,Timea O. Kovacs,Kohei Kurahara,Yu-Qing Lou,Yik Ki Ma,Rikuto Omae,Rosita Paladino,Amit Seta,Fatemeh Tabatabaei,Theresa Wiegert*
 
 Main category: astro-ph.GA
@@ -5226,7 +5303,7 @@ Key Figures:
 </details>
 
 
-### [70] [First measurement of narrow-line flux ratios for a lensed quasar with JWST/NIRSpec IFS](https://arxiv.org/abs/2606.23808)
+### [71] [First measurement of narrow-line flux ratios for a lensed quasar with JWST/NIRSpec IFS](https://arxiv.org/abs/2606.23808)
 *Hadrien Paugnat,Tommaso Treu,Anna M. Nierenberg,Anowar J. Shajib,Shawn Knabel,Daniel Gilman*
 
 Main category: astro-ph.GA
@@ -5311,7 +5388,7 @@ Key Figures:
 </details>
 
 
-### [71] [Constraints on the Gas Geometry Surrounding Little Red Dots through Narrow-Line Diagnostics](https://arxiv.org/abs/2606.23778)
+### [72] [Constraints on the Gas Geometry Surrounding Little Red Dots through Narrow-Line Diagnostics](https://arxiv.org/abs/2606.23778)
 *Visal Sok,Erica J. Nelson,Mitchell C. Begelman,Jason Dexter,Francesco D'Eugenio,Jenny E. Greene,Joel Leja,Katherine E. Whitaker,Andrew J. Bunker,Pablo G. Pérez-González,Pierluigi Rinaldi,Alberto Torralba,Hannah Übler*
 
 Main category: astro-ph.GA
@@ -5384,7 +5461,7 @@ Key Figures:
 </details>
 
 
-### [72] [The Lifecycle and Emission Properties of PAHs in Cosmological Hydrodynamic Galaxy Formation Simulations](https://arxiv.org/abs/2606.20809)
+### [73] [The Lifecycle and Emission Properties of PAHs in Cosmological Hydrodynamic Galaxy Formation Simulations](https://arxiv.org/abs/2606.20809)
 *Desika Narayanan,Paul Torrey,Massimiliano Parente,Grant Donnelly,Dhruv Zimmerman,Alex Garcia,Helena Richie,J. -D. T. Smith,Brandon Hensley,Federico Marinacci,Jed McKinney,Alexandra Pope,Gergo Popping,Laura Sales,Karin Sandstrom,Ethan Savitch,Irene Shivaei,Justin Spilker,Corey Whitcomb*
 
 Main category: astro-ph.GA
@@ -5471,7 +5548,7 @@ Key Figures:
 </details>
 
 
-### [73] [Direct detection of cool molecular gas in a star-forming galaxy at $z=7.31$](https://arxiv.org/abs/2606.13393)
+### [74] [Direct detection of cool molecular gas in a star-forming galaxy at $z=7.31$](https://arxiv.org/abs/2606.13393)
 *Karin Cescon,Jacqueline A. Hodge,Leindert A. Boogaard,Hiddo S. B. Algera,Lucie E. Rowland,Dominik A. Riechers,Renske Smit,Ilse De Looze,Rychard Bouwens,Paul van der Werf,Manuel Aravena,Elisabete da Cunha,Pratika Dayal,Andrea Ferrara,Rebecca Fisher,Hanae Inami,Pavel E. Mancera Piña,Pascal A. Oesch,Andrea Pallottini,Matus Rybak,Sander Schouws,Laura Sommovigo,Mauro Stefanon,Livia Vallini*
 
 Main category: astro-ph.GA
@@ -5556,7 +5633,7 @@ Key Figures:
 </details>
 
 
-### [74] [SIDM and CDM interpretations of the million-solar-mass lensing perturber JVAS B1938+666-$\mathcal{V}$](https://arxiv.org/abs/2606.12909)
+### [75] [SIDM and CDM interpretations of the million-solar-mass lensing perturber JVAS B1938+666-$\mathcal{V}$](https://arxiv.org/abs/2606.12909)
 *Xingyu Zhang,Hai-Bo Yu*
 
 Main category: astro-ph.GA
@@ -5610,7 +5687,7 @@ Key Figures:
 </details>
 
 
-### [75] [High-Resolution ALMA Imaging for a Gravitationally-lensed Quasar at $z=6.5$: Constraining the AGN Contribution to Galactic-Scale Dust Heating](https://arxiv.org/abs/2606.11084)
+### [76] [High-Resolution ALMA Imaging for a Gravitationally-lensed Quasar at $z=6.5$: Constraining the AGN Contribution to Galactic-Scale Dust Heating](https://arxiv.org/abs/2606.11084)
 *Minghao Yue,Xiaohui Fan,Anna-Christina Eilers,Jinyi Yang,Feige Wang,Jianwei Lyu,James W. Nightingale,Ann Zabludoff,Ran Wang*
 
 Main category: astro-ph.GA
@@ -5676,7 +5753,7 @@ Key Figures:
 </details>
 
 
-### [76] [Multiphase images of a powerful supernova-driven wind in the early Universe](https://arxiv.org/abs/2606.10271)
+### [77] [Multiphase images of a powerful supernova-driven wind in the early Universe](https://arxiv.org/abs/2606.10271)
 *Rebecca L. Davies,D. B. Fisher,R. Herrera-Camus,A. Faisst,J. Spilker,J. González-López,S. Fujimoto,R. Amorín,M. Aravena,R. J. Assef,L. Barcos-Muñoz,M. Boquien,M. Dessauges-Zavadsky,A. Ferrara,N. M. Förster Schreiber,M. Ginolfi,D. Gómez-Espinoza,E. Ibar,R. Ikeda,H. Inami,G. C. Jones,A. Koekemoer,L. L. Lee,J. Li,D. Liu,Z. Liu,I. De Looze,I. Mitsuhashi,J. Molina,A. Nanni,M. Relano,M. Romano,P. Sawant,M. Solimano,L. Sommovigo,K. Tadaki,K. Telikova,H. Übler,V. Villanueva,W. Wang,G. Zamorani*
 
 Main category: astro-ph.GA
@@ -5711,7 +5788,7 @@ Key Figures:
 </details>
 
 
-### [77] [JWST absorption line spectroscopy with SPURS: ISM covering fractions and kinematics in individual galaxies at $z=5-9$](https://arxiv.org/abs/2606.06609)
+### [78] [JWST absorption line spectroscopy with SPURS: ISM covering fractions and kinematics in individual galaxies at $z=5-9$](https://arxiv.org/abs/2606.06609)
 *Keerthi Vasan G. C.,Peter Senchyna,Charlotte A. Mason,Zuyi Chen,Daniel P. Stark,Tucker Jones,Lily Whitler,Kelsey S. Glazer,Manuel Aravena,Jorge Gonzalez-Lopez,Ryan Endsley,Viola Gelli,Mengtao Tang,Michael W. Topping*
 
 Main category: astro-ph.GA
@@ -5746,7 +5823,7 @@ Key Figures:
 </details>
 
 
-### [78] [A Cosmic Archipelago of lensed metal-poor galaxies at $z\sim6$](https://arxiv.org/abs/2606.02720)
+### [79] [A Cosmic Archipelago of lensed metal-poor galaxies at $z\sim6$](https://arxiv.org/abs/2606.02720)
 *A. Bolamperti,M. Messa,A. Zanella,E. Vanzella,P. Bergamini,F. Loiacono,A. M. Koekemoer,J. Vernet,R. A. Windhorst,A. Adamo,F. Annibali,F. Calura,M. Castellano,J. M. Diego,C. Grillo,M. Gronke,E. Iani,M. Meneghetti,A. Mercurio,K. Nakajima,S. Ravindranath,M. Ricotti,P. Rosati,H. Yan*
 
 Main category: astro-ph.GA
@@ -5831,7 +5908,7 @@ Key Figures:
 </details>
 
 
-### [79] [Chaotic Molecular Gas in Five Dusty Star-forming Galaxies in the Spiderweb Protocluster at $z = 2.16$](https://arxiv.org/abs/2604.27071)
+### [80] [Chaotic Molecular Gas in Five Dusty Star-forming Galaxies in the Spiderweb Protocluster at $z = 2.16$](https://arxiv.org/abs/2604.27071)
 *Jaclyn B. Champagne,Helmut Dannerbauer,Jose Manuel Perez-Martinez,Caitlin M. Casey,Shuowen Jin,Matthew Lehnert,Jorge A. Zavala*
 
 Main category: astro-ph.GA
@@ -5866,7 +5943,7 @@ Key Figures:
 </details>
 
 
-### [80] [LensAgent: A Self Evolving Agent for Autonomous Physical Inference of Sub-galactic Structure](https://arxiv.org/abs/2604.03691)
+### [81] [LensAgent: A Self Evolving Agent for Autonomous Physical Inference of Sub-galactic Structure](https://arxiv.org/abs/2604.03691)
 *Xiaotang Feng,Zihan Wang,Zilang Shu,Jean-Paul Kneib,Philip Torr*
 
 Main category: astro-ph.GA
@@ -5933,7 +6010,7 @@ Key Figures:
 </details>
 
 
-### [81] [The Stellar IMF and Dark Matter Halo of ESO0286: Constraints from Strong Lensing and Dynamics](https://arxiv.org/abs/2603.26894)
+### [82] [The Stellar IMF and Dark Matter Halo of ESO0286: Constraints from Strong Lensing and Dynamics](https://arxiv.org/abs/2603.26894)
 *Han Wang,Jens Thomas,Mathias Lipka,Sherry H. Suyu,Aymeric Galan,Stefano de Nicola,Tian Li*
 
 Main category: astro-ph.GA
@@ -6018,7 +6095,7 @@ Key Figures:
 </details>
 
 
-### [82] [The velocity dispersion function of red galaxies in four Hubble Frontier Fields galaxy clusters](https://arxiv.org/abs/2603.26869)
+### [83] [The velocity dispersion function of red galaxies in four Hubble Frontier Fields galaxy clusters](https://arxiv.org/abs/2603.26869)
 *G. Granata,L. Tortorelli,C. Grillo,P. Rosati,M. D'Addona,A. Mercurio,G. Angora,P. Bergamini,G. B. Caminha*
 
 Main category: astro-ph.GA
@@ -6103,7 +6180,7 @@ Key Figures:
 </details>
 
 
-### [83] [Spectroscopical Confirmation and Lens Modeling of a Complex Strong Lensing System Produced by a Close Galaxy Pair at $z_d=0.79$](https://arxiv.org/abs/2603.12790)
+### [84] [Spectroscopical Confirmation and Lens Modeling of a Complex Strong Lensing System Produced by a Close Galaxy Pair at $z_d=0.79$](https://arxiv.org/abs/2603.12790)
 *Zizhao He,Limeng Deng,Qihang Chen,Yiping Shu,Nan Li,Di Wu*
 
 Main category: astro-ph.GA
@@ -6184,7 +6261,7 @@ Key Figures:
 </details>
 
 
-### [84] [Varstrometry for Off-nucleus and Dual Subkiloparsec AGN (VODKA): Three Quadruply Lensed Quasars at Cosmic Noon in HST and JWST](https://arxiv.org/abs/2602.16995)
+### [85] [Varstrometry for Off-nucleus and Dual Subkiloparsec AGN (VODKA): Three Quadruply Lensed Quasars at Cosmic Noon in HST and JWST](https://arxiv.org/abs/2602.16995)
 *Mingrui Liu,Yu-Ching Chen,Nadia L. Zakamska,Xin Liu,Yue Shen,Xuheng Ding,Arran Gross,Hsiang-Chih Hwang,Yuzo Ishikawa,Kedar A. Phadke*
 
 Main category: astro-ph.GA
@@ -6271,7 +6348,7 @@ Key Figures:
 </details>
 
 
-### [85] [New Dynamical Measurements from a Lensed Quasar Sample: Joint Analysis Constrains the Mass Profile Evolution of Lens Galaxies](https://arxiv.org/abs/2602.13578)
+### [86] [New Dynamical Measurements from a Lensed Quasar Sample: Joint Analysis Constrains the Mass Profile Evolution of Lens Galaxies](https://arxiv.org/abs/2602.13578)
 *Ziyu Guo,Yun Chen,Yiping Shu,Jiaze Gao,Hui Li,Zizhao He,Jun Wang*
 
 Main category: astro-ph.GA
@@ -6349,7 +6426,7 @@ Key Figures:
 </details>
 
 
-### [86] [MeerKAT discovery of a high-redshift strongly-lensed hydroxyl gigamaser](https://arxiv.org/abs/2602.13396)
+### [87] [MeerKAT discovery of a high-redshift strongly-lensed hydroxyl gigamaser](https://arxiv.org/abs/2602.13396)
 *Thato E. Manamela,Roger P. Deane,Tariq Blecher,Ian Heywood,Athol J. Kemball,Danail Obreschkow*
 
 Main category: astro-ph.GA
@@ -6422,7 +6499,7 @@ Key Figures:
 </details>
 
 
-### [87] [Multi-band Reconstruction of Sixteen Gravitational Lens Systems using PISCO data](https://arxiv.org/abs/2601.15585)
+### [88] [Multi-band Reconstruction of Sixteen Gravitational Lens Systems using PISCO data](https://arxiv.org/abs/2601.15585)
 *Huimin Qu,Daniel J. Ballard,Geraint F. Lewis,Karl Glazebrook,Antony Stark,Sarah M. Sweet,Colin Jacobs,Kim-Vy Tran,Brian Stalder,Tania M. Barone,Tucker Jones,Keerthi Vasan G. C.,Thomas E. Collett,Glenn G. Kacprzak,Dorota Bayer*
 
 Main category: astro-ph.GA
@@ -6503,7 +6580,7 @@ Key Figures:
 </details>
 
 
-### [88] [Detailed lens modeling and kinematics of the submillimeter galaxy G09v1.97. An analysis of CO, H2O, H2O+, and dust continuum emission](https://arxiv.org/abs/2601.14685)
+### [89] [Detailed lens modeling and kinematics of the submillimeter galaxy G09v1.97. An analysis of CO, H2O, H2O+, and dust continuum emission](https://arxiv.org/abs/2601.14685)
 *K. Kade,C. Yang,M. Yttergren,K. K. Knudsen,S. König,A. Amvrosiadis,S. Dye,J. Nightingale,L. Zhang,Z. Zhang,A. Cooray,P. Cox,R. Gavazzi,E. Ibar,M. J. Michałowski,P. van der Werf,R. Xue*
 
 Main category: astro-ph.GA
@@ -6538,7 +6615,7 @@ Key Figures:
 </details>
 
 
-### [89] [Mirror images of lensed star clusters with mismatched spectral energy distributions: A possible signature of top-heavy stellar initial mass functions and extreme stars in high-redshift star clusters](https://arxiv.org/abs/2601.14385)
+### [90] [Mirror images of lensed star clusters with mismatched spectral energy distributions: A possible signature of top-heavy stellar initial mass functions and extreme stars in high-redshift star clusters](https://arxiv.org/abs/2601.14385)
 *Erik Zackrisson,Jose M. Diego,Jose M. Palencia,Francesco Gabrielli,Armin Nabizadeh,Angela Adamo,Guglielmo Costa*
 
 Main category: astro-ph.GA
@@ -6627,7 +6704,7 @@ Key Figures:
 </details>
 
 
-### [90] [MUSE-ALMA Haloes XIII. Molecular gas in $z \sim 0.5$ HI-selected galaxies](https://arxiv.org/abs/2601.08633)
+### [91] [MUSE-ALMA Haloes XIII. Molecular gas in $z \sim 0.5$ HI-selected galaxies](https://arxiv.org/abs/2601.08633)
 *Victoria Bollo,Celine Peroux,Martin Zwaan,Jianhang Chen,Varsha Kulkarni,Capucine Barfety,Simon Weng,Natascha Forster Schreiber,Linda Tacconi,Benedetta Casavecchia,Tamsyn O'Beirne,Laurent Chemin,Ramona Augustin,Mitchell Halley*
 
 Main category: astro-ph.GA
@@ -6714,7 +6791,7 @@ Key Figures:
 </details>
 
 
-### [91] [Fast rotations in galaxies at cosmic noon indicate central concentration of stars, dark matter or massive black holes](https://arxiv.org/abs/2601.03338)
+### [92] [Fast rotations in galaxies at cosmic noon indicate central concentration of stars, dark matter or massive black holes](https://arxiv.org/abs/2601.03338)
 *Fernanda Roman-Oliveira,Francesca Rizzo,Filippo Fraternali*
 
 Main category: astro-ph.GA
@@ -6795,7 +6872,7 @@ Key Figures:
 </details>
 
 
-### [92] [A first systematic study of [OIII] 88$μ$m at $z>8$: two luminous oxygen lines and a powerful ionized outflow in the first 600 million years](https://arxiv.org/abs/2512.14486)
+### [93] [A first systematic study of [OIII] 88$μ$m at $z>8$: two luminous oxygen lines and a powerful ionized outflow in the first 600 million years](https://arxiv.org/abs/2512.14486)
 *Hiddo S. B. Algera,John R. Weaver,Tom J. L. C. Bakx,Manuel Aravena,Rychard J. Bouwens,Karin Cescon,Chian-Chou Chen,Elisabete da Cunha,Pratika Dayal,Andreas Faisst,Andrea Ferrara,Seiji Fujimoto,Takuya Hashimoto,Kasper Heintz,Rodrigo Herrera-Camus,Jacqueline Hodge,Hanae Inami,Akio K. Inoue,Jorryt Matthee,Romain Meyer,Shoichiro Mizukoshi,Chayan Mondal,Themiya Nanayakkara,Pascal A. Oesch,Andrea Pallottini,Huub Röttgering,Lucie E. Rowland,Sander Schouws,Renske Smit,Laura Sommovigo,Daniel P. Stark,Yuma Sugahara,Livia Vallini,Bovornpratch Vijarnwannaluk,Paul van der Werf,Norbert Werner,Joris Witstok,Mengyuan Xiao*
 
 Main category: astro-ph.GA
@@ -6878,7 +6955,7 @@ Key Figures:
 </details>
 
 
-### [93] [AtLAST -- A five fold increase in the number of identified Strongly Lensed Galaxies in the sub-millimetre and its consequences](https://arxiv.org/abs/2512.13896)
+### [94] [AtLAST -- A five fold increase in the number of identified Strongly Lensed Galaxies in the sub-millimetre and its consequences](https://arxiv.org/abs/2512.13896)
 *Joaquín González-Nuevo,Laura Bonavera,Juan Alberto Cano,David Crespo,Rebeca Fernández-Fernández,Valentina Franco,Marcos M. Cueli,José Manuel Casas,Tom J. L. C. Bakx*
 
 Main category: astro-ph.GA
@@ -6918,7 +6995,7 @@ Key Figures:
 </details>
 
 
-### [94] [MUSE-DARK-II: 3D morpho-kinematic modelling of lensed galaxies. Tully-Fisher relation of $z \sim 1$ star-forming galaxies](https://arxiv.org/abs/2603.28856)
+### [95] [MUSE-DARK-II: 3D morpho-kinematic modelling of lensed galaxies. Tully-Fisher relation of $z \sim 1$ star-forming galaxies](https://arxiv.org/abs/2603.28856)
 *Alexandre Jeanneau,Johan Richard,Nicolas F. Bouché,Davor Krajnović,Bianca-Iulia Ciocan,Jonathan Freundlich,Benoît Epinat,Thierry Contini*
 
 Main category: astro-ph.GA
@@ -7003,7 +7080,7 @@ Key Figures:
 </details>
 
 
-### [95] [Origins of the UV continuum and Balmer emission lines in Little Red Dots: observational validation of dense gas envelope models enshrouding the AGN](https://arxiv.org/abs/2601.10573)
+### [96] [Origins of the UV continuum and Balmer emission lines in Little Red Dots: observational validation of dense gas envelope models enshrouding the AGN](https://arxiv.org/abs/2601.10573)
 *Yoshihisa Asada,Kohei Inayoshi,Qinyue Fei,Seiji Fujimoto,Chris Willott*
 
 Main category: astro-ph.GA
@@ -7088,7 +7165,7 @@ Key Figures:
 </details>
 
 
-### [96] [Suppression of star formation at the centre of barred AGN galaxies](https://arxiv.org/abs/2605.23269)
+### [97] [Suppression of star formation at the centre of barred AGN galaxies](https://arxiv.org/abs/2605.23269)
 *Takashi Yamamoto,Nario Kuno,Daisuke Iono,Takuya Hashimoto,Sophia K. Stuber,Daizhong Liu,Thomas G. Williams,Akio K. Inoue*
 
 Main category: astro-ph.GA
@@ -7173,7 +7250,7 @@ Key Figures:
 </details>
 
 
-### [97] [Gaia Data Release 4: A catalogue of sources around quasars to search for strongly lensed quasars](https://arxiv.org/abs/2612.05683)
+### [98] [Gaia Data Release 4: A catalogue of sources around quasars to search for strongly lensed quasars](https://arxiv.org/abs/2612.05683)
 *L. Galluccio,L. Delchambre,J. -F. Le Campion,C. Ducourant,J. Braine,T. Pichard,A. Krone-Martins,R. Teixeira,I. Oreshina-Slezak,A. Barbier,W. Roux,D. Mohamed,E. Slezak,F. Mignard,G. Gracia-Abril,J. Portell,D. Teyssier*
 
 Main category: astro-ph.GA
@@ -7256,7 +7333,7 @@ Key Figures:
 </details>
 
 
-### [98] [VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15](https://arxiv.org/abs/2612.02562)
+### [99] [VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15](https://arxiv.org/abs/2612.02562)
 *Vasily Kokorev,Seiji Fujimoto,Minami Nakane,John Chisholm,Steven L. Finkelstein,Joseph F. V. Allingham,Masamune Oguri,Michael Boylan-Kolchin,Connor A. Painter,Lukas J. Furtak,Eros Vanzella,Jose M. Diego,Miriam Golubchik,Adi Zitrin,Richard Pan,Abdurro'uf,Angela Adamo,Hollis B. Akins,Hakim Atek,Maruša Bradač,Larry D. Bradley,Gabriel Brammer,Dan Coe,Christopher J. Conselice,Pratika Dayal,Miroslava Dessauges-Zavadsky,Daniel J. Eisenstein,Andreas L. Faisst,Qinyue Fei,Nimish P. Hathi,Tiger Yu-Yang Hsiao,Kohei Inayoshi,Christian Kragh Jespersen,Jon Judež,Claudia D. P. Lagos,Paulo A. A. Lopes,Ray A. Lucas,Vladan Markov,Nicholas S. Martis,Jorryt Matthee,Matteo Messa,Julian B. Muñoz,Rohan P. Naidu,Masami Ouchi,Casey Papovich,Massimo Ricotti,Pierluigi Rinaldi,Daniel Schaerer,Anthony J. Taylor,Francesco Valentino,Hayley Williams,Chris Willott,Rogier A. Windhorst,Anita Zanella*
 
 Main category: astro-ph.GA
@@ -7337,7 +7414,7 @@ Key Figures:
 </details>
 
 
-### [99] [Lenses in the Lines: Eight Strongly Lensed Ly$α$ Emitter Candidates from Spectroscopic Searches and Euclid Imaging](https://arxiv.org/abs/2612.01542)
+### [100] [Lenses in the Lines: Eight Strongly Lensed Ly$α$ Emitter Candidates from Spectroscopic Searches and Euclid Imaging](https://arxiv.org/abs/2612.01542)
 *Dingfeng Huang,Ran Li,Xiaoyue Cao,Yunlong Yin,Rui Li,Liang Gao,Xianghao Ma,Zheng Fang,Kaihao Wang*
 
 Main category: astro-ph.GA
@@ -7406,45 +7483,5 @@ Key Figures:
 图5：候选体（g）EUCL J175804.75+661103.9（EUCL J1758+6611）的椭圆幂律（EPL）加外部剪切透镜建模结果。面板显示（a）观测到的Euclid VIS图像，（b）最佳拟合总模型，（c）前景透镜光模型，（d）建模的透镜源发射，（e）在 \(2\arcsec\) 半径圆形拟合掩模内的归一化残差图（灰色区域被排除），以及（f）重建的源平面表面亮度分布。面板（a）和（b）中的白色虚线曲线表示切向临界曲线，而面板（f）中的青色虚线曲线表示相应的切向焦散线。
 
 <small>Figure 5: Elliptical power-law (EPL) plus external shear lens modelling results for candidate (g), EUCL J175804.75+661103.9 (EUCL J1758+6611). The panels show (a) the observed Euclid VIS image, (b) the best-fitting total model, (c) the foreground lens-light model, (d) the modelled lensed source emission, (e) the normalized residuals map within the \(2\arcsec\) -radius circular fitting mask (grey regions are excluded), and (f) the reconstructed source-plane surface brightness distribution. The white dashed curves in panels (a) and (b) denote the tangential critical curve, while the cyan dashed curve in panel (f) indicates the corresponding tangential caustic.</small>
-
-</details>
-
-
-### [100] [Precision by Assumption: The Role of Positional Uncertainty in Strong Lens Modeling Posteriors](https://arxiv.org/abs/2611.38464)
-*Pedram Abedi,Keren Sharon*
-
-Main category: astro-ph.GA
-
-Recommendation: ★★★★★ (92/100) - 该文直接研究强引力透镜建模中像位置不确定度σ_pos对后验宽度和导出物理量的影响，属于用户核心领域（强引力透镜）的方法学论文，与Zotero中lensing、strong gravitational lensing、lens等主题高度契合，且对透镜模型不确定度评估有实用价值。
-
-TL;DR: 本文探讨强透镜建模中假设的像位置不确定度 σ_pos 对透镜模型统计不确定度的影响，发现不同 σ_pos（0.05″–0.60″）给出相近的最佳拟合与像平面 RMS，但后验宽度显著不同且随 σ_pos 增大，故模型精度需借助 χ²、RMS 与导出物理量变化共同评估。
-
-
-<details>
-  <summary>Details</summary>
-Motivation: 强透镜模型被广泛用于放大背景源与前景透镜物理性质分析，而模型不确定度的估计对其准确解释至关重要；然而建模选择（尤其在像位置约束中假设的 σ_pos）如何影响统计不确定度尚不清楚。
-
-Method: 在固定其他建模条件的前提下，对同一组透镜系统分别假设 σ_pos = 0.05″、0.10″、0.30″、0.60″ 进行建模，比较最佳拟合结果、像平面 RMS、后验宽度以及若干导出物理量的不确定度。
-
-Result: 四种 σ_pos 假设下最佳拟合与像平面 RMS 值相近，但后验宽度随 σ_pos 增大而显著变宽；部分导出量的不确定度对该选择更为敏感，说明像位置的吻合程度并不代表统计精度可比。
-
-Conclusion: 应联合考察约化 χ²、像平面 RMS 与导出物理量的变化，以选择统计上合适的 σ_pos；在报告后验区间的同时给出这些诊断，是解释透镜模型预测精度所必需的。
-
-Abstract: Strong lens models are essential for analyses of magnified background sources and the physical properties of foreground lenses. An estimate of model uncertainties is critical for their accurate interpretations. In this note, we investigate the role of modeling choices on statistical lens model uncertainties. Specifically, we test how the assumed positional uncertainty assigned to image constraints, σ_{pos}, affects derived lensing uncertainties. We find that models with assumed σ_{pos}=0.05'', 0.10'', 0.30'', and 0.60'' yield similar best-fit and image-plane RMS values, but substantially different posterior widths that increase with σ_{pos}. Additionally, the uncertainties of some derived quantities are more sensitive than others to this choice. Thus, similar positional agreement does not imply comparable statistical precision. These findings motivate jointly assessing reduced χ^2, image-plane RMS, and changes in derived physical quantities to select a statistically appropriate σ_{pos}. Reporting these diagnostics alongside posterior intervals is essential for interpreting the precision of lens model predictions.
-
-Abstract Translation:
-强透镜模型对于分析被放大的背景源和前景透镜的物理性质至关重要。模型不确定度的估计对于其准确解释至关重要。在本注记中，我们研究了建模选择对统计透镜模型不确定度的影响。具体而言，我们测试了分配给图像约束的假定位置不确定度 σ_{pos} 如何影响导出的透镜不确定度。我们发现，假定 σ_{pos}=0.05''、0.10''、0.30'' 和 0.60'' 的模型产生相似的最佳拟合和像平面 RMS 值，但后验宽度显著不同，且随 σ_{pos} 增大而增大。此外，某些导出量的不确定度比其他量对该选择更敏感。因此，相似的位置一致性并不意味着可比的统计精度。这些发现促使联合评估约化 χ^2、像平面 RMS 和导出物理量的变化，以选择统计上合适的 σ_{pos}。在报告后验区间的同时报告这些诊断，对于解释透镜模型预测的精度至关重要。
-
-Conclusion Translation:
-应联合考察约化 χ^2、像平面 RMS 与导出物理量的变化，以选择统计上合适的 σ_{pos}；在报告后验区间的同时给出这些诊断，是解释透镜模型预测精度所必需的。
-
-Key Figures:
-
-#### Figure 1
-![Figure 1](https://arxiv.org/html/2611.38464v2/width_ratio_fig.png)
-
-图 1：统计不确定度（以 95% 后验宽度表示）对放大率、质量和模型参数的 \(\sigma_{{pos}}\) 的依赖性。每个宽度除以 \(0\farcs 10\) 参考模型中同一量的宽度，由黑色星号表示。紫色云团显示所有优化模型参数的宽度比分布；较宽的部分表示更多参数具有相似的比值。为清晰起见，添加了小的水平偏移，以分开重叠的点。
-
-<small>Figure 1: Dependence of statistical uncertainties (encoded as 95% posterior widths) on \(\sigma_{{pos}}\) for magnifications, mass, and model parameters. Each width is divided by that of the same quantity in the \(0\farcs 10\) reference model, shown by the black star. Purple clouds show the distribution of width ratios across all optimized model parameters; wider sections indicate more parameters with similar ratios. Small horizontal offsets were added for clarity, separating overlapping points.</small>
 
 </details>

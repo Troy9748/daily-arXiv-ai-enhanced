@@ -1,6 +1,7 @@
 import importlib.util
 import json
 import tempfile
+from datetime import date
 from pathlib import Path
 from unittest import TestCase, main
 
@@ -13,6 +14,16 @@ SPEC.loader.exec_module(MODULE)
 
 
 class ValidateDailyDataTest(TestCase):
+    def test_catch_up_skips_weekends_and_complete_days(self):
+        row = json.dumps({"id": "1", "categories": []})
+        folder = self.write([row]).parent
+        for day in ("2026-12-11", "2026-12-14"):
+            for suffix in (".jsonl", "_AI_enhanced_Chinese.jsonl", ".md"):
+                (folder / (day + suffix)).write_text(row)
+        (folder / "2026-12-11.jsonl").write_text("invalid")
+        self.assertEqual(MODULE.missing_weekdays(date(2026, 12, 15), "Chinese", folder),
+                         ["2026-12-15", "2026-12-11", "2026-12-10", "2026-12-09"])
+
     def write(self, lines):
         directory = tempfile.TemporaryDirectory()
         self.addCleanup(directory.cleanup)

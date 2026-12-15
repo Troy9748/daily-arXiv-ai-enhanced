@@ -5,9 +5,10 @@ name: arXiv-daily-ai-enhanced
 
 on:
   schedule:
-    # arXiv sometimes publishes hours after its nominal deadline. Run after the
-    # observed delay window and once more as a fallback; completed days exit early.
-    - cron: "17 11,14 * * 1-5"
+    # UTC. Weekend runs only repair missing weekdays.
+    - cron: "23 5 * * 1-5"
+    - cron: "37 9 * * 1-5"
+    - cron: "17 14 * * *"
   workflow_dispatch:
     inputs:
       backfill_date:
@@ -27,7 +28,47 @@ concurrency:
 
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      dates: ${{ steps.scan.outputs.dates }}
+      today: ${{ steps.scan.outputs.today }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - id: scan
+        env:
+          REQUESTED: ${{ inputs.backfill_date }}
+          FORCE: ${{ inputs.force_backfill || false }}
+          LANGUAGE: ${{ vars.LANGUAGE || 'Chinese' }}
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          from datetime import date, datetime, timezone
+          from scripts.validate_daily_data import missing_weekdays
+
+          today = datetime.now(timezone.utc).date()
+          requested = os.environ["REQUESTED"]
+          if requested:
+              dates = [date.fromisoformat(requested).isoformat()]
+          elif os.environ["FORCE"] == "true":
+              dates = [today.isoformat()]
+          else:
+              dates = missing_weekdays(today, os.environ["LANGUAGE"])
+          print(f"today={today}")
+          print("dates=" + json.dumps(dates))
+          PY
+          cat "$GITHUB_OUTPUT"
+
   build:
+    needs: plan
+    if: needs.plan.outputs.dates != '[]'
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        day: ${{ fromJSON(needs.plan.outputs.dates) }}
 
     runs-on: ubuntu-latest
 
@@ -36,29 +77,20 @@ jobs:
       with:
         # Queued runs must start from changes pushed by the preceding run.
         ref: main
-    - name: Check arXiv announcement window
-      id: schedule_guard
-      run: |
-        echo "should_run=true" >> $GITHUB_OUTPUT
-        echo "Workflow accepted at $(TZ=America/New_York date '+%Y-%m-%d %H:%M:%S %Z')"
-
     - name: Install dependencies
-      if: steps.schedule_guard.outputs.should_run == 'true'
       run: |
         curl -LsSf https://astral.sh/uv/install.sh | sh
         uv sync
 
     - name: Run regression tests
-      if: steps.schedule_guard.outputs.should_run == 'true'
       run: |
         source .venv/bin/activate
         python -m unittest discover -s tests -v
         
     - name: Crawl arXiv papers
       id: crawl_step
-      if: steps.schedule_guard.outputs.should_run == 'true'
       env:
-        BACKFILL_DATE: ${{ github.event.inputs.backfill_date || '' }}
+        BACKFILL_DATE: ${{ inputs.backfill_date || (matrix.day != needs.plan.outputs.today && matrix.day) || '' }}
         FORCE_BACKFILL: ${{ github.event.inputs.force_backfill || 'false' }}
       run: |
         source .venv/bin/activate
@@ -72,7 +104,7 @@ jobs:
             echo "is_backfill=true" >> $GITHUB_OUTPUT
             echo "开始一次性补跑 $today 的arXiv论文... / Starting one-off backfill for $today arXiv papers..."
         else
-            today=$(date -u "+%Y-%m-%d")
+            today="${{ matrix.day }}"
             echo "is_backfill=false" >> $GITHUB_OUTPUT
             echo "开始爬取 $today 的arXiv论文... / Starting to crawl $today arXiv papers..."
         fi
@@ -157,7 +189,7 @@ jobs:
         
     - name: Check for duplicates
       id: dedup_check
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true'
       run: |
         source .venv/bin/activate
         if [ "${{ steps.crawl_step.outputs.is_backfill }}" = "true" ]; then
@@ -211,7 +243,7 @@ jobs:
         esac
         
     - name: Preselect Daily Recommendation Pool
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.dedup_check.outputs.has_new_content == 'true'
+      if: steps.dedup_check.outputs.has_new_content == 'true'
       run: |
         source .venv/bin/activate
         today=${{ steps.crawl_step.outputs.crawl_date }}
@@ -228,7 +260,7 @@ jobs:
         echo "每日推荐池筛选完成 / Daily recommendation pool selected"
 
     - name: AI Enhancement Processing
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.dedup_check.outputs.has_new_content == 'true'
+      if: steps.dedup_check.outputs.has_new_content == 'true'
       run: |
         source .venv/bin/activate
         today=${{ steps.crawl_step.outputs.crawl_date }}
@@ -250,7 +282,7 @@ jobs:
         echo "AI增强处理完成 / AI enhancement processing completed"
 
     - name: Zotero Personalized Recommendation
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.dedup_check.outputs.has_new_content == 'true'
+      if: steps.dedup_check.outputs.has_new_content == 'true'
       run: |
         source .venv/bin/activate
         today=${{ steps.crawl_step.outputs.crawl_date }}
@@ -280,7 +312,7 @@ jobs:
         echo "Zotero 个性化推荐评分完成 / Zotero personalized recommendation completed"
 
     - name: Paper Detail Artifacts
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.dedup_check.outputs.has_new_content == 'true'
+      if: steps.dedup_check.outputs.has_new_content == 'true'
       run: |
         source .venv/bin/activate
         today=${{ steps.crawl_step.outputs.crawl_date }}
@@ -302,7 +334,7 @@ jobs:
         echo "论文详情增强完成 / Paper detail artifact generation completed"
         
     - name: Convert to Markdown
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.dedup_check.outputs.has_new_content == 'true'
+      if: steps.dedup_check.outputs.has_new_content == 'true'
       run: |
         source .venv/bin/activate
         today=${{ steps.crawl_step.outputs.crawl_date }}
@@ -333,7 +365,7 @@ jobs:
         echo "Markdown转换完成 / Markdown conversion completed"
 
     - name: Validate Daily Outputs
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.dedup_check.outputs.has_new_content == 'true'
+      if: steps.dedup_check.outputs.has_new_content == 'true'
       run: |
         source .venv/bin/activate
         today=${{ steps.crawl_step.outputs.crawl_date }}
@@ -346,7 +378,7 @@ jobs:
         fi
 
     - name: Backfill Historical Recommendation and Artifacts
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true' && steps.crawl_step.outputs.is_backfill != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true' && steps.crawl_step.outputs.is_backfill != 'true'
       run: |
         source .venv/bin/activate
         echo "检查历史文件格式并补齐旧推荐/详情字段... / Backfilling outdated historical schemas..."
@@ -376,7 +408,7 @@ jobs:
           --current-file "${CURRENT_DAILY_FILE}"
 
     - name: Generate Historical Top Lists
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true'
       run: |
         source .venv/bin/activate
         echo "生成最近一年/月/周高推荐榜单... / Generating recent year/month/week top recommendation lists..."
@@ -392,21 +424,21 @@ jobs:
         echo "历史高推荐榜单生成完成 / Historical top list generation completed"
         
     - name: Update file list
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true'
       run: |
         echo "更新文件列表... / Updating file list..."
         find data -maxdepth 1 -name '*.jsonl' ! -name '*_archive.jsonl' -print | sed 's|data/||' | sort > assets/file-list.txt
         echo "文件列表更新完成 / File list updated"
 
     - name: Generate Research Statistics and Weekly Digest
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true'
       run: |
         source .venv/bin/activate
         python ai/generate_statistics.py
         echo "年度/全库统计与周报已生成 / Statistics and weekly digest generated"
 
     - name: Generate password hash and inject into config
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true'
       run: |
         echo "🔐 Generating password hash for authentication..."
 
@@ -440,7 +472,6 @@ jobs:
         echo "🔐 Authentication setup complete"
 
     - name: Summary
-      if: steps.schedule_guard.outputs.should_run == 'true'
       run: |
         if [ "${{ steps.crawl_step.outputs.already_generated }}" = "true" ]; then
           echo "ℹ️ 工作流跳过：今日完整文件已存在 / Workflow skipped: today's complete output already exists"
@@ -466,7 +497,7 @@ jobs:
         fi
         
     - name: Commit changes
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true'
       run: |
         git config --global user.email "${{ vars.EMAIL }}"
         git config --global user.name "${{ vars.NAME }}"
@@ -476,14 +507,14 @@ jobs:
           echo "没有变更需要提交 / No changes to commit"
           exit 0
         fi
-        git commit -m "update: $(date -u '+%Y-%m-%d') arXiv papers"
+        git commit -m "update: ${{ matrix.day }} arXiv papers"
         if [ "${{ steps.crawl_step.outputs.is_backfill }}" = "true" ]; then
           git commit --amend -m "backfill: ${{ steps.crawl_step.outputs.crawl_date }} arXiv papers"
         fi
         echo "变更已提交 / Changes committed"
         
     - name: Pull latest changes and push
-      if: steps.schedule_guard.outputs.should_run == 'true' && steps.crawl_step.outputs.already_generated != 'true'
+      if: steps.crawl_step.outputs.already_generated != 'true'
       run: |
         # 设置Git配置以处理自动合并 / Set Git config for automatic merging
         git config pull.rebase true

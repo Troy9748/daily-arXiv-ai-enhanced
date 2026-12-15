@@ -2,99 +2,18 @@
 
 # Table of Contents
 
-- [hep-ph](#hep-ph) [Total: 1]
 - [astro-ph.IM](#astro-ph.IM) [Total: 2]
-- [gr-qc](#gr-qc) [Total: 1]
 - [astro-ph.CO](#astro-ph.CO) [Total: 37]
+- [hep-ph](#hep-ph) [Total: 1]
 - [astro-ph.GA](#astro-ph.GA) [Total: 59]
-
-
-<div id='hep-ph'></div>
-
-# hep-ph [[Back]](#toc)
-
-### [1] [Axion Strings from Strong-Lens Polarimetry](https://arxiv.org/abs/2612.11894)
-*Sai Charan Chandrasekar,Stefano Profumo*
-
-Main category: hep-ph
-
-Recommendation: ★★★★★ (92/100) - 论文以强透镜多重像构成的光子回路为工具，检验轴子弦导致的消色差偏振差，属于强透镜应用类研究，与用户强透镜核心兴趣有交集；但科学目标偏向轴子/粒子物理，而非用户重点关注的星系-星系强透镜、暗物质子晕、高红移星系动力学与多相气体，方法为偏振斯托克斯分析与巡天统计，与用户常用透镜建模/动力学方法差异较大，作者也不在核心作者列表。
-
-TL;DR: 利用强透镜多重像构成的光子环路与宇宙轴子弦耦合，产生由轴子电磁反常决定的消色差偏振差；本文通过宽带斯托克斯分析与巡天检验，定量评估该信号的可探测性及各类简并/污染的影响。
-
-
-<details>
-  <summary>Details</summary>
-Motivation: 强透镜多重像可围成闭合光子回路，若回路包围宇宙轴子弦，则光子与轴子场的耦合会留下由电磁反常系数决定的消色差偏振差，这为探测轴子弦提供了一条新途径。但此前缺乏对信号与各种假信号简并、以及偏振源结构限制的系统评估。
-
-Method: 建立光子环路与轴子弦耦合的偏振信号模型；分析双像与四像情形下静态微分偏移等假信号对信号的可模仿性；发展宽带斯托克斯偏振分析方法与基于共同旋转量子的巡天统计检验；对 CLASS B1608+656 做穿越条件下的探测预报，并对三种 10^5 小时巡天方案进行功效估计。
-
-Result: 双像中静态微分偏移可精确模仿该信号，四像可检验局部笔直弦的受限像型，但单个异常像仍可单独模仿；对 CLASS B1608+656，在源偏振度 1008 h 条件下、假设穿越发生，反常系数 1.18 时对 1-pc 有序偏振区给出 50% 探测效率，对同宽度强缠绕区则升至 23.3；在三种 10^5 小时巡天方案中最敏感者、反常系数 2.49 时，达到 50% 功效需基准弦密度约每哈勃体积 7700 个哈勃长度。
-
-Conclusion: 结果定量说明了偏振源结构与稀有弦穿越事件如何共同限制透镜巡天的探测能力，指出简并效应（尤其双像与单异常像）是该方法的主要解释性风险。
-
-Abstract: A photon loop formed by strongly lensed images can link a cosmic axion string and acquire an achromatic polarization difference set by the electromagnetic anomaly of the axion. We show that a static differential offset exactly mimics this signal in a double, while a quad can test the restricted image patterns of a locally straight string. Even in a quad, a single anomalous image can mimic a string. We develop a broadband Stokes analysis and a survey test for a common rotation quantum. For CLASS B$1608+656$, conditional on a crossing, our forecast at $1008$~h on source gives $50\%$ detection efficiency at anomaly coefficient $1.18$ for an ordered 1-pc polarized region, rising to $23.3$ for a strongly tangled region of the same width. In the most sensitive of three $10^{5}$-h survey designs at anomaly coefficient $2.49$, $50\%$ power requires a benchmark string density of about $7700$ Hubble lengths per Hubble volume. The results quantify how polarized source structure and rare string crossings limit the reach of lens surveys.
-
-Abstract Translation:
-由强透镜成像形成的光子环可以连接宇宙轴子弦，并获得由轴子的电磁反常设定的消色差偏振差。我们证明，静态差分偏移在双像中恰好模仿这一信号，而四像可以检验局部直弦的受限图像模式。即使在四像中，单个异常像也能模仿弦。我们发展了宽带斯托克斯分析和巡天检验，以寻找共同的旋转量子。对于 CLASS B$1608+656$，以穿越为条件，我们在源上 $1008$~h 的预测给出，在反常系数 $1.18$ 时，对于有序的 1-pc 偏振区域，探测效率为 $50\%$，对于相同宽度的强缠绕区域，升至 $23.3$。在三种 $10^{5}$-h 巡天设计中最灵敏的一种中，在反常系数 $2.49$ 时，$50\%$ 的检验功效要求基准弦密度约为每哈勃体积 $7700$ 个哈勃长度。结果量化了偏振源结构和稀有弦穿越如何限制透镜巡天的覆盖范围。
-
-Conclusion Translation:
-一条直轴子弦预测四像中一组受限的偏振阶跃。几何结构可以排除某些消色差模式的弦解释，而一个异常像仍与单次穿越简并。巡天可以检验许多目标中共同的旋转量子，其灵敏度受暗弱像、偏振源结构、弦密度和共享校准的支配。在网络模拟所激发的较低密度下，即使对穿越系统的条件测量很精确，穿越的稀有性也限制了基准巡天。致谢。
-
-Key Figures:
-
-#### Figure 1
-![Figure 1](https://arxiv.org/html/2612.11894v1/b1608_schematic_PRL_column.png)
-
-图 1：一条弦穿过四重成像射电源 CLASS B \(1608+656\)（\(z_{s}=1.394\)）的光线束。两个透镜星系 \(G_{1}\) 和 \(G_{2}\) 位于 \(z_{l}=0.6304\) [ 54 , 25 ]。虚线曲线标记投影划分 \(\{A,B,C\}\mid\{D\}\)（\(w=0001\)）。两侧的一对光线包围一个绕数，产生大小为 \(q\) 的相对旋转。弦可以位于偏转器平面之外。
-
-<small>Figure 1: A string crossing the ray bundle of the quadruply imaged radio source CLASS B \(1608+656\) ( \(z_{s}=1.394\) ). The two lens galaxies \(G_{1}\) and \(G_{2}\) lie at \(z_{l}=0.6304\) [ 54 , 25 ] . The dashed curve marks the projected partition \(\{A,B,C\}\mid\{D\}\) ( \(w=0001\) ). A ray pair on opposite sides encloses one winding, yielding a relative rotation of magnitude \(q\) . The string can lie away from the deflector plane.</small>
-
-#### Figure 2
-![Figure 2](https://arxiv.org/html/2612.11894v1/fig2_single_quad.png)
-
-图 2：以一次穿越为条件的 CLASS B \(1608+656\) 预测，在单系统搜索后的标称虚警概率 \(1.35\times 10^{-3}\) 下。(a) 对于宽度为 \(1\) pc 的有序区域，探测效率与反常幅度和源上时间的关系。白色等高线标记效率 \(0.1\)、\(0.5\) 和 \(0.9\)。红色虚线等高线标记具有正确划分的 \(50\%\) 探测概率。(b) 在 \(1008\) h 时，五个源模型的两个概率。缠绕模型由观测与局部偏振比的比值标记。标记为“min GUT”的线表示 GUT 激发的基准 \(|\mathcal{A}_{E}|=8/3\) [ 3 ]。
-
-<small>Figure 2: Forecast for CLASS B \(1608+656\) conditional on one crossing, at nominal false-alarm probability \(1.35\times 10^{-3}\) after the single-system search. (a) Detection efficiency versus anomaly magnitude and on-source time for an ordered region of width \(1\) pc. White contours mark efficiencies of \(0.1\) , \(0.5\) , and \(0.9\) . The red dashed contour marks \(50\%\) probability of detection with the correct partition. (b) Both probabilities at \(1008\) h for five source models. The tangled models are labeled by the ratio of observed to local polarized fraction. The line labeled “min GUT” denotes the GUT-motivated benchmark \(|\mathcal{A}_{E}|=8/3\) [ 3 ] .</small>
-
-#### Figure 3
-图 3：在标称全局虚警概率 \(1.35\times 10^{-3}\) 下，\(50\%\) 巡天探测功效对应的预测反常幅度与密度 \(\xi\) 的关系。实线使用干净干扰源群体。黑色虚线使用中等群体作为深度参考。灰色和蓝色点划线分别显示来自 Planck 偏振洗脱和 POLARBEAR 数据稳定环拟合的模型依赖 CMB 比较 [ 4 , 27 , 39 ]。水平虚线标记基准 \(|\mathcal{A}_{E}|=8/3\)。
-
-<small>Figure 3: Forecast anomaly magnitude for \(50\%\) survey detection power versus density \(\xi\) , at nominal global false-alarm probability \(1.35\times 10^{-3}\) . Solid curves use the clean nuisance population. The black dashed curve uses the moderate population for the deep reference. Gray and blue dash-dotted curves show model-dependent CMB comparisons from Planck polarization washout and a stable-loop fit to POLARBEAR data, respectively [ 4 , 27 , 39 ] . The horizontal dashed line marks the benchmark \(|\mathcal{A}_{E}|=8/3\) .</small>
-
-#### Figure 4
-表 S1：干扰项、它们对波长的依赖及其处理。平均项在相隔超过其相关时间的历元之间是独立的，而静态项在整个观测活动中是常数。
-
-<small>Table S1: Nuisance terms, their dependence on wavelength and their treatment. A term that averages is independent between epochs separated by more than its correlation time whereas a static term is constant over a campaign.</small>
-
-#### Figure 5
-表 S2：两个系统中的法拉第变率（N4）。拉值是拓扑幅度在独立模拟中的（估计 \(-\) 真值）/（报告误差）的均方根（对于校准误差为 1）。覆盖率是其 \(68\%\) 或 \(95\%\) 区间包含真值的模拟比例。括号中的范围是 \(16\) – \(84\%\)。
-
-<small>Table S2: Faraday variability (N4) in the two systems. The pull is the rms of (estimate \(-\) truth)/(reported error) of the topological amplitude over independent simulations (unity for a calibrated error). The coverage is the fraction of simulations whose \(68\%\) or \(95\%\) interval contains the truth. Ranges in parentheses are \(16\) – \(84\%\) .</small>
-
-#### Figure 6
-表 S3：微引力透镜输入和结果。宽度 \(\sigma\) 是源平面中每轴的高斯宽度。四个下界分别对应 \(\left(T_{b},\delta\right)=\left(4.1\times 10^{10}~{K},1\right)\)、\(\left(4.1\times 10^{10}~{K},10\right)\)、\(\left(10^{12}~{K},1\right)\)、\(\left(10^{12}~{K},10\right)\)。偏移是在 \(f_{\star}=0.2\) 和 \(M=0.3\,M_{\odot}\) 时的均方根值：对于 B \(1152+199\) 是差分（\(A\) 对 \(B\)），对于 B \(1608+656\) 是每像（四个像的范围）。
-
-<small>Table S3: Microlensing inputs and results. Widths \(\sigma\) are per-axis Gaussian widths in the source plane. The four lower bounds are for \(\left(T_{b},\delta\right)=\left(4.1\times 10^{10}~{K},1\right)\) , \(\left(4.1\times 10^{10}~{K},10\right)\) , \(\left(10^{12}~{K},1\right)\) , \(\left(10^{12}~{K},10\right)\) . Offsets are rms values at \(f_{\star}=0.2\) and \(M=0.3\,M_{\odot}\) : differential ( \(A\) against \(B\) ) for B \(1152+199\) , per image (range over the four images) for B \(1608+656\) .</small>
-
-#### Figure 7
-图 S1：CLASS B \(1152+199\) 中的法拉第变率。(a) 对于像 \(A\)、像 \(B\) 和差分对，在五个 2022 历元上 \(\Theta_{0}\) 与 RM 之间的相关系数：观测值（菱形）与仅由外推预期的 \(90\%\) 范围，Eq. ( S19 )，带有引用的误差（灰色）和加上屏幕吸收变化（彩色）。(b) 对于文中描述的 Eq. ( S20 ) 尺度上的七个先验，未建模旋转测度误差 \(s\) 的后验中位数和 \(16\) – \(84\%\) 范围（圆圈）以及添加的每历元误差的后验中位数（方块）。(c) 具有联合协方差和将历元视为独立的六历元 \(\Delta\Theta\)：中心 \(95\%\) 区间和 \(|\Delta\Theta|\) 的 \(95\) 百分位数。
-
-<small>Figure S1: Faraday variability in CLASS B \(1152+199\) . (a) Correlation coefficient between \(\Theta_{0}\) and RM over the five 2022 epochs for image \(A\) , image \(B\) and the differential pair: observed (diamonds) against the \(90\%\) range expected from the extrapolation alone, Eq. ( S19 ), with the quoted errors (grey) and with an absorbed change of the screen added (colour). (b) Posterior median and \(16\) – \(84\%\) range of the unmodelled rotation-measure error \(s\) (circles) and posterior median of the added per-epoch error (squares) for the seven priors on the scales of Eq. ( S20 ) described in the text. (c) Six-epoch \(\Delta\Theta\) with the joint covariance and with the epochs treated as independent: central \(95\%\) intervals and \(95\) th percentiles of \(|\Delta\Theta|\) .</small>
-
-#### Figure 8
-图 S2：CLASS B \(1152+199\) 的斯托克斯图微引力透镜。(a) 在 \(f_{\star}=0.2\)、\(M=0.3\,M_{\odot}\) 下，四个族的差分偏移与偏振区域高斯宽度的关系，带有 \(f_{\star}=0.1\) – \(0.3\) 和 \(M=0.1\) – \(1\,M_{\odot}\) 的范围（带）。实垂直线是总强度分量的亮度温度下界，点线是仅来自偏振通量的较弱下界。(b) 对于 B \(1152+199\) 的两个像和 B \(1608+656\)，每个族的图与一阶比值 \(C_{F}\)。(c) 相对于有序结构取向的标量规定下的精确一阶结果。
-
-<small>Figure S2: Stokes-map microlensing of CLASS B \(1152+199\) . (a) Differential offset against the Gaussian width of the polarized region for the four families at \(f_{\star}=0.2\) , \(M=0.3\,M_{\odot}\) , with the range over \(f_{\star}=0.1\) – \(0.3\) and \(M=0.1\) – \(1\,M_{\odot}\) (bands). Solid vertical lines are the brightness-temperature lower bounds on the total-intensity component, dotted lines the weaker bounds from the polarized flux alone. (b) Map-to-first-order ratio \(C_{F}\) per family for both images of B \(1152+199\) and for B \(1608+656\) . (c) Exact first-order result over the scalar prescription against the orientation of ordered structure.</small>
-
-</details>
+- [gr-qc](#gr-qc) [Total: 1]
 
 
 <div id='astro-ph.IM'></div>
 
 # astro-ph.IM [[Back]](#toc)
 
-### [2] [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363)
+### [1] [Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses](https://arxiv.org/abs/2611.33363)
 *Xiaoyue Cao,Ran Li,Yunlong Yin,Rui Li,Liang Gao*
 
 Main category: astro-ph.IM
@@ -156,7 +75,7 @@ Key Figures:
 </details>
 
 
-### [3] [Euclid Data Release 1 (DR1). AstroVink-TREX: Automated strong gravitational lens segmentation as input for mass modelling pipelines](https://arxiv.org/abs/2611.17894)
+### [2] [Euclid Data Release 1 (DR1). AstroVink-TREX: Automated strong gravitational lens segmentation as input for mass modelling pipelines](https://arxiv.org/abs/2611.17894)
 *Euclid Collaboration,S. H. Vincken,N. E. P. Lines,J. W. Nightingale,T. E. Collett,L. R. Ecker,S. Schuldt,A. Nersesian,T. Li,N. Wielders,F. Courbin,G. Despali,K. Rojas,C. J. Storfer,A. Angress,D. J. Bowden,W. J. R. Enzi,K. Finner,P. Fleury,A. Galan,R. Gavazzi,Q. He,N. B. Hogg,D. P. Johnson,S. K. Li,A. Melo,M. Meneghetti,R. B. Metcalf,M. Millon,C. Olave,C. M. O'Riordan,H. Qu,C. Saulder,D. Sluse,G. Smadja,A. Sonnenfeld,H. Srivastava,T. T. Thai,C. Tortora,Y. Xie,B. Altieri,A. Amara,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,S. Bardelli,P. Battaglia,F. Bernardeau,A. Biviano,M. Bolzonella,E. Branchini,M. Brescia,S. Camera,V. Capobianco,C. Carbone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,A. Cimatti,C. Colodro-Conde,G. Congedo,L. Conversi,Y. Copin,H. M. Courtois,M. Cropper,H. Degaudenzi,G. De Lucia,H. Dole,F. Dubath,X. Dupac,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,F. Finelli,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,J. Gracia-Carpio,A. Grazian,F. Grupp,W. G. Hartley,S. V. H. Haugan,S. Hemmati,W. Holmes,F. Hormuth,A. Hornstrup,M. Huertas-Company,K. Jahnke,M. Jhabvala,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,M. Melchior,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,S. Pires,G. Polenta,M. Poncet,L. A. Popa,L. Pozzetti,F. Raison,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,P. Tallada-Crespí,A. N. Taylor,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,I. Tutusaus,J. Valiviita,T. Vassallo,G. Verdoes Kleijn,A. Veropalumbo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,P. Bergamini,C. Burigana,R. Cabanac,A. Cappi,F. Caro,T. Castro,D. Di Ferdinando,J. A. Escartin Vigo,J. García-Bellido,V. Gautard,C. M. Gutierrez,A. Hall,A. Loureiro,R. Maoli,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,K. Tanidis,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,J. A. Acevedo Barroso,Y. Akrami,I. T. Andika,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,E. Aubourg,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,L. Blot,M. Bonici,F. Bouchè,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,Y. Charles,F. Cogato,S. Conseil,A. R. Cooray,P. Corcho-Caballero,M. Correnti,B. Csizi,O. Cucciati,T. de Boer,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,V. Duret,M. Y. Elkhashab,Y. Fang,A. Farina,A. Finoguenov,A. Franco,A. Fumagalli,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,C. Hernández-Monteagudo,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,S. Lee,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,G. Maggio,A. Manjón-García,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Miluzio,G. Morgante,K. Naidoo,A. Navarro-Alsina,S. Nesseris,L. Nicastro,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,L. Patrizii,C. Pattison,A. Pisani,L. Pizzuti,J. J. Popp,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,S. Serjeant,L. C. Smith,J. G. Sorce,I. Szapudi,M. Talia,C. Tao,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,P. Vielzeuf,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,J. Wilde,A. H. Wright,D. Scott*
 
 Main category: astro-ph.IM
@@ -241,94 +160,11 @@ Key Figures:
 </details>
 
 
-<div id='gr-qc'></div>
-
-# gr-qc [[Back]](#toc)
-
-### [4] [Prospects of Detection of Strongly Lensed Gravitational Wave Sources with International Gravitational Wave Observatory Network of Five Detectors](https://arxiv.org/abs/2612.12498)
-*Aniruddha Chakraborty,Suvodip Mukherjee*
-
-Main category: gr-qc
-
-Recommendation: ★★★★★ (92/100) - 论文主题为强引力透镜引力波事件的探测可行性，属于强引力透镜范畴，与用户核心领域有交集；但研究对象是引力波而非星系-星系强透镜成像，方法为SIS透镜模型加宇宙学模拟的统计预测，未涉及高红移星系动力学、多相气体、偏振或暗物质子晕等用户重点方向，作者也不在核心作者列表中，因此仅给中等分数。
-
-TL;DR: 基于MICECATv2.0宇宙学模拟与SIS透镜模型，评估LIGO/Virgo/KAGRA/LIGO-India等探测器网络探测强引力透镜引力波事件的可探测性及天体物理误报率。
-
-
-<details>
-  <summary>Details</summary>
-Motivation: 引力波在几何光学区被强透镜后会形成多像，各像具有相同源性质但不同放大率、相位差与透镜时延。需要评估未来引力波探测器网络探测此类强透镜事件是否可行，并区分真正的同源透镜像与偶然属性相似的无关源。
-
-Method: 采用MICECATv2.0宇宙学模拟生成真实分布的引力波源，结合奇异等温球（SIS）透镜模型，计算现有及规划中引力波探测器（LIGO、Virgo、KAGRA、LIGO-India）探测透镜事件的概率；并用匹配滤波信噪比阈值（大于8）判定事件，同时估计天体物理误报率。
-
-Result: 约60%的透镜化源至少有一个像的匹配滤波信噪比超过阈值（大于8）从而可被认证为事件，而另一个像处于亚阈值；其余40%的模拟透镜事件中两个像均处于亚阈值。五台探测器网络结合当前已知的双黑洞并合率下，透镜时延小于6天的强透镜事件能比更长时延更可靠地从天体物理背景中区分出来，因为长时延情形下天体物理源会造成大量误报。
-
-Conclusion: 强透镜引力波探测在未来探测器网络中是可行的，但仅凭单个像难以确认同源性；短时延（小于6天）的透镜事件可以被较有把握地从天体物理误报背景中分离，而长时延事件的误报风险显著，需要在确认透镜探测时加以权衡。
-
-Abstract: Gravitational lensing of gravitational waves (GWs) in the geometric-optics regime produces multiple images of a source with same source properties, but with different magnifications, phase-shifts, and lensing time-delays. This work aims to assess the feasibility of the detection of strongly lensed GWs from future observations with GW detectors, such as LIGO, Virgo, KAGRA, and LIGO-India. Starting from a realistic simulation of GW sources embedded in a cosmological simulation MICECATv2.0, and considering the singular isothermal sphere lens model, we calculate the probability of detecting lensed events with the aforesaid GW detectors. As distant sources are more likely to be lensed, we find that about 60% of these sources have at least one lensed image with a matched-filtering signal-to-noise ratio in super-threshold (above eight) to qualify as an event and the other image of the lensed pair is sub-threshold, while for the remaining 40% of the simulated lensed events, both the lensed images are sub-threshold. Furthermore, to assure confirm detection of strongly lensed images from the same source and not from different sources whose properties match and that are also within the sky-localization error, we estimate the astrophysical false alarm rate for the detection of strongly lensed events. We find that with a network of five detectors and the currently known merger rate of binary black holes, strongly lensed events having a lensing time-delay less than six days can be isolated from astrophysical background more confidently than otherwise, as astrophysical sources can produce a large false alarm for longer time-delays.
-
-Abstract Translation:
-在几何光学机制下，引力波（GW）的引力透镜效应会产生同一源的多个像，这些像具有相同的源属性，但放大率、相位偏移和透镜时间延迟不同。本工作旨在评估利用LIGO、Virgo、KAGRA和LIGO-India等引力波探测器在未来观测中探测强透镜引力波的可行性。我们从嵌入宇宙学模拟MICECATv2.0的引力波源的真实模拟出发，并考虑奇异等温球透镜模型，计算了上述引力波探测器探测到透镜事件的概率。由于遥远源更可能被透镜化，我们发现约60%的这类源至少有一个透镜像的匹配滤波信噪比处于超阈值（高于八）而符合事件标准，且透镜对中的另一个像为亚阈值；而对于其余40%的模拟透镜事件，两个透镜像均为亚阈值。此外，为确保确认探测到的是来自同一源的强透镜像，而非来自属性匹配且也位于天区定位误差内的不同源，我们估计了探测强透镜事件的天体物理误报率。我们发现，利用五个探测器的网络和目前已知的双黑洞并合率，透镜时间延迟小于六天的强透镜事件可以比其他情况更有把握地从天体物理背景中分离出来，因为天体物理源在更长的时间延迟下会产生较大的误报。
-
-Conclusion Translation:
-基于现有摘要：强透镜引力波探测在未来探测器网络中是可行的，但仅凭单个像难以确认同源性；短时延（小于6天）的透镜事件可以被较有把握地从天体物理误报背景中分离，而长时延事件的误报风险显著，需要在确认透镜探测时加以权衡。
-
-Key Figures:
-
-#### Figure 1
-![Figure 1](https://arxiv.org/html/2612.12498v1/figures/overview_project.png)
-
-图1：在本图中，我们描述了本工作的概要，旨在探究利用升级后的地面引力波探测器网络是否可能实现透镜探测。我们模拟引力波源和星系透镜。然后，假设暗物质的SIS晕，对引力波源进行透镜化。引力波源的搜索使用匹配滤波搜索进行，这引导我们得到超阈值和亚阈值信号。我们使用应变级互相关方法GLANCE在引力波信号中搜索透镜效应。
-
-<small>Figure 1: In this diagram, we describe the outline of this work, intending to find whether a lensing detection can be made possible with an upgraded ground-based GW detector network. We simulate GW sources and galaxy lenses. We then do lensing of GW sources assuming an SIS halo of dark matter. The search of GW sources is performed using matched-filtering searches, which leads us to super-threshold and sub-threshold signals. We search for lensing among the GW signals using the strain-level cross-correlation method GLANCE.</small>
-
-#### Figure 2
-表1：该表总结了用于生成引力波源的并合双黑洞模型及相关参数。
-
-<small>Table 1: The table summarises the merging BBH models and the associated parameters used for the generation of GW sources.</small>
-
-#### Figure 2
-图2：在本图中，我们展示了通过MICECAT星表透镜化的引力波源的光学深度。灰色实线表示未透镜引力波源（探测到的+未探测到的）的分数。绿线分别表示MICECAT星表中正在被透镜化的未透镜事件的分数。当红移接近模拟终点\(z_{max}=1.4\)时，这两条曲线均趋于\(4-5\times 10^{-4}\)，曲线上的点表示透镜化引力波源的源红移。为使比较公平，未透镜源也取自MICECAT天空的同一八分之一区域。
-
-<small>Figure 2: In this figure, we show the optical depth of GW sources lensed through the MICECAT catalog. The gray solid line shows the fractional number of unlensed GW sources (detected + undetected). The green lines shows the fraction of unlensed events that are getting lensed for the MICECAT catalog, respectively. Both these curves tend to \(4-5\times 10^{-4}\) as the redshift approaches the end of the simulation at \(z_{max}=1.4\) , with dots along the curve representing the source redshifts of the lensed GW sources. To make the comparison even, the unlensed sources are also taken from the same octant of the MICECAT sky.</small>
-
-#### Figure 4
-表2：透镜事件的源属性（质量和距离）、透镜效应（放大率和时间延迟）以及网络匹配滤波信噪比。
-
-<small>Table 2: Source properties (masses and distances), lensing effects (magnification and time-delay) and network matched-filter signal-to-noise ratios of lensed events.</small>
-
-#### Figure 3
-图3：在本图中，我们展示了未透镜和透镜化引力波源的网络匹配滤波信噪比分布。对于引力波事件的选择，我们选取三个探测器各自信噪比达到或超过10的事件。我们观察到，使用O5探测器时未透镜引力波事件的最高信噪比约为200。另一方面，透镜事件分布在信噪比较低的一端，最高信噪比事件的网络信噪比达到15.697，其去放大对应体的信噪比为8.73。所有其他透镜事件无论放大像还是去放大像的信噪比都更低。
-
-<small>Figure 3: In this figure, we show the distribution of network matched-filter SNR of the unlensed and lensed GW sources. For the selection of GW events, we pick events with three detector individual SNR of or above 10. We observe that the highest SNR of the unlensed GW events reached with O5 detectors is around 200. On the other side, the lensed events are distributed in the lower ends of the SNRs, with the highest-SNR event reaching a network SNR of 15.697 and its demagnified counterpart is at an SNR of 8.73. All other lensed events have lower SNRs for both the magnified and the demagnifed images.</small>
-
-#### Figure 4
-图4：在本图中，我们展示了未透镜全部事件、未透镜选中事件和透镜化全部事件的源参数分布。具体而言，我们展示了主质量（左图）、次质量（中图）、光度距离和红移（右图）的分布。
-
-<small>Figure 4: In this figure, we show the distribution of the source parameters of the unlensed all events, unlensed selected events, and lensed all events. In particular, we show the distributions of the primary mass (left panel), secondary mass (middle panel), luminosity distance and redshift (right) panel.</small>
-
-#### Figure 5
-![Figure 5](https://arxiv.org/html/2612.12498v1/figures/overview_glance.png)
-
-图5：在本图中，我们展示了透镜化引力波信号探测的示意图。第一步是通过基于匹配滤波的搜索选择引力波事件。对这些选中的引力波事件，我们执行三项检查以从噪声中去除误报。通过这些检查的事件对可能包含天体物理假透镜误报。为去除这些，我们使用到达时间差的信息。如果事件对通过噪声误报识别测试以及天体物理误报识别测试，则被分类为候选透镜事件对。
-
-<small>Figure 5: In this figure, we show the schematic diagram for the detection of lensed GW signals. The first step is the selection of GW events through a matched-filter based search. On those selected GW events, we perform a set of three checks to remove the false alarms from noise. The event pairs passing through these three checks can contain astrophysical false lensing alarms. To remove those, we use the information of the arrival time difference. An event pair are classified as candidate lensed event pairs, if it passes through the noise false alarm identification tests as well as the astrophysical false alarm identification test.</small>
-
-#### Figure 6
-![Figure 6](https://arxiv.org/html/2612.12498v1/snr_scatter.png)
-
-图6：在本图中，我们展示了透镜事件对（左图）和未透镜选中事件对（右图）的互相关信噪比作为事件对中事件的网络匹配滤波信噪比的函数。
-
-<small>Figure 6: In this figure, we show the cross-correlation SNR of the lensed event pairs (left panel) and of the unlensed selected event pairs (right panel) as a function of the network matched-filter SNR of the events in the pair.</small>
-
-</details>
-
-
 <div id='astro-ph.CO'></div>
 
 # astro-ph.CO [[Back]](#toc)
 
-### [5] [Probing Dark Matter Substructure with Wave-Optics Distortions of Strongly Lensed LISA Gravitational Waves](https://arxiv.org/abs/2607.22787)
+### [3] [Probing Dark Matter Substructure with Wave-Optics Distortions of Strongly Lensed LISA Gravitational Waves](https://arxiv.org/abs/2607.22787)
 *Tonghua Liu,Kai Liao,Marek Biesiada,Jieci Wang*
 
 Main category: astro-ph.CO
@@ -417,7 +253,7 @@ Key Figures:
 </details>
 
 
-### [6] [A new $H_0$ measurement with SNe Requiem and Encore using Gravity.jl](https://arxiv.org/abs/2606.25205)
+### [4] [A new $H_0$ measurement with SNe Requiem and Encore using Gravity.jl](https://arxiv.org/abs/2606.25205)
 *L. Bazzanini,G. Di Rosa,A. Acebron,P. Bergamini,M. Lombardi,P. Rosati,G. Angora,G. B. Caminha,S. Ertl,G. Granata,A. M. Koekemoer,S. H. Suyu,J. Pierel,A. B. Newman,C. Grillo,S. Schuldt,M. Bulla,S. Cha,M. D'Addona,J. M. Diego,M. Fogliardi,B. L. Frye,M. J. Jee,P. S. Kamieneski,M. Meneghetti,A. Mercurio,E. Vanzella*
 
 Main category: astro-ph.CO
@@ -502,7 +338,7 @@ Key Figures:
 </details>
 
 
-### [7] [TDCOSMO XXV: A "soup-to-nuts" 6.5% $H_0$ measurement $-$ strong lensing and dynamics with a maximally flexible mass sheet](https://arxiv.org/abs/2604.14145)
+### [5] [TDCOSMO XXV: A "soup-to-nuts" 6.5% $H_0$ measurement $-$ strong lensing and dynamics with a maximally flexible mass sheet](https://arxiv.org/abs/2604.14145)
 *William Sheu,Tommaso Treu,Martin Millon,Frédéric Dux,Devon Williams,Shawn Knabel,Simon Birrer,Pritom Mozumdar,Giacomo Queirolo,Anowar J. Shajib,Michele Cappellari,Kenneth C. Wong,Ildar M. Asfandiyarov,Otabek A. Burkhonov,Frédéric Courbin,Shuhrat A. Ehgamberdiev,Sofía Rojas-Ruiz,Asadulla M. Shaymanov,Talat A. Akhunov*
 
 Main category: astro-ph.CO
@@ -589,7 +425,7 @@ Key Figures:
 </details>
 
 
-### [8] [LSST Strong Lensing Systems Dark Matter Sensitivity Analysis with Neural Ratio Estimators](https://arxiv.org/abs/2604.07438)
+### [6] [LSST Strong Lensing Systems Dark Matter Sensitivity Analysis with Neural Ratio Estimators](https://arxiv.org/abs/2604.07438)
 *Andreas Filipp,Yashar Hezaveh,Laurence Perreault-Levasseur,Daniel Gilman,LSST Dark Energy Science Collaboration*
 
 Main category: astro-ph.CO
@@ -674,7 +510,7 @@ Key Figures:
 </details>
 
 
-### [9] [JWST Lensed Quasar Dark Matter Survey V: Measuring the minimum halo mass with strong gravitational lensing](https://arxiv.org/abs/2604.05237)
+### [7] [JWST Lensed Quasar Dark Matter Survey V: Measuring the minimum halo mass with strong gravitational lensing](https://arxiv.org/abs/2604.05237)
 *A. M. Nierenberg,D. Gilman,T. Treu,X. Du,C. Gannon,H. Paugnat,S. Birrer,A. J. Benson,K. N. Abazajian,T. Anguita,S. G. Djorgovski,S. F. Hoenig,R. E. Keeley,A. Kusenko,H. R. Larsson,L. A. Moustakas,P. Mozumdar,W. Sheu,D. Sluse,D. Stern,D. Williams,K. C. Wong*
 
 Main category: astro-ph.CO
@@ -733,7 +569,7 @@ Key Figures:
 </details>
 
 
-### [10] [Consistency relations of amplitude and phase fluctuations of gravitational waves magnified by strong gravitational lensing](https://arxiv.org/abs/2604.02216)
+### [8] [Consistency relations of amplitude and phase fluctuations of gravitational waves magnified by strong gravitational lensing](https://arxiv.org/abs/2604.02216)
 *Yuta Nakazono,Teruaki Suyama*
 
 Main category: astro-ph.CO
@@ -780,7 +616,7 @@ Key Figures:
 </details>
 
 
-### [11] [Wave-Optics Imprints of Dark Matter Subhalos on Strongly Lensed Gravitational Waves](https://arxiv.org/abs/2603.04267)
+### [9] [Wave-Optics Imprints of Dark Matter Subhalos on Strongly Lensed Gravitational Waves](https://arxiv.org/abs/2603.04267)
 *Shin'ichiro Ando*
 
 Main category: astro-ph.CO
@@ -862,7 +698,7 @@ Key Figures:
 </details>
 
 
-### [12] [Cosmology with the line-of-sight shear of strong gravitational lenses](https://arxiv.org/abs/2603.03441)
+### [10] [Cosmology with the line-of-sight shear of strong gravitational lenses](https://arxiv.org/abs/2603.03441)
 *Pierre Fleury,Daniel Johnson,Théo Duboscq,Natalie B. Hogg,Julien Larena*
 
 Main category: astro-ph.CO
@@ -949,7 +785,7 @@ Key Figures:
 </details>
 
 
-### [13] [VENUS: Strong-lensing model of MACS J1931.8-2635 -- revealing the farthest multiply imaged supernova](https://arxiv.org/abs/2602.14074)
+### [11] [VENUS: Strong-lensing model of MACS J1931.8-2635 -- revealing the farthest multiply imaged supernova](https://arxiv.org/abs/2602.14074)
 *Joseph F. V. Allingham,Adi Zitrin,Vasily Kokorev,Hiroto Yanagisawa,Jose M. Diego,Lukas J. Furtak,Yoshihisa Asada,Dan Coe,David A. Coulter,Seiji Fujimoto,Conor Larison,Masamune Oguri,Justin D. R. Pierel,Fengwu Sun,Marusa Bradac,Pratika Dayal,Paulo A. A. Lopes,Ashish K. Meena,Massimo Pascale,Hollis B. Akins,Franz E. Bauer,Larry D. Bradley,Gabriel Brammer,John Chisholm,Guillaume Desprez,Qinyue Fei,Henry C. Ferguson,Steven L. Finkelstein,Brenda Frye,Miriam Golubchik,Kohei Inayoshi,Anton M. Koekemoer,Ray A. Lucas,Georgios E. Magdis,Nicholas S. Martis,Richard Pan,Johan Richard,Massimo Ricotti,Gregor Rihtarsic,Luke Robbins,William Sheu,Brian Welch,Chris Willott,Rogier A. Windhorst*
 
 Main category: astro-ph.CO
@@ -1032,7 +868,7 @@ Key Figures:
 </details>
 
 
-### [14] [CSST Strong Lensing Preparation: Cosmological constraints from double-source-plane strong lensing systems in era of CSST](https://arxiv.org/abs/2601.14675)
+### [12] [CSST Strong Lensing Preparation: Cosmological constraints from double-source-plane strong lensing systems in era of CSST](https://arxiv.org/abs/2601.14675)
 *Bei-Chen Wu,Xiaoyue Cao,Nan Li,Yan Gong,Shenzhe Cui,Di Wu,Tong Zhao,Junhui Yan*
 
 Main category: astro-ph.CO
@@ -1103,7 +939,7 @@ Key Figures:
 </details>
 
 
-### [15] [Cooling, conduction, compact objects: Gravothermal evolution of dissipative self-interacting dark matter halos](https://arxiv.org/abs/2606.19428)
+### [13] [Cooling, conduction, compact objects: Gravothermal evolution of dissipative self-interacting dark matter halos](https://arxiv.org/abs/2606.19428)
 *Ludwig D. Schmidt,Moritz S. Fischer,Mathias Garny*
 
 Main category: astro-ph.CO
@@ -1190,7 +1026,7 @@ Key Figures:
 </details>
 
 
-### [16] [Using Strong Lensing to Detect Subhalos with Steep Inner Density Profiles](https://arxiv.org/abs/2510.17956)
+### [14] [Using Strong Lensing to Detect Subhalos with Steep Inner Density Profiles](https://arxiv.org/abs/2510.17956)
 *Kassidy E. Kollmann,James W. Nightingale,Mariangela Lisanti,Andrew Robertson,Oren Slone*
 
 Main category: astro-ph.CO
@@ -1265,7 +1101,7 @@ Key Figures:
 </details>
 
 
-### [17] [Confirming HSC strong lens candidates with DESI Spectroscopy. II. Analysis of 80 galaxy-scale systems with lens redshifts above 0.8](https://arxiv.org/abs/2611.07524)
+### [15] [Confirming HSC strong lens candidates with DESI Spectroscopy. II. Analysis of 80 galaxy-scale systems with lens redshifts above 0.8](https://arxiv.org/abs/2611.07524)
 *Shen Li,Yiping Shu,Lin Nie*
 
 Main category: astro-ph.CO
@@ -1354,7 +1190,7 @@ Key Figures:
 </details>
 
 
-### [18] [$\texttt{LensFactory.jl}$: A general-purpose strong lens modeling package](https://arxiv.org/abs/2609.08649)
+### [16] [$\texttt{LensFactory.jl}$: A general-purpose strong lens modeling package](https://arxiv.org/abs/2609.08649)
 *Ashish Kumar Meena*
 
 Main category: astro-ph.CO
@@ -1441,7 +1277,7 @@ Key Figures:
 </details>
 
 
-### [19] [TDCOSMO XXIX: JWST/NIRSpec IFU Spatially Resolved Kinematics of Three Time-delay Lenses](https://arxiv.org/abs/2609.03089)
+### [17] [TDCOSMO XXIX: JWST/NIRSpec IFU Spatially Resolved Kinematics of Three Time-delay Lenses](https://arxiv.org/abs/2609.03089)
 *Shawn Knabel,Pritom Mozumdar,Anowar J. Shajib,Tommaso Treu,Devon M. Williams,Michele Cappellari,David Law,Simon Birrer,Takahiro Morishita,William Sheu,Massimo Stiavelli*
 
 Main category: astro-ph.CO
@@ -1520,7 +1356,7 @@ Key Figures:
 </details>
 
 
-### [20] [Host Dependence and Line-of-Sight Effects on Galaxy-Galaxy Strong Lensing in Clusters](https://arxiv.org/abs/2608.30079)
+### [18] [Host Dependence and Line-of-Sight Effects on Galaxy-Galaxy Strong Lensing in Clusters](https://arxiv.org/abs/2608.30079)
 *Cian Roche,Michael McDonald,Priyamvada Natarajan,Keren Sharon,Isaque Dutra,Massimo Meneghetti,Mark Vogelsberger*
 
 Main category: astro-ph.CO
@@ -1595,7 +1431,7 @@ Key Figures:
 </details>
 
 
-### [21] [Model independent lensing sub-structure detection with multiply-imaged star clusters constellations](https://arxiv.org/abs/2608.21253)
+### [19] [Model independent lensing sub-structure detection with multiply-imaged star clusters constellations](https://arxiv.org/abs/2608.21253)
 *Leo W. H. Fung,Tom Broadhurst,Sung Kei Li,Jeremy Lim,Giorgio Manzoni,George F. Smoot*
 
 Main category: astro-ph.CO
@@ -1672,7 +1508,7 @@ Key Figures:
 </details>
 
 
-### [22] [On what scales does strong lensing robustly constrain the mass profile of low-mass perturbers?](https://arxiv.org/abs/2608.20454)
+### [20] [On what scales does strong lensing robustly constrain the mass profile of low-mass perturbers?](https://arxiv.org/abs/2608.20454)
 *Maryam Tajalli,Simona Vegetti*
 
 Main category: astro-ph.CO
@@ -1724,7 +1560,7 @@ Key Figures:
 </details>
 
 
-### [23] [Cosmic CORALS: Timing the Universe with high-z star clusters](https://arxiv.org/abs/2607.19472)
+### [21] [Cosmic CORALS: Timing the Universe with high-z star clusters](https://arxiv.org/abs/2607.19472)
 *Elena Tomasetti,Martin Millon,Licia Verde,Frédéric Courbin,Raul Jimenez,Michele Moresco,Carmela Lardo,Andrea Cimatti*
 
 Main category: astro-ph.CO
@@ -1813,7 +1649,7 @@ Key Figures:
 </details>
 
 
-### [24] [Strong Lensing Tomography: Double and pseudo multi-source plane strong gravitational lensing to constrain dark energy](https://arxiv.org/abs/2607.01005)
+### [22] [Strong Lensing Tomography: Double and pseudo multi-source plane strong gravitational lensing to constrain dark energy](https://arxiv.org/abs/2607.01005)
 *Paras Sharma,Simon Birrer,Narayan Khadka,Timo Anguita,Adam Bolton,Sydney Erickson,Phil Holloway,Tian Li,Phil Marshall,Dieu D. Nguyen,Graham P. Smith,Crescenzo Tortora,Bryce Wedig,the Strong Lensing Science Collaboration,the LSST Dark Energy Science Collaboration*
 
 Main category: astro-ph.CO
@@ -1896,7 +1732,7 @@ Key Figures:
 </details>
 
 
-### [25] [GIGA-Lens 2.0: Strong-Lens Modeling on Multiple GPU Nodes](https://arxiv.org/abs/2606.30633)
+### [23] [GIGA-Lens 2.0: Strong-Lens Modeling on Multiple GPU Nodes](https://arxiv.org/abs/2606.30633)
 *Xiaosheng Huang,Linus Upson,Nicolas Ratier-Werbin,Harry Lu,Sean Xu,Elden Yap,Evan Odell,Ansel Parke,Harsh Ambardekar,Saul Baltasar,Nestor Demeure,Bradley Richardson,Andi Gu,Yuan-Ming Hsu,Junyi Liu*
 
 Main category: astro-ph.CO
@@ -1981,7 +1817,7 @@ Key Figures:
 </details>
 
 
-### [26] [The free-streaming length of dark matter from JWST observations of 28 strong gravitational lenses](https://arxiv.org/abs/2606.05277)
+### [24] [The free-streaming length of dark matter from JWST observations of 28 strong gravitational lenses](https://arxiv.org/abs/2606.05277)
 *D. Gilman,A. M. Nierenberg,T. Treu,K. N. Abazajian,T. Anguita,V. N. Bennert,A. J. Benson,S. Birrer,S. G. Djorgovski,X. Du,C. Gannon,S. F. Hoenig,R. E. Keeley,A. Kusenko,H. R. Larsson,M. Malkan,T. Morishita,V. Motta,L. A. Moustakas,P. Mozumdar,H. Paugnat,W. Sheu,D. Sluse,D. Stern,M. Stiavelli,D. Williams,K. C. Wong*
 
 Main category: astro-ph.CO
@@ -2033,7 +1869,7 @@ Key Figures:
 </details>
 
 
-### [27] [Reassessing the Statistical Necessity of Stellar Velocity Anisotropy in Strong-Lensing Cosmology with Lens-by-Lens Photometric Constraints](https://arxiv.org/abs/2605.19615)
+### [25] [Reassessing the Statistical Necessity of Stellar Velocity Anisotropy in Strong-Lensing Cosmology with Lens-by-Lens Photometric Constraints](https://arxiv.org/abs/2605.19615)
 *Jian Hu,Yi Liu,Jian-Ping Hu,Zhongmu Li*
 
 Main category: astro-ph.CO
@@ -2112,7 +1948,7 @@ Key Figures:
 </details>
 
 
-### [28] [Strong Gravitational Lensing with the James Webb Space Telescope](https://arxiv.org/abs/2605.15189)
+### [26] [Strong Gravitational Lensing with the James Webb Space Telescope](https://arxiv.org/abs/2605.15189)
 *Adi Zitrin*
 
 Main category: astro-ph.CO
@@ -2201,7 +2037,7 @@ Key Figures:
 </details>
 
 
-### [29] [Beyond collective fluctuations: probing micro-image swarms in lensed quasars with intensity interferometry](https://arxiv.org/abs/2605.02181)
+### [27] [Beyond collective fluctuations: probing micro-image swarms in lensed quasars with intensity interferometry](https://arxiv.org/abs/2605.02181)
 *Ashish Kumar Meena,Prasenjit Saha*
 
 Main category: astro-ph.CO
@@ -2290,7 +2126,7 @@ Key Figures:
 </details>
 
 
-### [30] [A Natural $\gtrsim 100\times$ Telescope: Discovery of the Strongly Lensed Type II SN 2025mkn at $z=1.37$](https://arxiv.org/abs/2604.07983)
+### [28] [A Natural $\gtrsim 100\times$ Telescope: Discovery of the Strongly Lensed Type II SN 2025mkn at $z=1.37$](https://arxiv.org/abs/2604.07983)
 *Cameron Lemon,Ariel Goobar,Joel Johansson,Edvard Mörtsell,Steve Schulze,Igor Andreoni,Aleksandra Bochenek,Seán J. Brennan,Malte Busmann,Michael Coughlin,Kaustav K. Das,Suhail Dhawan,Christoffer Fremling,Anjasha Gangopadhyay,Daniel Gruen,Xander J. Hall,Anna Y. Q. Ho,Mansi M. Kasliwal,Daniel A. Perley,Mickael Rigault,Genevieve Schroeder,Mathew Smith,Jesper Sollerman,Jean J. Somalwar,Robert Stein,Stephen Thorp,Alice Townsend,Jacob L. Wise,Lin Yan,Nikki Arendse,Eric C. Bellm,Tracy X. Chen,Andrew Drake,Frank J. Masci,Josiah Purdum,Roger Smith,Jason T. Hinkle,T. Emil Rivera-Thorsen,Benjamin J. Shappee,Michael A. Tucker,Jessica Aguilar,Steven Ahlen,Greg Aldering,Segev Benzvi,Davide Bianchi,David Brooks,Todd Claybaugh,Axel de la Macorra,John Della Costa,Arjun Dey,Peter Doel,Brenna Flaugher,Andreu Font-Ribera,Jaime E. Forero-Romero,Enrique Gaztañaga,Satya Gontcho A. Gontcho,Gaston Gutierrez,Dragan Huterer,Mustapha Ishak,Jorge Jimenez,Dick Joyce,Stephanie Juneau,Robert Kehoe,Alex G. Kim,David Kirkby,Theodore Kisner,Anthony Kremin,Ofer Lahav,Martin Landriau,Laurent Le Guillou,Michael E. Levi,Marc Manera,Aaron Meisner,Ramon Miquel,John Moustakas,Seshadri Nadathur,Brendan O'Connor,Nathalie Palanque-Delabrouille,Antonella Palmese,Will J. Percival,Ignasi Pérez-Ràfols,Claire Poppett,Francisco Prada,Graziano Rossi,Eusebio Sanchez,David Schlegel,Michael Schubnell,Arman Shafieloo,Joseph Silber,David Sprayberry,Gregory Tarlé,Benjamin A. Weaver,Hu Zou*
 
 Main category: astro-ph.CO
@@ -2356,7 +2192,7 @@ Key Figures:
 </details>
 
 
-### [31] [Improved dark matter measurements with flexible modeling of resolved strongly-lensed quasar narrow-line emission](https://arxiv.org/abs/2603.20563)
+### [29] [Improved dark matter measurements with flexible modeling of resolved strongly-lensed quasar narrow-line emission](https://arxiv.org/abs/2603.20563)
 *Maria F. Perez Mendoza,Anna M. Nierenberg,Vardha N. Bennert*
 
 Main category: astro-ph.CO
@@ -2443,7 +2279,7 @@ Key Figures:
 </details>
 
 
-### [32] [SLSim: a strong lensing population simulation package](https://arxiv.org/abs/2603.17138)
+### [30] [SLSim: a strong lensing population simulation package](https://arxiv.org/abs/2603.17138)
 *Narayan Khadka,Simon Birrer,Henry Best,Paras Sharma,Katsuya T. Abe,Xianzhe Tang,Carly Mistick,Felipe Urcelay,Emrecan M. Sonmez,Nikki Arendse,Sydney Erickson,Jacob O. Hjortlund,Phil Holloway,Alan Huang,Rahul Karthik,Mia Lamontagne,Vibhore Negi,Justin R. Pierel,Bruno Sanchez,Aysu Ece Saricaoglu,Anowar Shajib,Yixuan Shao,Padma Venkatraman,Bryce Wedig,Aadya Agrawal,Timo Anguita,Pedro Bessa,Clecio R. Bom,Sofia Castillo,Thomas Collett,Tansu Daylan,Steven Dillmann,Margherita Grespan,Erin E. Hayes,Remy Joseph,Richard Kessler,Tian Li,Phil Marshall,Anupreeta More,Veronica Motta,Gautham Narayan,Matt O'Dowd,Masamune Oguri,Aprajita Verma,Giorgos Vernardos,the Strong Lensing Science Collaboration,the LSST Dark Energy Science Collaboration*
 
 Main category: astro-ph.CO
@@ -2478,7 +2314,7 @@ Key Figures:
 </details>
 
 
-### [33] [Kinematic cosmic dipole from a large sample of strong lenses](https://arxiv.org/abs/2603.11152)
+### [31] [Kinematic cosmic dipole from a large sample of strong lenses](https://arxiv.org/abs/2603.11152)
 *Martin Millon,Charles Dalang,Thomas Collett,Camille Bonvin*
 
 Main category: astro-ph.CO
@@ -2559,7 +2395,7 @@ Key Figures:
 </details>
 
 
-### [34] [Reliable Tests of Faint-end UV Luminosity Functions in Strong Lensing Fields](https://arxiv.org/abs/2603.09308)
+### [32] [Reliable Tests of Faint-end UV Luminosity Functions in Strong Lensing Fields](https://arxiv.org/abs/2603.09308)
 *Jiashuo Zhang*
 
 Main category: astro-ph.CO
@@ -2648,7 +2484,7 @@ Figure 4 : 在给定输入图像（最左面板）用NoiseChisel获得最终检�
 </details>
 
 
-### [35] [Massive stars as gravitationally lensed transients -- Insights on the high-mass initial mass function](https://arxiv.org/abs/2602.10909)
+### [33] [Massive stars as gravitationally lensed transients -- Insights on the high-mass initial mass function](https://arxiv.org/abs/2602.10909)
 *Sung Kei Li*
 
 Main category: astro-ph.CO
@@ -2695,7 +2531,7 @@ Key Figures:
 </details>
 
 
-### [36] [Flux-ratio anomalies in cusp quasars reveal dark matter beyond CDM](https://arxiv.org/abs/2601.16818)
+### [34] [Flux-ratio anomalies in cusp quasars reveal dark matter beyond CDM](https://arxiv.org/abs/2601.16818)
 *Siyuan Hou,Shucheng Xiang,Yue-Lin Sming Tsai,Daneng Yang,Yiping Shu,Nan Li,Jiang Dong,Zizhao He,Guoliang Li,Yizhong Fan*
 
 Main category: astro-ph.CO
@@ -2778,7 +2614,7 @@ Key Figures:
 </details>
 
 
-### [37] [New CDM Crisis Revealed by Multi-Scale Cluster Lensing](https://arxiv.org/abs/2601.07909)
+### [35] [New CDM Crisis Revealed by Multi-Scale Cluster Lensing](https://arxiv.org/abs/2601.07909)
 *Priyamvada Natarajan,Barry T. Chiang,Isaque Dutra*
 
 Main category: astro-ph.CO
@@ -2858,7 +2694,7 @@ Key Figures:
 </details>
 
 
-### [38] [Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum](https://arxiv.org/abs/2612.16183)
+### [36] [Explaining dense perturbers in strong lensing with a small-scale-enhanced primordial power spectrum](https://arxiv.org/abs/2612.16183)
 *Jianhao Wu,Tsang Keung Chan,Samuel Lange,Haina Huang*
 
 Main category: astro-ph.CO
@@ -2943,7 +2779,7 @@ Key Figures:
 </details>
 
 
-### [39] [Astrophysical rates of gravitational wave lensing by dark matter subhalos](https://arxiv.org/abs/2612.07753)
+### [37] [Astrophysical rates of gravitational wave lensing by dark matter subhalos](https://arxiv.org/abs/2612.07753)
 *April Qiu Cheng,Mark Ho-Yeuk Cheung*
 
 Main category: astro-ph.CO
@@ -3022,7 +2858,7 @@ Key Figures:
 </details>
 
 
-### [40] [Hidden priors in strong-lensing likelihoods - The source position, the mass sheet, and a contrast likelihood](https://arxiv.org/abs/2612.02902)
+### [38] [Hidden priors in strong-lensing likelihoods - The source position, the mass sheet, and a contrast likelihood](https://arxiv.org/abs/2612.02902)
 *Marco Lombardi*
 
 Main category: astro-ph.CO
@@ -3095,7 +2931,7 @@ Key Figures:
 </details>
 
 
-### [41] [Strongly lensed quasar science with the Keck All-sky Precision Adaptive-optics system](https://arxiv.org/abs/2612.02706)
+### [39] [Strongly lensed quasar science with the Keck All-sky Precision Adaptive-optics system](https://arxiv.org/abs/2612.02706)
 *Hadrien Paugnat,Michael N. Martinez,Tommaso Treu,Anna M. Nierenberg,Jessica R. Lu,Antonin Bouchez,Avinash Surendran,Sylvain Cètre,Carlos M. Correia,Marcos A. van Dam,Jacques-Robert Delorme,Daniel Gilman,Eduardo Marin,Anna Pusack,Sam Ragland,Maxwell Service,William Sheu,Samuel A. U. Walker,Ed Wetherell,Peter L. Wizinowich*
 
 Main category: astro-ph.CO
@@ -3130,11 +2966,92 @@ Key Figures:
 </details>
 
 
+<div id='hep-ph'></div>
+
+# hep-ph [[Back]](#toc)
+
+### [40] [Axion Strings from Strong-Lens Polarimetry](https://arxiv.org/abs/2612.11894)
+*Sai Charan Chandrasekar,Stefano Profumo*
+
+Main category: hep-ph
+
+Recommendation: ★★★★★ (92/100) - 论文以强透镜多重像构成的光子回路为工具，检验轴子弦导致的消色差偏振差，属于强透镜应用类研究，与用户强透镜核心兴趣有交集；但科学目标偏向轴子/粒子物理，而非用户重点关注的星系-星系强透镜、暗物质子晕、高红移星系动力学与多相气体，方法为偏振斯托克斯分析与巡天统计，与用户常用透镜建模/动力学方法差异较大，作者也不在核心作者列表。
+
+TL;DR: 利用强透镜多重像构成的光子环路与宇宙轴子弦耦合，产生由轴子电磁反常决定的消色差偏振差；本文通过宽带斯托克斯分析与巡天检验，定量评估该信号的可探测性及各类简并/污染的影响。
+
+
+<details>
+  <summary>Details</summary>
+Motivation: 强透镜多重像可围成闭合光子回路，若回路包围宇宙轴子弦，则光子与轴子场的耦合会留下由电磁反常系数决定的消色差偏振差，这为探测轴子弦提供了一条新途径。但此前缺乏对信号与各种假信号简并、以及偏振源结构限制的系统评估。
+
+Method: 建立光子环路与轴子弦耦合的偏振信号模型；分析双像与四像情形下静态微分偏移等假信号对信号的可模仿性；发展宽带斯托克斯偏振分析方法与基于共同旋转量子的巡天统计检验；对 CLASS B1608+656 做穿越条件下的探测预报，并对三种 10^5 小时巡天方案进行功效估计。
+
+Result: 双像中静态微分偏移可精确模仿该信号，四像可检验局部笔直弦的受限像型，但单个异常像仍可单独模仿；对 CLASS B1608+656，在源偏振度 1008 h 条件下、假设穿越发生，反常系数 1.18 时对 1-pc 有序偏振区给出 50% 探测效率，对同宽度强缠绕区则升至 23.3；在三种 10^5 小时巡天方案中最敏感者、反常系数 2.49 时，达到 50% 功效需基准弦密度约每哈勃体积 7700 个哈勃长度。
+
+Conclusion: 结果定量说明了偏振源结构与稀有弦穿越事件如何共同限制透镜巡天的探测能力，指出简并效应（尤其双像与单异常像）是该方法的主要解释性风险。
+
+Abstract: A photon loop formed by strongly lensed images can link a cosmic axion string and acquire an achromatic polarization difference set by the electromagnetic anomaly of the axion. We show that a static differential offset exactly mimics this signal in a double, while a quad can test the restricted image patterns of a locally straight string. Even in a quad, a single anomalous image can mimic a string. We develop a broadband Stokes analysis and a survey test for a common rotation quantum. For CLASS B$1608+656$, conditional on a crossing, our forecast at $1008$~h on source gives $50\%$ detection efficiency at anomaly coefficient $1.18$ for an ordered 1-pc polarized region, rising to $23.3$ for a strongly tangled region of the same width. In the most sensitive of three $10^{5}$-h survey designs at anomaly coefficient $2.49$, $50\%$ power requires a benchmark string density of about $7700$ Hubble lengths per Hubble volume. The results quantify how polarized source structure and rare string crossings limit the reach of lens surveys.
+
+Abstract Translation:
+由强透镜成像形成的光子环可以连接宇宙轴子弦，并获得由轴子的电磁反常设定的消色差偏振差。我们证明，静态差分偏移在双像中恰好模仿这一信号，而四像可以检验局部直弦的受限图像模式。即使在四像中，单个异常像也能模仿弦。我们发展了宽带斯托克斯分析和巡天检验，以寻找共同的旋转量子。对于 CLASS B$1608+656$，以穿越为条件，我们在源上 $1008$~h 的预测给出，在反常系数 $1.18$ 时，对于有序的 1-pc 偏振区域，探测效率为 $50\%$，对于相同宽度的强缠绕区域，升至 $23.3$。在三种 $10^{5}$-h 巡天设计中最灵敏的一种中，在反常系数 $2.49$ 时，$50\%$ 的检验功效要求基准弦密度约为每哈勃体积 $7700$ 个哈勃长度。结果量化了偏振源结构和稀有弦穿越如何限制透镜巡天的覆盖范围。
+
+Conclusion Translation:
+一条直轴子弦预测四像中一组受限的偏振阶跃。几何结构可以排除某些消色差模式的弦解释，而一个异常像仍与单次穿越简并。巡天可以检验许多目标中共同的旋转量子，其灵敏度受暗弱像、偏振源结构、弦密度和共享校准的支配。在网络模拟所激发的较低密度下，即使对穿越系统的条件测量很精确，穿越的稀有性也限制了基准巡天。致谢。
+
+Key Figures:
+
+#### Figure 1
+![Figure 1](https://arxiv.org/html/2612.11894v1/b1608_schematic_PRL_column.png)
+
+图 1：一条弦穿过四重成像射电源 CLASS B \(1608+656\)（\(z_{s}=1.394\)）的光线束。两个透镜星系 \(G_{1}\) 和 \(G_{2}\) 位于 \(z_{l}=0.6304\) [ 54 , 25 ]。虚线曲线标记投影划分 \(\{A,B,C\}\mid\{D\}\)（\(w=0001\)）。两侧的一对光线包围一个绕数，产生大小为 \(q\) 的相对旋转。弦可以位于偏转器平面之外。
+
+<small>Figure 1: A string crossing the ray bundle of the quadruply imaged radio source CLASS B \(1608+656\) ( \(z_{s}=1.394\) ). The two lens galaxies \(G_{1}\) and \(G_{2}\) lie at \(z_{l}=0.6304\) [ 54 , 25 ] . The dashed curve marks the projected partition \(\{A,B,C\}\mid\{D\}\) ( \(w=0001\) ). A ray pair on opposite sides encloses one winding, yielding a relative rotation of magnitude \(q\) . The string can lie away from the deflector plane.</small>
+
+#### Figure 2
+![Figure 2](https://arxiv.org/html/2612.11894v1/fig2_single_quad.png)
+
+图 2：以一次穿越为条件的 CLASS B \(1608+656\) 预测，在单系统搜索后的标称虚警概率 \(1.35\times 10^{-3}\) 下。(a) 对于宽度为 \(1\) pc 的有序区域，探测效率与反常幅度和源上时间的关系。白色等高线标记效率 \(0.1\)、\(0.5\) 和 \(0.9\)。红色虚线等高线标记具有正确划分的 \(50\%\) 探测概率。(b) 在 \(1008\) h 时，五个源模型的两个概率。缠绕模型由观测与局部偏振比的比值标记。标记为“min GUT”的线表示 GUT 激发的基准 \(|\mathcal{A}_{E}|=8/3\) [ 3 ]。
+
+<small>Figure 2: Forecast for CLASS B \(1608+656\) conditional on one crossing, at nominal false-alarm probability \(1.35\times 10^{-3}\) after the single-system search. (a) Detection efficiency versus anomaly magnitude and on-source time for an ordered region of width \(1\) pc. White contours mark efficiencies of \(0.1\) , \(0.5\) , and \(0.9\) . The red dashed contour marks \(50\%\) probability of detection with the correct partition. (b) Both probabilities at \(1008\) h for five source models. The tangled models are labeled by the ratio of observed to local polarized fraction. The line labeled “min GUT” denotes the GUT-motivated benchmark \(|\mathcal{A}_{E}|=8/3\) [ 3 ] .</small>
+
+#### Figure 3
+图 3：在标称全局虚警概率 \(1.35\times 10^{-3}\) 下，\(50\%\) 巡天探测功效对应的预测反常幅度与密度 \(\xi\) 的关系。实线使用干净干扰源群体。黑色虚线使用中等群体作为深度参考。灰色和蓝色点划线分别显示来自 Planck 偏振洗脱和 POLARBEAR 数据稳定环拟合的模型依赖 CMB 比较 [ 4 , 27 , 39 ]。水平虚线标记基准 \(|\mathcal{A}_{E}|=8/3\)。
+
+<small>Figure 3: Forecast anomaly magnitude for \(50\%\) survey detection power versus density \(\xi\) , at nominal global false-alarm probability \(1.35\times 10^{-3}\) . Solid curves use the clean nuisance population. The black dashed curve uses the moderate population for the deep reference. Gray and blue dash-dotted curves show model-dependent CMB comparisons from Planck polarization washout and a stable-loop fit to POLARBEAR data, respectively [ 4 , 27 , 39 ] . The horizontal dashed line marks the benchmark \(|\mathcal{A}_{E}|=8/3\) .</small>
+
+#### Figure 4
+表 S1：干扰项、它们对波长的依赖及其处理。平均项在相隔超过其相关时间的历元之间是独立的，而静态项在整个观测活动中是常数。
+
+<small>Table S1: Nuisance terms, their dependence on wavelength and their treatment. A term that averages is independent between epochs separated by more than its correlation time whereas a static term is constant over a campaign.</small>
+
+#### Figure 5
+表 S2：两个系统中的法拉第变率（N4）。拉值是拓扑幅度在独立模拟中的（估计 \(-\) 真值）/（报告误差）的均方根（对于校准误差为 1）。覆盖率是其 \(68\%\) 或 \(95\%\) 区间包含真值的模拟比例。括号中的范围是 \(16\) – \(84\%\)。
+
+<small>Table S2: Faraday variability (N4) in the two systems. The pull is the rms of (estimate \(-\) truth)/(reported error) of the topological amplitude over independent simulations (unity for a calibrated error). The coverage is the fraction of simulations whose \(68\%\) or \(95\%\) interval contains the truth. Ranges in parentheses are \(16\) – \(84\%\) .</small>
+
+#### Figure 6
+表 S3：微引力透镜输入和结果。宽度 \(\sigma\) 是源平面中每轴的高斯宽度。四个下界分别对应 \(\left(T_{b},\delta\right)=\left(4.1\times 10^{10}~{K},1\right)\)、\(\left(4.1\times 10^{10}~{K},10\right)\)、\(\left(10^{12}~{K},1\right)\)、\(\left(10^{12}~{K},10\right)\)。偏移是在 \(f_{\star}=0.2\) 和 \(M=0.3\,M_{\odot}\) 时的均方根值：对于 B \(1152+199\) 是差分（\(A\) 对 \(B\)），对于 B \(1608+656\) 是每像（四个像的范围）。
+
+<small>Table S3: Microlensing inputs and results. Widths \(\sigma\) are per-axis Gaussian widths in the source plane. The four lower bounds are for \(\left(T_{b},\delta\right)=\left(4.1\times 10^{10}~{K},1\right)\) , \(\left(4.1\times 10^{10}~{K},10\right)\) , \(\left(10^{12}~{K},1\right)\) , \(\left(10^{12}~{K},10\right)\) . Offsets are rms values at \(f_{\star}=0.2\) and \(M=0.3\,M_{\odot}\) : differential ( \(A\) against \(B\) ) for B \(1152+199\) , per image (range over the four images) for B \(1608+656\) .</small>
+
+#### Figure 7
+图 S1：CLASS B \(1152+199\) 中的法拉第变率。(a) 对于像 \(A\)、像 \(B\) 和差分对，在五个 2022 历元上 \(\Theta_{0}\) 与 RM 之间的相关系数：观测值（菱形）与仅由外推预期的 \(90\%\) 范围，Eq. ( S19 )，带有引用的误差（灰色）和加上屏幕吸收变化（彩色）。(b) 对于文中描述的 Eq. ( S20 ) 尺度上的七个先验，未建模旋转测度误差 \(s\) 的后验中位数和 \(16\) – \(84\%\) 范围（圆圈）以及添加的每历元误差的后验中位数（方块）。(c) 具有联合协方差和将历元视为独立的六历元 \(\Delta\Theta\)：中心 \(95\%\) 区间和 \(|\Delta\Theta|\) 的 \(95\) 百分位数。
+
+<small>Figure S1: Faraday variability in CLASS B \(1152+199\) . (a) Correlation coefficient between \(\Theta_{0}\) and RM over the five 2022 epochs for image \(A\) , image \(B\) and the differential pair: observed (diamonds) against the \(90\%\) range expected from the extrapolation alone, Eq. ( S19 ), with the quoted errors (grey) and with an absorbed change of the screen added (colour). (b) Posterior median and \(16\) – \(84\%\) range of the unmodelled rotation-measure error \(s\) (circles) and posterior median of the added per-epoch error (squares) for the seven priors on the scales of Eq. ( S20 ) described in the text. (c) Six-epoch \(\Delta\Theta\) with the joint covariance and with the epochs treated as independent: central \(95\%\) intervals and \(95\) th percentiles of \(|\Delta\Theta|\) .</small>
+
+#### Figure 8
+图 S2：CLASS B \(1152+199\) 的斯托克斯图微引力透镜。(a) 在 \(f_{\star}=0.2\)、\(M=0.3\,M_{\odot}\) 下，四个族的差分偏移与偏振区域高斯宽度的关系，带有 \(f_{\star}=0.1\) – \(0.3\) 和 \(M=0.1\) – \(1\,M_{\odot}\) 的范围（带）。实垂直线是总强度分量的亮度温度下界，点线是仅来自偏振通量的较弱下界。(b) 对于 B \(1152+199\) 的两个像和 B \(1608+656\)，每个族的图与一阶比值 \(C_{F}\)。(c) 相对于有序结构取向的标量规定下的精确一阶结果。
+
+<small>Figure S2: Stokes-map microlensing of CLASS B \(1152+199\) . (a) Differential offset against the Gaussian width of the polarized region for the four families at \(f_{\star}=0.2\) , \(M=0.3\,M_{\odot}\) , with the range over \(f_{\star}=0.1\) – \(0.3\) and \(M=0.1\) – \(1\,M_{\odot}\) (bands). Solid vertical lines are the brightness-temperature lower bounds on the total-intensity component, dotted lines the weaker bounds from the polarized flux alone. (b) Map-to-first-order ratio \(C_{F}\) per family for both images of B \(1152+199\) and for B \(1608+656\) . (c) Exact first-order result over the scalar prescription against the orientation of ordered structure.</small>
+
+</details>
+
+
 <div id='astro-ph.GA'></div>
 
 # astro-ph.GA [[Back]](#toc)
 
-### [42] [A pilot sample of Planck-selected strongly lensed sub-mm galaxies: NOEMA observations and physical characterisation](https://arxiv.org/abs/2607.19478)
+### [41] [A pilot sample of Planck-selected strongly lensed sub-mm galaxies: NOEMA observations and physical characterisation](https://arxiv.org/abs/2607.19478)
 *Leonardo Trobbiani,Matteo Bonato,Ivano Baronchelli,Gianfranco De Zotti,Mattia Negrello,Marika Giulietti,Cristian Vignali,Marcella Massardi*
 
 Main category: astro-ph.GA
@@ -3213,7 +3130,7 @@ Key Figures:
 </details>
 
 
-### [43] [Gravitationally Lensed View of DSFG-1 in PLCK G165.7+67.0: Strong Dust Emission and Spatially Resolved Stellar Population Analysis with JWST and SMA](https://arxiv.org/abs/2607.11049)
+### [42] [Gravitationally Lensed View of DSFG-1 in PLCK G165.7+67.0: Strong Dust Emission and Spatially Resolved Stellar Population Analysis with JWST and SMA](https://arxiv.org/abs/2607.11049)
 *Zhiyu Yan,Daizhong Liu,Y. Sophia Dai,Patrick S. Kamieneski,Pierre Cox,Brenda L. Frye,Qinghua Tan,Fengwei Xu,Yixiao Liu,Ke Wang*
 
 Main category: astro-ph.GA
@@ -3296,7 +3213,7 @@ Key Figures:
 </details>
 
 
-### [44] [Polar coordinate transformations for machine learning based dark matter subhalo detection in strong gravitational lenses](https://arxiv.org/abs/2607.02663)
+### [43] [Polar coordinate transformations for machine learning based dark matter subhalo detection in strong gravitational lenses](https://arxiv.org/abs/2607.02663)
 *Jacob M Campbell,Simon Dye,Emma Chapman,Adam Moss*
 
 Main category: astro-ph.GA
@@ -3381,7 +3298,7 @@ Key Figures:
 </details>
 
 
-### [45] [A Strongly Lensed Ultra-faint Arc at $z \approx 10$ with an F200W excess in Abell S1063](https://arxiv.org/abs/2606.23869)
+### [44] [A Strongly Lensed Ultra-faint Arc at $z \approx 10$ with an F200W excess in Abell S1063](https://arxiv.org/abs/2606.23869)
 *Fujiang Yu,Mingyu Li,Zheng Cai,Yuduo Guo,Hao Zhang,Jose M. Diego,Sijia Cai*
 
 Main category: astro-ph.GA
@@ -3447,7 +3364,7 @@ Key Figures:
 </details>
 
 
-### [46] [LEGGOS II: A Strong Lens Model and Source-Plane Projection of the Clumpy Star-Forming Galaxy SGASJ111020.0+645950.8 at z=2.48](https://arxiv.org/abs/2606.20804)
+### [45] [LEGGOS II: A Strong Lens Model and Source-Plane Projection of the Clumpy Star-Forming Galaxy SGASJ111020.0+645950.8 at z=2.48](https://arxiv.org/abs/2606.20804)
 *Pedram Abedi,Keren Sharon,Taylor A. Hutchison,Matthew B. Bayliss,Michael Florian,Gourav Khullar,Michael D. Gladders,Dylan Berry,Catherine Cerny,Håkon Dahle,Aleena Ebey,Juliana S. M. Karp,Keunho Kim,James W. Kulp,Guillaume Mahler,Jane R. Rigby,T. Emil Rivera-Thorsen,Amritaansh Srivastava,Brian Welch,Alex Ross,Julissa Sarmiento*
 
 Main category: astro-ph.GA
@@ -3482,7 +3399,7 @@ Key Figures:
 </details>
 
 
-### [47] [NOEMA$^\rm{3D}$: A deep view of cold gas flows in a barred spiral galaxy at $z\sim1$](https://arxiv.org/abs/2606.02688)
+### [46] [NOEMA$^\rm{3D}$: A deep view of cold gas flows in a barred spiral galaxy at $z\sim1$](https://arxiv.org/abs/2606.02688)
 *Stavros Pastras,Reinhard Genzel,Linda J. Tacconi,Thorsten Naab,Natascha M. Förster Schreiber,Karl Schuster,Roberto Neri,Jianhang Chen,Giulia Tozzi,Jean-Baptiste Jolly,Letizia Scaloni,Capucine Barfety,Andreas Burkert,Yixian Cao,Françoise Combes,Ric Davies,Frank Eisenhauer,Juan M. Espejo Salcedo,Simon Flesch,Santiago García-Burillo,Rodrigo Herrera-Camus,Lilian L. Lee,Minju M. Lee,Daizhong Liu,Dieter Lutz,Giovanni Mazzolari,Amit Nestor Shachar,Meghana Pannikkote,Eleonora Parlanti,Panos A. Patsis,Sedona H. Price,Claudia Pulsoni,Alvio Renzini,Taro T. Shimizu,Amiel Sternberg,Eckhard Sturm,Stijn Wuyts,Hannah Übler*
 
 Main category: astro-ph.GA
@@ -3517,7 +3434,7 @@ Key Figures:
 </details>
 
 
-### [48] [Detection of a dark matter subhalo in the strongly lensed system PJ011646](https://arxiv.org/abs/2605.21212)
+### [47] [Detection of a dark matter subhalo in the strongly lensed system PJ011646](https://arxiv.org/abs/2605.21212)
 *Aristeidis Amvrosiadis,James W. Nightingale,Qiuhan He,Andrew Robertson,Shaun Cole,Carlos S. Frenk,Samuel Lange,Richard Massey,Maximilian von Wietersheim-Kramsta,Xiaoyue Cao,Ran Li,Shubo Li,Kaihao Wang,Xianghao Ma,Leo W. H. Fung*
 
 Main category: astro-ph.GA
@@ -3597,7 +3514,7 @@ Key Figures:
 </details>
 
 
-### [49] [NOEMA3D: Resolving radial gas flows in disk galaxies at z~1.1-1.6 with high-resolution CO observations](https://arxiv.org/abs/2604.18503)
+### [48] [NOEMA3D: Resolving radial gas flows in disk galaxies at z~1.1-1.6 with high-resolution CO observations](https://arxiv.org/abs/2604.18503)
 *Jean-Baptiste Jolly,Linda J. Tacconi,Reinhard Genzel,Roberto Neri,Karl Schuster,Jianhang Chen,Natascha M. Förster Schreiber,Stavros Pastras,Letizia Scaloni,Giulia Tozzi,Capucine Barféty,Alberto Bolatto,Andreas Burker,Françoise Combes,Pierre Cox,Ric Davies,Frank Eisenhauer,Juan Manuel Espejo Salcedo,Rodrigo Herrera-Camu,Santi García-Burillo,Tadayuki Kodama,Lilian Lee,Minju M. Lee,Daizhong Liu,Dieter Lutz,Giovanni Mazzolari,Thorsten Naab,Amit Nestor Shachar,Claudia Pulsoni,Alvio Renzini,Monica Rubio,Taro T. Shimizu,Amiel Sternberg,Eckhard Sturm,Hannah Übler,Antonio Usero,Stijn Wuyts*
 
 Main category: astro-ph.GA
@@ -3678,7 +3595,7 @@ Key Figures:
 </details>
 
 
-### [50] [ALMA Band 2 line survey of a $z = 3.44$ clumpy strongly-lensed submillimetre galaxy](https://arxiv.org/abs/2604.01089)
+### [49] [ALMA Band 2 line survey of a $z = 3.44$ clumpy strongly-lensed submillimetre galaxy](https://arxiv.org/abs/2604.01089)
 *Tom J. L. C. Bakx*
 
 Main category: astro-ph.GA
@@ -3763,7 +3680,7 @@ Figure 6: ALMA探测到的谱线的等效宽度可作为诊断工具，特别是
 </details>
 
 
-### [51] [Euclid Quick Data Release (Q1). The Strong Lensing Discovery Engine F -- Bright and low-redshift strong lenses](https://arxiv.org/abs/2603.28580)
+### [50] [Euclid Quick Data Release (Q1). The Strong Lensing Discovery Engine F -- Bright and low-redshift strong lenses](https://arxiv.org/abs/2603.28580)
 *Euclid Collaboration,L. R. Ecker,M. Fabricius,S. Seitz,R. Saglia,N. E. P. Lines,P. Holloway,T. Li,A. Verma,F. Balzer,Q. Jin,A. Manjón-García,S. H. Vincken,J. Wilde,J. A. Acevedo Barroso,J. W. Nightingale,K. Rojas,S. Schuldt,M. Walmsley,T. E. Collett,G. Despali,A. Sonnenfeld,C. Tortora,R. B. Metcalf,R. Bender,C. Saulder,E. Baeten,C. Cornen,D. Delley,K. Finner,A. Galan,R. Gavazzi,L. C. Johnson,L. Leuzzi,C. Macmillan,P. J. Marshall,M. Millon,A. More,L. A. Moustakas,J. Pearson,J. -N. Pippert,C. Scarlata,D. Sluse,C. Spiniello,T. T. Thai,L. Ulivi,Han. Wang,X. Xu,F. Courbin,M. Meneghetti,N. Aghanim,B. Altieri,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,A. Balestra,S. Bardelli,P. Battaglia,A. Biviano,E. Branchini,M. Brescia,S. Camera,G. Cañas-Herrera,V. Capobianco,C. Carbone,J. Carretero,S. Casas,M. Castellano,G. Castignani,S. Cavuoti,K. C. Chambers,A. Cimatti,C. Colodro-Conde,G. Congedo,C. J. Conselice,L. Conversi,Y. Copin,A. Costille,H. M. Courtois,M. Cropper,A. Da Silva,H. Degaudenzi,G. De Lucia,C. Dolding,H. Dole,F. Dubath,X. Dupac,S. Dusini,A. Ealet,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,F. Finelli,P. Fosalba,S. Fotopoulou,M. Frailis,E. Franceschi,M. Fumana,S. Galeotta,K. George,W. Gillard,B. Gillis,C. Giocoli,P. Gómez-Alvarez,J. Gracia-Carpio,A. Grazian,F. Grupp,L. Guzzo,S. V. H. Haugan,H. Hoekstra,W. Holmes,F. Hormuth,A. Hornstrup,K. Jahnke,M. Jhabvala,B. Joachimi,E. Keihänen,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,D. Le Mignant,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,G. Mainetti,D. Maino,E. Maiorano,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,E. Medinaceli,S. Mei,Y. Mellier,E. Merlin,G. Meylan,A. Mora,M. Moresco,L. Moscardini,R. Nakajima,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,K. Pedersen,W. J. Percival,V. Pettorino,S. Pires,G. Polenta,M. Poncet,L. Pozzetti,F. Raison,A. Renzi,J. Rhodes,G. Riccio,H. -W. Rix,E. Romelli,M. Roncarelli,E. Rossetti,Z. Sakr,A. G. Sánchez,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,G. Seidel,S. Serrano,P. Simon,C. Sirignano,G. Sirri,L. Stanco,J. Steinwagner,P. Tallada-Crespí,A. N. Taylor,H. I. Teplitz,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,I. Tutusaus,L. Valenziano,J. Valiviita,T. Vassallo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,M. Bolzonella,E. Bozzo,C. Burigana,R. Cabanac,A. Cappi,T. Castro,B. Clément,J. A. Escartin Vigo,L. Gabarra,J. García-Bellido,V. Gautard,S. Hemmati,M. Huertas-Company,J. Macias-Perez,R. Maoli,J. Martín-Fleitas,M. Maturi,N. Mauri,P. Monaco,A. Pezzotta,M. Pöntinen,C. Porciani,I. Risso,V. Scottez,M. Sereno,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,Y. Akrami,I. T. Andika,G. Angora,S. Anselmi,M. Archidiacono,F. Atrio-Barandela,L. Bazzanini,P. Bergamini,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,L. Blot,M. Bonici,S. Borgani,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,F. Caro,C. S. Carvalho,Y. Charles,F. Cogato,S. Conseil,A. R. Cooray,O. Cucciati,S. Davini,F. De Paolis,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,P. -A. Duc,V. Duret,M. Y. Elkhashab,A. Enia,Y. Fang,A. Finoguenov,A. Fontana,A. Franco,K. Ganga,T. Gasparetto,E. Gaztanaga,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,C. M. Gutierrez,A. Hall,H. Hildebrandt,J. Hjorth,L. K. Hunt,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,K. Kiiveri,J. Kim,C. C. Kirkpatrick,S. Kruk,M. Lattanzi,L. Legrand,F. Lepori,G. Leroy,G. F. Lesci,J. Lesgourgues,T. I. Liaudat,A. Loureiro,M. Magliocchetti,F. Mannucci,C. J. A. P. Martins,L. Maurin,M. Miluzio,C. Moretti,G. Morgante,K. Naidoo,P. Natoli,A. Navarro-Alsina,S. Nesseris,D. Paoletti,F. Passalacqua,K. Paterson,L. Patrizii,A. Pisani,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,S. Sacquegna,M. Sahlén,D. B. Sanders,E. Sarpa,A. Schneider,D. Sciotti,E. Sellentin,L. C. Smith,J. G. Sorce,K. Tanidis,C. Tao,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,A. Troja,A. Venhola,D. Vergani,G. Vernardos,G. Verza,P. Vielzeuf,S. Vinciguerra,N. A. Walton,A. H. Wright*
 
 Main category: astro-ph.GA
@@ -3852,7 +3769,7 @@ Key Figures:
 </details>
 
 
-### [52] [Testing Screened Modified Gravity with Strongly Lensed Gravitational Waves](https://arxiv.org/abs/2603.09340)
+### [51] [Testing Screened Modified Gravity with Strongly Lensed Gravitational Waves](https://arxiv.org/abs/2603.09340)
 *Chengsheng Mu,Shuo Cao,Shuxun Tian,Xinyue Jiang,Chenfa Zheng,Dadian Cheng*
 
 Main category: astro-ph.GA
@@ -3927,7 +3844,7 @@ Key Figures:
 </details>
 
 
-### [53] [VENUS: Two Faint Little Red Dots Separated by $\sim70\,\mathrm{pc}$ Hidden in a Single Lensed Galaxy at $z\sim7$](https://arxiv.org/abs/2601.06015)
+### [52] [VENUS: Two Faint Little Red Dots Separated by $\sim70\,\mathrm{pc}$ Hidden in a Single Lensed Galaxy at $z\sim7$](https://arxiv.org/abs/2601.06015)
 *Hiroto Yanagisawa,Masami Ouchi,Miriam Golubchik,Masamune Oguri,Seiji Fujimoto,Vasily Kokorev,Gabriel Brammer,Fengwu Sun,Minami Nakane,Yuichi Harikane,Hiroya Umeda,Hollis B. Akins,Hakim Atek,Franz E. Bauer,Maruša Bradač,John Chisholm,Dan Coe,Jose M. Diego,Henry C. Ferguson,Steven L. Finkelstein,Lukas J. Furtak,Kohei Inayoshi,Anton M. Koekemoer,Jorryt Matthee,Rohan P. Naidu,Yoshiaki Ono,Richard Pan,Johan Richard,Luke Robbins,Chris Willott,Adi Zitrin,Ricardo O. Amorín,Larry D. Bradley,Volker Bromm,Christopher J. Conselice,Pratika Dayal,Jeyhan S. Kartaltepe,Paulo A. A. Lopes,Ray A. Lucas,Georgios E. Magdis,Nicholas S. Martis,Casey Papovich,Daniel Schaerer,Francesco Valentino,Eros Vanzella,Joseph F. V. Allingham,Norman A. Grogin,Mauro González-Otero,Massimo Ricotti,Rogier A. Windhorst*
 
 Main category: astro-ph.GA
@@ -4016,7 +3933,7 @@ Key Figures:
 </details>
 
 
-### [54] [Across the Universe: GW231123 as a magnified and diffracted black hole merger](https://arxiv.org/abs/2512.17631)
+### [53] [Across the Universe: GW231123 as a magnified and diffracted black hole merger](https://arxiv.org/abs/2512.17631)
 *Srashti Goyal,Hector Villarrubia-Rojo,Miguel Zumalacarregui*
 
 Main category: astro-ph.GA
@@ -4103,7 +4020,7 @@ Key Figures:
 </details>
 
 
-### [55] [Spectroscopic Redshifts for 461 Euclid Q1 Strong Gravitational Lenses from NISP Slitless Spectroscopy](https://arxiv.org/abs/2604.02726)
+### [54] [Spectroscopic Redshifts for 461 Euclid Q1 Strong Gravitational Lenses from NISP Slitless Spectroscopy](https://arxiv.org/abs/2604.02726)
 *R. Tata*
 
 Main category: astro-ph.GA
@@ -4151,7 +4068,7 @@ Key Figures:
 </details>
 
 
-### [56] [Cosmic Duets I. High-spatial resolution spectroscopy of dual and lensed AGN with MUSE](https://arxiv.org/abs/2512.11960)
+### [55] [Cosmic Duets I. High-spatial resolution spectroscopy of dual and lensed AGN with MUSE](https://arxiv.org/abs/2512.11960)
 *M. Scialpi,F. Mannucci,Q. D'Amato,C. Marconcini,G. Cresci,A. Marconi,L. Ulivi,M. Fumagalli,P. Rosati,G. Tozzi,M. V. Zanchettin,E. Cataldi,L. Battistini,E. Bertola,C. Bracci,S. Carniani,M. Ceci,A. Chakraborty,C. Cicone,A. Ciurlo,A. De Rosa,G. Di Rosa,A. Feltre,M. Ginolfi,I. Lamperti,E. Lusso,B. Moreschini,E. Nardini,M. Parvatikar,M. Perna,K. Rubinur,P. Severgnini,J. Singh,C. Spingola,G. Venturi,C. Vignali,M. Volonteri*
 
 Main category: astro-ph.GA
@@ -4238,7 +4155,7 @@ Key Figures:
 </details>
 
 
-### [57] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) C: Lens modelling pipeline overview](https://arxiv.org/abs/2611.15888)
+### [56] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) C: Lens modelling pipeline overview](https://arxiv.org/abs/2611.15888)
 *Euclid Collaboration,J. W. Nightingale,S. H. Vincken,L. R. Ecker,A. Nersesian,D. J. Bowden,C. M. O'Riordan,N. E. P. Lines,T. E. Collett,G. Despali,S. Schuldt,F. Courbin,R. B. Metcalf,A. Verma,A. Angress,W. J. R. Enzi,K. Finner,P. Fleury,M. Fogliardi,A. Galan,R. Gavazzi,Q. He,N. B. Hogg,P. Holloway,D. P. Johnson,S. K. Li,T. Li,N. Massari,A. Melo,M. Meneghetti,M. Millon,L. Moustakas,C. Olave,H. Qu,K. Rojas,C. Saulder,D. Sluse,G. Smadja,H. Srivastava,A. Sonnenfeld,C. J. Storfer,T. T. Thai,C. Tortora,N. Wielders,Y. Xie,B. Altieri,A. Amara,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,S. Bardelli,P. Battaglia,R. Bender,A. Biviano,M. Bolzonella,E. Branchini,M. Brescia,S. Camera,V. Capobianco,C. Carbone,V. F. Cardone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,K. C. Chambers,A. Cimatti,C. Colodro-Conde,G. Congedo,C. J. Conselice,L. Conversi,Y. Copin,A. Costille,H. M. Courtois,M. Cropper,H. Degaudenzi,G. De Lucia,C. Dolding,H. Dole,F. Dubath,X. Dupac,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,P. Gómez-Alvarez,J. Gracia-Carpio,A. Grazian,F. Grupp,L. Guzzo,W. G. Hartley,S. V. H. Haugan,S. Hemmati,H. Hoekstra,M. S. Holliman,W. Holmes,I. M. Hook,F. Hormuth,A. Hornstrup,M. Huertas-Company,K. Jahnke,M. Jhabvala,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,D. Le Mignant,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,D. Maino,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,M. Melchior,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,R. Nakajima,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,G. Polenta,L. A. Popa,L. Pozzetti,F. Raison,A. Renzi,J. Rhodes,G. Riccio,I. Risso,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,M. Schirmer,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,C. Sirignano,G. Sirri,J. Skottfelt,L. Stanco,P. Tallada-Crespí,A. N. Taylor,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,A. Tsyganov,I. Tutusaus,J. Valiviita,T. Vassallo,A. Veropalumbo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,E. Zucca,M. Ballardini,P. Bergamini,S. Borgani,E. Bozzo,C. Burigana,R. Cabanac,M. Calabrese,A. Cappi,F. Caro,T. Castro,D. Di Ferdinando,J. A. Escartin Vigo,J. García-Bellido,T. Gasparetto,C. M. Gutierrez,A. Loureiro,J. Macias-Perez,R. Maoli,A. A. Nucita,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,M. Tenti,M. Tucci,M. Wiesmann,J. A. Acevedo Barroso,Y. Akrami,I. T. Andika,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,L. Blot,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,F. Cogato,A. R. Cooray,P. Corcho-Caballero,B. Csizi,O. Cucciati,T. de Boer,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,P. -A. Duc,V. Duret,M. Y. Elkhashab,A. Enia,Y. Fang,A. Farina,A. Finoguenov,A. Fontana,A. Franco,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,A. Hall,N. A. Hatch,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kovačić,K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,S. J. Liu,G. Maggio,E. A. Magnier,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Migliaccio,M. Miluzio,G. Morgante,K. Naidoo,A. Navarro-Alsina,S. Nesseris,L. Nicastro,M. Oguri,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,L. Patrizii,C. Pattison,A. Pisani,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,S. Serjeant,L. C. Smith,I. Szapudi,M. Talia,K. Tanidis,C. Tao,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,D. Vergani,G. Vernardos,P. Vielzeuf,E. Vilenius,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,J. Wilde,A. H. Wright,D. Scott*
 
 Main category: astro-ph.GA
@@ -4323,7 +4240,7 @@ Key Figures:
 </details>
 
 
-### [58] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) B: Discovery pipeline overview](https://arxiv.org/abs/2611.15886)
+### [57] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) B: Discovery pipeline overview](https://arxiv.org/abs/2611.15886)
 *Euclid Collaboration,P. Holloway,A. Verma,N. E. P. Lines,T. Li,S. H. Vincken,J. A. Acevedo Barroso,T. E. Collett,S. Schuldt,M. Fogliardi,A. Manjón-García,J. Wilde,K. Rojas,R. B. Metcalf,G. Despali,F. Courbin,J. W. Nightingale,R. Gavazzi,H. Degaudenzi,P. Fleury,A. Sonnenfeld,P. J. Marshall,A. More,E. Baeten,C. Cornen,C. Macmillan,D. J. Bowden,R. Cañameras,J. H. -H. Chan,M. Grespan,Q. He,D. P. Johnson,N. Massari,A. Nersesian,C. Olave,A. Paulino-Afonso,C. Saulder,D. Sluse,G. Smadja,D. Scott,H. Srivastava,D. Stern,T. T. Thai,C. Tortora,N. Wielders,I. T. Andika,A. Angress,M. Bradac,B. C. Nagam,D. Delley,J. M. Diego,L. R. Ecker,W. J. R. Enzi,A. Galan,G. Granata,T. Harvey,N. B. Hogg,K. Jahnke,K. Kuijken,T. Li,A. Melo,M. Meneghetti,L. A. Moustakas,D. O'Ryan,J. Pearson,H. Qu,D. Ryczanowski,T. Saifollahi,S. Serjeant,C. Spiniello,C. J. Storfer,L. Trobbiani,X. Xu,M. Zumalacarregui,N. Aghanim,B. Altieri,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,S. Bardelli,P. Battaglia,R. Bender,A. Biviano,M. Bolzonella,E. Branchini,M. Brescia,S. Camera,G. Cañas-Herrera,V. Capobianco,C. Carbone,V. F. Cardone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,K. C. Chambers,A. Cimatti,C. Colodro-Conde,G. Congedo,C. J. Conselice,L. Conversi,Y. Copin,H. M. Courtois,M. Cropper,G. De Lucia,C. Dolding,H. Dole,F. Dubath,X. Dupac,S. Dusini,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,F. Finelli,S. Fotopoulou,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,J. Gracia-Carpio,A. Grazian,F. Grupp,W. G. Hartley,S. V. H. Haugan,S. Hemmati,H. Hoekstra,W. Holmes,F. Hormuth,A. Hornstrup,M. Huertas-Company,M. Jhabvala,B. Joachimi,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,O. Mansutti,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,M. Melchior,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,G. Polenta,M. Poncet,L. A. Popa,F. Raison,R. Rebolo,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,J. -L. Starck,P. Tallada-Crespí,A. N. Taylor,H. I. Teplitz,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,I. Tutusaus,J. Valiviita,T. Vassallo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,P. Bergamini,E. Bozzo,C. Burigana,R. Cabanac,M. Calabrese,A. Cappi,F. Caro,T. Castro,J. A. Escartin Vigo,J. García-Bellido,T. Gasparetto,A. Loureiro,J. Macias-Perez,R. Maoli,A. A. Nucita,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,Y. Akrami,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,L. Blot,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,F. Cogato,S. Conseil,A. R. Cooray,P. Corcho-Caballero,B. Csizi,O. Cucciati,S. Davini,T. de Boer,F. De Paolis,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,V. Duret,M. Y. Elkhashab,Y. Fang,A. Farina,A. Finoguenov,A. Franco,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,C. M. Gutierrez,A. Hall,C. Hernández-Monteagudo,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,L. Legrand,G. Leroy,G. F. Lesci,J. Lesgourgues,T. I. Liaudat,L. Linke,S. J. Liu,G. Maggio,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Miluzio,G. Morgante,S. Nadathur,K. Naidoo,A. Navarro-Alsina,S. Nesseris,M. Oguri,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,L. Patrizii,C. Pattison,R. Paviot,A. Pisani,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,S. Sacquegna,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,F. Shankar,L. C. Smith,J. G. Sorce,M. Talia,K. Tanidis,C. Tao,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,G. Verza,P. Vielzeuf,E. Vilenius,S. Vinciguerra,M. von Wietersheim-Kramsta,M. Walmsley,N. A. Walton,L. Wang,A. H. Wright*
 
 Main category: astro-ph.GA
@@ -4402,7 +4319,7 @@ Key Figures:
 </details>
 
 
-### [59] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) A: Strong lens catalogue overview](https://arxiv.org/abs/2611.15883)
+### [58] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) A: Strong lens catalogue overview](https://arxiv.org/abs/2611.15883)
 *Euclid Collaboration,N. E. P. Lines,P. Holloway,T. Li,T. E. Collett,S. Schuldt,S. H. Vincken,J. W. Nightingale,A. Nersesian,M. Fogliardi,A. Verma,C. J. Storfer,A. Manjón-García,J. Wilde,W. J. R. Enzi,J. A. Acevedo Barroso,A. Sonnenfeld,K. Rojas,E. Baeten,P. Bergamini,C. Cornen,F. Courbin,H. Degaudenzi,G. Despali,R. Gavazzi,C. Macmillan,R. B. Metcalf,D. J. Bowden,R. Cañameras,J. H. -H. Chan,L. R. Ecker,M. Grespan,Q. He,D. P. Johnson,C. Krawczyk,N. Massari,A. Melo,L. A. Moustakas,C. Olave,A. Paulino-Afonso,C. Saulder,D. Sluse,G. Smadja,H. Srivastava,D. Stern,T. T. Thai,C. Tortora,N. Wielders,I. T. Andika,A. Angress,D. J. Ballard,M. Bradac,D. Delley,P. Fleury,A. Galan,G. Granata,T. Harvey,N. B. Hogg,K. Jahnke,K. Kuijken,T. Li,P. J. Marshall,M. Meneghetti,A. More,B. C. Nagam,D. O'Ryan,J. Pearson,H. Qu,D. Ryczanowski,T. Saifollahi,S. Serjeant,C. Spiniello,L. Trobbiani,X. Xu,M. Zumalacarregui,A. L. Faisst,B. Altieri,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,A. Balestra,S. Bardelli,P. Battaglia,R. Bender,A. Biviano,M. Bolzonella,E. Branchini,M. Brescia,S. Camera,G. Cañas-Herrera,V. Capobianco,C. Carbone,V. F. Cardone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,K. C. Chambers,A. Cimatti,C. Colodro-Conde,G. Congedo,C. J. Conselice,L. Conversi,Y. Copin,A. Costille,H. M. Courtois,M. Cropper,G. De Lucia,C. Dolding,H. Dole,F. Dubath,X. Dupac,S. Dusini,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,S. Fotopoulou,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,J. Gracia-Carpio,A. Grazian,F. Grupp,S. Gwyn,W. G. Hartley,S. V. H. Haugan,S. Hemmati,H. Hoekstra,W. Holmes,I. M. Hook,F. Hormuth,A. Hornstrup,M. Jhabvala,B. Joachimi,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,D. Maino,O. Mansutti,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,M. Melchior,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,R. Nakajima,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,G. Polenta,M. Poncet,L. A. Popa,L. Pozzetti,F. Raison,R. Rebolo,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,M. Schirmer,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,J. -L. Starck,P. Tallada-Crespí,A. N. Taylor,H. I. Teplitz,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,A. Tsyganov,I. Tutusaus,J. Valiviita,T. Vassallo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,S. Borgani,E. Bozzo,C. Burigana,R. Cabanac,A. Cappi,F. Caro,T. Castro,J. A. Escartin Vigo,J. García-Bellido,T. Gasparetto,V. Gautard,C. M. Gutierrez,J. Macias-Perez,R. Maoli,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,M. Tenti,M. Tucci,M. Wiesmann,Y. Akrami,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,L. Blot,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,F. Cogato,S. Conseil,A. R. Cooray,P. Corcho-Caballero,B. Csizi,O. Cucciati,H. Dannerbauer,T. de Boer,F. De Paolis,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,P. -A. Duc,V. Duret,M. Y. Elkhashab,A. Enia,Y. Fang,A. Farina,A. Finoguenov,A. Franco,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,A. Hall,C. Hernández-Monteagudo,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,L. Legrand,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,S. J. Liu,G. Maggio,E. A. Magnier,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Migliaccio,M. Miluzio,G. Morgante,S. Nadathur,K. Naidoo,P. Natoli,A. Navarro-Alsina,S. Nesseris,L. Nicastro,M. Oguri,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,L. Patrizii,C. Pattison,A. Pisani,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,S. Sacquegna,M. Sahlén,D. B. Sanders,J. Schaye,A. Schneider,D. Sciotti,E. Sellentin,F. Shankar,L. C. Smith,M. Talia,K. Tanidis,C. Tao,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,P. Vielzeuf,E. Vilenius,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,A. H. Wright,D. Scott*
 
 Main category: astro-ph.GA
@@ -4489,7 +4406,7 @@ Key Figures:
 </details>
 
 
-### [60] [The Carousel Lens III: Joint lens convergence and source kinematic modeling](https://arxiv.org/abs/2610.37971)
+### [59] [The Carousel Lens III: Joint lens convergence and source kinematic modeling](https://arxiv.org/abs/2610.37971)
 *William Sheu,Xiaosheng Huang,Tania M. Barone,Fuyan Bian,Aleksandar Cikota,Karl Glazebrook,Tesla Jeltema,Evan Odell,Jackson H. O'Donnell,Linus Upson,Felipe Urcelay,Sean Xu*
 
 Main category: astro-ph.GA
@@ -4576,7 +4493,7 @@ Key Figures:
 </details>
 
 
-### [61] [Sub-kiloparsec Test of the Kennicutt-Schmidt Relation in a Strongly Lensed Dusty Star-Forming Galaxy at z~2.78](https://arxiv.org/abs/2609.40233)
+### [60] [Sub-kiloparsec Test of the Kennicutt-Schmidt Relation in a Strongly Lensed Dusty Star-Forming Galaxy at z~2.78](https://arxiv.org/abs/2609.40233)
 *C. Cornil-Baïotto,J. Molina,G. Mahler,G. Rihtaršič,M. Boquien,M. Bradač,E. Ibar,A. H. Gonzalez,T. Verdugo,O. López-Cruz,J. Magaña,V. Motta*
 
 Main category: astro-ph.GA
@@ -4655,7 +4572,7 @@ Key Figures:
 </details>
 
 
-### [62] [Strong Gravitational Lensing at Faint Magnitudes in Euclid DR1 using a Multi-Stage Machine-Learning Search](https://arxiv.org/abs/2612.10219)
+### [61] [Strong Gravitational Lensing at Faint Magnitudes in Euclid DR1 using a Multi-Stage Machine-Learning Search](https://arxiv.org/abs/2612.10219)
 *Rui Li,Xu Huang,Hui Li,Xiaoyue Cao,Ran Li,Liqing Chen,Xianghao Ma,Zheng Fang,Dingfeng Huang,Yunlong Yin,Liang Gao*
 
 Main category: astro-ph.GA
@@ -4732,7 +4649,7 @@ Key Figures:
 </details>
 
 
-### [63] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) D: Photometric redshifts and the first census of strong lenses in the galaxy evolution framework](https://arxiv.org/abs/2611.15877)
+### [62] [Euclid Data Release 1 (DR1). Euclid Lens Identification Pipeline and Scientific Exploration (ECLIPSE) D: Photometric redshifts and the first census of strong lenses in the galaxy evolution framework](https://arxiv.org/abs/2611.15877)
 *Euclid Collaboration,A. Nersesian,J. W. Nightingale,D. Sluse,M. Bolzonella,N. E. P. Lines,P. Holloway,S. Schuldt,A. Sonnenfeld,C. Tortora,T. E. Collett,G. Despali,M. Fogliardi,S. H. Vincken,R. Cañameras,R. B. Metcalf,D. J. Bowden,L. R. Ecker,A. L. Faisst,A. Galan,R. Gavazzi,Q. He,T. Li,L. A. Moustakas,L. Quilley,K. Rojas,D. Scott,G. Smadja,C. J. Storfer,B. Altieri,S. Andreon,N. Auricchio,C. Baccigalupi,M. Baldi,A. Balestra,S. Bardelli,P. Battaglia,A. Biviano,E. Branchini,M. Brescia,S. Camera,V. Capobianco,C. Carbone,V. F. Cardone,J. Carretero,M. Castellano,G. Castignani,S. Cavuoti,K. C. Chambers,A. Cimatti,C. Colodro-Conde,G. Congedo,C. J. Conselice,L. Conversi,Y. Copin,A. Costille,F. Courbin,H. M. Courtois,M. Cropper,H. Degaudenzi,G. De Lucia,C. Dolding,H. Dole,F. Dubath,X. Dupac,S. Escoffier,M. Farina,R. Farinelli,F. Faustini,S. Ferriol,M. Frailis,E. Franceschi,M. Fumana,L. Gabarra,S. Galeotta,K. George,B. Gillis,C. Giocoli,P. Gómez-Alvarez,J. Gracia-Carpio,A. Grazian,F. Grupp,S. Gwyn,W. G. Hartley,S. V. H. Haugan,S. Hemmati,H. Hoekstra,W. Holmes,F. Hormuth,A. Hornstrup,M. Huertas-Company,K. Jahnke,M. Jhabvala,B. Joachimi,S. Kermiche,A. Kiessling,B. Kubik,M. Kümmel,M. Kunz,H. Kurki-Suonio,A. M. C. Le Brun,S. Ligori,P. B. Lilje,V. Lindholm,I. Lloro,M. Magliocchetti,G. Mainetti,D. Maino,O. Mansutti,S. Marcin,O. Marggraf,M. Martinelli,N. Martinet,F. Marulli,R. J. Massey,N. Mauri,E. Medinaceli,S. Mei,M. Meneghetti,E. Merlin,G. Meylan,P. Monaco,A. Mora,M. Moresco,C. Moretti,L. Moscardini,R. Nakajima,C. Neissner,R. C. Nichol,S. -M. Niemi,C. Padilla,S. Paltani,F. Pasian,W. J. Percival,V. Pettorino,A. Pezzotta,G. Polenta,M. Poncet,L. A. Popa,L. Pozzetti,F. Raison,R. Rebolo,A. Renzi,J. Rhodes,G. Riccio,I. Risso,F. Rizzo,E. Romelli,M. Roncarelli,B. Rusholme,R. Saglia,Z. Sakr,D. Sapone,B. Sartoris,P. Schneider,T. Schrabback,A. Secroun,E. Sihvola,P. Simon,C. Sirignano,G. Sirri,L. Stanco,P. Tallada-Crespí,A. N. Taylor,H. I. Teplitz,I. Tereno,N. Tessore,S. Toft,R. Toledo-Moreo,F. Torradeflot,A. Tsyganov,I. Tutusaus,J. Valiviita,T. Vassallo,Y. Wang,J. Weller,A. Zacchei,G. Zamorani,F. M. Zerbi,E. Zucca,M. Ballardini,K. Benson,P. Bergamini,E. Bozzo,C. Burigana,R. Cabanac,A. Cappi,F. Caro,T. Castro,J. A. Escartin Vigo,J. García-Bellido,T. Gasparetto,V. Gautard,C. M. Gutierrez,J. Macias-Perez,R. Maoli,M. Pöntinen,E. Sarpa,V. Scottez,M. Sereno,M. Tenti,M. Tucci,M. Viel,M. Wiesmann,J. A. Acevedo Barroso,Y. Akrami,I. T. Andika,G. Angora,S. Anselmi,M. Archidiacono,G. Aricò,F. Atrio-Barandela,M. Baes,L. Bazzanini,D. Bertacca,M. Bethermin,F. Beutler,A. Blanchard,L. Blot,M. L. Brown,S. Bruton,A. Calabro,B. Camacho Quevedo,C. S. Carvalho,F. Cogato,A. R. Cooray,P. Corcho-Caballero,B. Csizi,O. Cucciati,H. Dannerbauer,T. de Boer,G. Desprez,A. Díaz-Sánchez,S. Di Domizio,J. M. Diego,P. -A. Duc,V. Duret,M. Y. Elkhashab,A. Enia,Y. Fang,A. Farina,A. Finoguenov,A. Franco,Y. Fu,K. Ganga,E. Gaztanaga,Z. Ghaffari,F. Giacomini,F. Gianotti,G. Gozaliasl,A. Gruppuso,M. Guidi,A. Hall,N. A. Hatch,C. Hernández-Monteagudo,T. Heuberger,H. Hildebrandt,J. Hjorth,M. Jauzac,J. J. E. Kajava,Y. Kang,V. Kansal,D. Karagiannis,J. Kim,C. C. Kirkpatrick,A. Kovács,I. Kova{č}i{ć},K. Koyama,S. Kruk,M. C. Lam,M. Lattanzi,L. Legrand,G. Leroy,G. F. Lesci,J. Lesgourgues,L. Linke,S. J. Liu,G. Maggio,E. A. Magnier,F. Mannucci,F. R. Marleau,C. J. A. P. Martins,M. Migliaccio,M. Miluzio,G. Morgante,K. Naidoo,A. Navarro-Alsina,S. Nesseris,L. Nicastro,M. Oguri,F. Oppizzi,F. Pace,D. Paoletti,F. Passalacqua,K. Paterson,C. Pattison,A. Pisani,D. Potter,G. W. Pratt,S. Quai,M. Radovich,G. Rodighiero,W. Roster,M. Sahlén,D. B. Sanders,A. Schneider,D. Sciotti,E. Sellentin,S. Serjeant,F. Shankar,L. C. Smith,I. Szapudi,M. Talia,K. Tanidis,C. Tao,F. Tarsitano,G. Testera,R. Teyssier,S. Tosi,A. Troja,C. Uhlemann,C. Valieri,A. Venhola,D. Vergani,G. Vernardos,P. Vielzeuf,E. Vilenius,S. Vinciguerra,M. von Wietersheim-Kramsta,N. A. Walton,L. Wang,J. Wilde,A. H. Wright*
 
 Main category: astro-ph.GA
@@ -4811,7 +4728,7 @@ Key Figures:
 </details>
 
 
-### [64] [LEGGOS: Direct abundances of N, O, Ne, S, and Ar in five lensed galaxies at Cosmic Noon](https://arxiv.org/abs/2609.07851)
+### [63] [LEGGOS: Direct abundances of N, O, Ne, S, and Ar in five lensed galaxies at Cosmic Noon](https://arxiv.org/abs/2609.07851)
 *Brian Welch,Gourav Khullar,Taylor A. Hutchison,Keren Sharon,Pedram Abedi,Matthew B. Bayliss,Michael Florian,Dylan Berry,Jacqueline Antwi-Danso,Nikko J. Cleri,Håkon Dahle,Aleena Ebey Panzer,Michael D. Gladders,Rion Oh,Cole Panzer,Jane R. Rigby,T. Emil Rivera-Thorsen*
 
 Main category: astro-ph.GA
@@ -4888,7 +4805,7 @@ Key Figures:
 </details>
 
 
-### [65] [Measuring Extragalactic Microlens Masses and Motions in Strongly Lensed Quasar Systems with Intensity Interferometry](https://arxiv.org/abs/2608.27577)
+### [64] [Measuring Extragalactic Microlens Masses and Motions in Strongly Lensed Quasar Systems with Intensity Interferometry](https://arxiv.org/abs/2608.27577)
 *Abigail Moran,Ken Van Tilburg*
 
 Main category: astro-ph.GA
@@ -4965,7 +4882,7 @@ Key Figures:
 </details>
 
 
-### [66] [The Koi Pond: A Strongly Lensed Protocluster Core hosting a Diverse Population of DSFGs](https://arxiv.org/abs/2608.15997)
+### [65] [The Koi Pond: A Strongly Lensed Protocluster Core hosting a Diverse Population of DSFGs](https://arxiv.org/abs/2608.15997)
 *Nicholas Foo,Kevin C. Harrington,Brenda L. Frye,Patrick S. Kamieneski,Melanie Kaasinen,Rafael Ortiz,Alex Pigarelli,Gibson B. Bowling,Belén Alcalde Pampliega,Joe Bhangal,Timothy Carleton,Jianhang Chen,Seth H. Cohen,Camila de Sá-Freitas,Jose Diego,Román Fernández Aranda,Carlos Garcia Diaz,Nikhil Garuda,Eric F. Jiménez-Andrade,Daizhong Liu,James D. Lowenthal,Allison Man,Allison Noble,Massimo Pascale,Francesca Rizzo,Hannah R. Stacey,Amit Vishwas,Q. Daniel Wang,Rogier A. Windhorst,Ilsang Yoon,Min S. Yun,Dazhi Zhou*
 
 Main category: astro-ph.GA
@@ -5045,7 +4962,7 @@ Key Figures:
 </details>
 
 
-### [67] [Galaxy-LRD Strong Lenses: A Missing Population?](https://arxiv.org/abs/2608.02739)
+### [66] [Galaxy-LRD Strong Lenses: A Missing Population?](https://arxiv.org/abs/2608.02739)
 *Zizhao He,Nan Li,Simon Dye,Xinzhong Er,Fuwen Shu*
 
 Main category: astro-ph.GA
@@ -5104,7 +5021,7 @@ Key Figures:
 </details>
 
 
-### [68] [Vz-GAL Dusty Star-Forming Galaxies: Revisiting the CO-H2 Conversion Factor Tension](https://arxiv.org/abs/2607.18440)
+### [67] [Vz-GAL Dusty Star-Forming Galaxies: Revisiting the CO-H2 Conversion Factor Tension](https://arxiv.org/abs/2607.18440)
 *Prachi Prajapati,Axel Weiss,Dominik Riechers,Tom J. L. C. Bakx,Leindert A. Boogaard,Diana Ismail,Pierre Cox,Andrew J. Baker,Roberto Neri,Matthew Lehnert,Chentao Yang,Emilio Romano-Diaz,Hiddo S. B. Algera,Stefano Berta,Edoardo Borsato,Kirsty M. Butler,Asantha Cooray,Bethany Jones,Amelie Saintonge,Paul van der Werf*
 
 Main category: astro-ph.GA
@@ -5187,7 +5104,7 @@ Key Figures:
 </details>
 
 
-### [69] [Disentangling the dark and stellar mass through precise lens modelling of the JWST observation of lensed quasar WFI2033--4723](https://arxiv.org/abs/2607.08576)
+### [68] [Disentangling the dark and stellar mass through precise lens modelling of the JWST observation of lensed quasar WFI2033--4723](https://arxiv.org/abs/2607.08576)
 *Tian Li,Thomas E. Collett,Coleman M. Krawczyk,Wolfgang J. R. Enzi,Aymeric Galan*
 
 Main category: astro-ph.GA
@@ -5272,7 +5189,7 @@ Key Figures:
 </details>
 
 
-### [70] [Probing Magnetic Fields In and Around Galaxies Near and Far](https://arxiv.org/abs/2606.30025)
+### [69] [Probing Magnetic Fields In and Around Galaxies Near and Far](https://arxiv.org/abs/2606.30025)
 *S. A. Mao,Rainer Beck,Aritra Basu,Lerato Baidoo,Andrea Bracco,Ralf-Jürgen Dettmar,Volker Hessen,Cathy Horellou,Timea O. Kovacs,Kohei Kurahara,Yu-Qing Lou,Yik Ki Ma,Rikuto Omae,Rosita Paladino,Amit Seta,Fatemeh Tabatabaei,Theresa Wiegert*
 
 Main category: astro-ph.GA
@@ -5319,7 +5236,7 @@ Key Figures:
 </details>
 
 
-### [71] [First measurement of narrow-line flux ratios for a lensed quasar with JWST/NIRSpec IFS](https://arxiv.org/abs/2606.23808)
+### [70] [First measurement of narrow-line flux ratios for a lensed quasar with JWST/NIRSpec IFS](https://arxiv.org/abs/2606.23808)
 *Hadrien Paugnat,Tommaso Treu,Anna M. Nierenberg,Anowar J. Shajib,Shawn Knabel,Daniel Gilman*
 
 Main category: astro-ph.GA
@@ -5404,7 +5321,7 @@ Key Figures:
 </details>
 
 
-### [72] [Constraints on the Gas Geometry Surrounding Little Red Dots through Narrow-Line Diagnostics](https://arxiv.org/abs/2606.23778)
+### [71] [Constraints on the Gas Geometry Surrounding Little Red Dots through Narrow-Line Diagnostics](https://arxiv.org/abs/2606.23778)
 *Visal Sok,Erica J. Nelson,Mitchell C. Begelman,Jason Dexter,Francesco D'Eugenio,Jenny E. Greene,Joel Leja,Katherine E. Whitaker,Andrew J. Bunker,Pablo G. Pérez-González,Pierluigi Rinaldi,Alberto Torralba,Hannah Übler*
 
 Main category: astro-ph.GA
@@ -5477,7 +5394,7 @@ Key Figures:
 </details>
 
 
-### [73] [The Lifecycle and Emission Properties of PAHs in Cosmological Hydrodynamic Galaxy Formation Simulations](https://arxiv.org/abs/2606.20809)
+### [72] [The Lifecycle and Emission Properties of PAHs in Cosmological Hydrodynamic Galaxy Formation Simulations](https://arxiv.org/abs/2606.20809)
 *Desika Narayanan,Paul Torrey,Massimiliano Parente,Grant Donnelly,Dhruv Zimmerman,Alex Garcia,Helena Richie,J. -D. T. Smith,Brandon Hensley,Federico Marinacci,Jed McKinney,Alexandra Pope,Gergo Popping,Laura Sales,Karin Sandstrom,Ethan Savitch,Irene Shivaei,Justin Spilker,Corey Whitcomb*
 
 Main category: astro-ph.GA
@@ -5564,7 +5481,7 @@ Key Figures:
 </details>
 
 
-### [74] [Direct detection of cool molecular gas in a star-forming galaxy at $z=7.31$](https://arxiv.org/abs/2606.13393)
+### [73] [Direct detection of cool molecular gas in a star-forming galaxy at $z=7.31$](https://arxiv.org/abs/2606.13393)
 *Karin Cescon,Jacqueline A. Hodge,Leindert A. Boogaard,Hiddo S. B. Algera,Lucie E. Rowland,Dominik A. Riechers,Renske Smit,Ilse De Looze,Rychard Bouwens,Paul van der Werf,Manuel Aravena,Elisabete da Cunha,Pratika Dayal,Andrea Ferrara,Rebecca Fisher,Hanae Inami,Pavel E. Mancera Piña,Pascal A. Oesch,Andrea Pallottini,Matus Rybak,Sander Schouws,Laura Sommovigo,Mauro Stefanon,Livia Vallini*
 
 Main category: astro-ph.GA
@@ -5649,7 +5566,7 @@ Key Figures:
 </details>
 
 
-### [75] [SIDM and CDM interpretations of the million-solar-mass lensing perturber JVAS B1938+666-$\mathcal{V}$](https://arxiv.org/abs/2606.12909)
+### [74] [SIDM and CDM interpretations of the million-solar-mass lensing perturber JVAS B1938+666-$\mathcal{V}$](https://arxiv.org/abs/2606.12909)
 *Xingyu Zhang,Hai-Bo Yu*
 
 Main category: astro-ph.GA
@@ -5703,7 +5620,7 @@ Key Figures:
 </details>
 
 
-### [76] [High-Resolution ALMA Imaging for a Gravitationally-lensed Quasar at $z=6.5$: Constraining the AGN Contribution to Galactic-Scale Dust Heating](https://arxiv.org/abs/2606.11084)
+### [75] [High-Resolution ALMA Imaging for a Gravitationally-lensed Quasar at $z=6.5$: Constraining the AGN Contribution to Galactic-Scale Dust Heating](https://arxiv.org/abs/2606.11084)
 *Minghao Yue,Xiaohui Fan,Anna-Christina Eilers,Jinyi Yang,Feige Wang,Jianwei Lyu,James W. Nightingale,Ann Zabludoff,Ran Wang*
 
 Main category: astro-ph.GA
@@ -5769,7 +5686,7 @@ Key Figures:
 </details>
 
 
-### [77] [Multiphase images of a powerful supernova-driven wind in the early Universe](https://arxiv.org/abs/2606.10271)
+### [76] [Multiphase images of a powerful supernova-driven wind in the early Universe](https://arxiv.org/abs/2606.10271)
 *Rebecca L. Davies,D. B. Fisher,R. Herrera-Camus,A. Faisst,J. Spilker,J. González-López,S. Fujimoto,R. Amorín,M. Aravena,R. J. Assef,L. Barcos-Muñoz,M. Boquien,M. Dessauges-Zavadsky,A. Ferrara,N. M. Förster Schreiber,M. Ginolfi,D. Gómez-Espinoza,E. Ibar,R. Ikeda,H. Inami,G. C. Jones,A. Koekemoer,L. L. Lee,J. Li,D. Liu,Z. Liu,I. De Looze,I. Mitsuhashi,J. Molina,A. Nanni,M. Relano,M. Romano,P. Sawant,M. Solimano,L. Sommovigo,K. Tadaki,K. Telikova,H. Übler,V. Villanueva,W. Wang,G. Zamorani*
 
 Main category: astro-ph.GA
@@ -5804,7 +5721,7 @@ Key Figures:
 </details>
 
 
-### [78] [JWST absorption line spectroscopy with SPURS: ISM covering fractions and kinematics in individual galaxies at $z=5-9$](https://arxiv.org/abs/2606.06609)
+### [77] [JWST absorption line spectroscopy with SPURS: ISM covering fractions and kinematics in individual galaxies at $z=5-9$](https://arxiv.org/abs/2606.06609)
 *Keerthi Vasan G. C.,Peter Senchyna,Charlotte A. Mason,Zuyi Chen,Daniel P. Stark,Tucker Jones,Lily Whitler,Kelsey S. Glazer,Manuel Aravena,Jorge Gonzalez-Lopez,Ryan Endsley,Viola Gelli,Mengtao Tang,Michael W. Topping*
 
 Main category: astro-ph.GA
@@ -5839,7 +5756,7 @@ Key Figures:
 </details>
 
 
-### [79] [A Cosmic Archipelago of lensed metal-poor galaxies at $z\sim6$](https://arxiv.org/abs/2606.02720)
+### [78] [A Cosmic Archipelago of lensed metal-poor galaxies at $z\sim6$](https://arxiv.org/abs/2606.02720)
 *A. Bolamperti,M. Messa,A. Zanella,E. Vanzella,P. Bergamini,F. Loiacono,A. M. Koekemoer,J. Vernet,R. A. Windhorst,A. Adamo,F. Annibali,F. Calura,M. Castellano,J. M. Diego,C. Grillo,M. Gronke,E. Iani,M. Meneghetti,A. Mercurio,K. Nakajima,S. Ravindranath,M. Ricotti,P. Rosati,H. Yan*
 
 Main category: astro-ph.GA
@@ -5924,7 +5841,7 @@ Key Figures:
 </details>
 
 
-### [80] [Chaotic Molecular Gas in Five Dusty Star-forming Galaxies in the Spiderweb Protocluster at $z = 2.16$](https://arxiv.org/abs/2604.27071)
+### [79] [Chaotic Molecular Gas in Five Dusty Star-forming Galaxies in the Spiderweb Protocluster at $z = 2.16$](https://arxiv.org/abs/2604.27071)
 *Jaclyn B. Champagne,Helmut Dannerbauer,Jose Manuel Perez-Martinez,Caitlin M. Casey,Shuowen Jin,Matthew Lehnert,Jorge A. Zavala*
 
 Main category: astro-ph.GA
@@ -5959,7 +5876,7 @@ Key Figures:
 </details>
 
 
-### [81] [LensAgent: A Self Evolving Agent for Autonomous Physical Inference of Sub-galactic Structure](https://arxiv.org/abs/2604.03691)
+### [80] [LensAgent: A Self Evolving Agent for Autonomous Physical Inference of Sub-galactic Structure](https://arxiv.org/abs/2604.03691)
 *Xiaotang Feng,Zihan Wang,Zilang Shu,Jean-Paul Kneib,Philip Torr*
 
 Main category: astro-ph.GA
@@ -6026,7 +5943,7 @@ Key Figures:
 </details>
 
 
-### [82] [The Stellar IMF and Dark Matter Halo of ESO0286: Constraints from Strong Lensing and Dynamics](https://arxiv.org/abs/2603.26894)
+### [81] [The Stellar IMF and Dark Matter Halo of ESO0286: Constraints from Strong Lensing and Dynamics](https://arxiv.org/abs/2603.26894)
 *Han Wang,Jens Thomas,Mathias Lipka,Sherry H. Suyu,Aymeric Galan,Stefano de Nicola,Tian Li*
 
 Main category: astro-ph.GA
@@ -6111,7 +6028,7 @@ Key Figures:
 </details>
 
 
-### [83] [The velocity dispersion function of red galaxies in four Hubble Frontier Fields galaxy clusters](https://arxiv.org/abs/2603.26869)
+### [82] [The velocity dispersion function of red galaxies in four Hubble Frontier Fields galaxy clusters](https://arxiv.org/abs/2603.26869)
 *G. Granata,L. Tortorelli,C. Grillo,P. Rosati,M. D'Addona,A. Mercurio,G. Angora,P. Bergamini,G. B. Caminha*
 
 Main category: astro-ph.GA
@@ -6196,7 +6113,7 @@ Key Figures:
 </details>
 
 
-### [84] [Spectroscopical Confirmation and Lens Modeling of a Complex Strong Lensing System Produced by a Close Galaxy Pair at $z_d=0.79$](https://arxiv.org/abs/2603.12790)
+### [83] [Spectroscopical Confirmation and Lens Modeling of a Complex Strong Lensing System Produced by a Close Galaxy Pair at $z_d=0.79$](https://arxiv.org/abs/2603.12790)
 *Zizhao He,Limeng Deng,Qihang Chen,Yiping Shu,Nan Li,Di Wu*
 
 Main category: astro-ph.GA
@@ -6277,7 +6194,7 @@ Key Figures:
 </details>
 
 
-### [85] [Varstrometry for Off-nucleus and Dual Subkiloparsec AGN (VODKA): Three Quadruply Lensed Quasars at Cosmic Noon in HST and JWST](https://arxiv.org/abs/2602.16995)
+### [84] [Varstrometry for Off-nucleus and Dual Subkiloparsec AGN (VODKA): Three Quadruply Lensed Quasars at Cosmic Noon in HST and JWST](https://arxiv.org/abs/2602.16995)
 *Mingrui Liu,Yu-Ching Chen,Nadia L. Zakamska,Xin Liu,Yue Shen,Xuheng Ding,Arran Gross,Hsiang-Chih Hwang,Yuzo Ishikawa,Kedar A. Phadke*
 
 Main category: astro-ph.GA
@@ -6364,7 +6281,7 @@ Key Figures:
 </details>
 
 
-### [86] [New Dynamical Measurements from a Lensed Quasar Sample: Joint Analysis Constrains the Mass Profile Evolution of Lens Galaxies](https://arxiv.org/abs/2602.13578)
+### [85] [New Dynamical Measurements from a Lensed Quasar Sample: Joint Analysis Constrains the Mass Profile Evolution of Lens Galaxies](https://arxiv.org/abs/2602.13578)
 *Ziyu Guo,Yun Chen,Yiping Shu,Jiaze Gao,Hui Li,Zizhao He,Jun Wang*
 
 Main category: astro-ph.GA
@@ -6442,7 +6359,7 @@ Key Figures:
 </details>
 
 
-### [87] [MeerKAT discovery of a high-redshift strongly-lensed hydroxyl gigamaser](https://arxiv.org/abs/2602.13396)
+### [86] [MeerKAT discovery of a high-redshift strongly-lensed hydroxyl gigamaser](https://arxiv.org/abs/2602.13396)
 *Thato E. Manamela,Roger P. Deane,Tariq Blecher,Ian Heywood,Athol J. Kemball,Danail Obreschkow*
 
 Main category: astro-ph.GA
@@ -6515,7 +6432,7 @@ Key Figures:
 </details>
 
 
-### [88] [Multi-band Reconstruction of Sixteen Gravitational Lens Systems using PISCO data](https://arxiv.org/abs/2601.15585)
+### [87] [Multi-band Reconstruction of Sixteen Gravitational Lens Systems using PISCO data](https://arxiv.org/abs/2601.15585)
 *Huimin Qu,Daniel J. Ballard,Geraint F. Lewis,Karl Glazebrook,Antony Stark,Sarah M. Sweet,Colin Jacobs,Kim-Vy Tran,Brian Stalder,Tania M. Barone,Tucker Jones,Keerthi Vasan G. C.,Thomas E. Collett,Glenn G. Kacprzak,Dorota Bayer*
 
 Main category: astro-ph.GA
@@ -6596,7 +6513,7 @@ Key Figures:
 </details>
 
 
-### [89] [Detailed lens modeling and kinematics of the submillimeter galaxy G09v1.97. An analysis of CO, H2O, H2O+, and dust continuum emission](https://arxiv.org/abs/2601.14685)
+### [88] [Detailed lens modeling and kinematics of the submillimeter galaxy G09v1.97. An analysis of CO, H2O, H2O+, and dust continuum emission](https://arxiv.org/abs/2601.14685)
 *K. Kade,C. Yang,M. Yttergren,K. K. Knudsen,S. König,A. Amvrosiadis,S. Dye,J. Nightingale,L. Zhang,Z. Zhang,A. Cooray,P. Cox,R. Gavazzi,E. Ibar,M. J. Michałowski,P. van der Werf,R. Xue*
 
 Main category: astro-ph.GA
@@ -6631,7 +6548,7 @@ Key Figures:
 </details>
 
 
-### [90] [Mirror images of lensed star clusters with mismatched spectral energy distributions: A possible signature of top-heavy stellar initial mass functions and extreme stars in high-redshift star clusters](https://arxiv.org/abs/2601.14385)
+### [89] [Mirror images of lensed star clusters with mismatched spectral energy distributions: A possible signature of top-heavy stellar initial mass functions and extreme stars in high-redshift star clusters](https://arxiv.org/abs/2601.14385)
 *Erik Zackrisson,Jose M. Diego,Jose M. Palencia,Francesco Gabrielli,Armin Nabizadeh,Angela Adamo,Guglielmo Costa*
 
 Main category: astro-ph.GA
@@ -6720,7 +6637,7 @@ Key Figures:
 </details>
 
 
-### [91] [MUSE-ALMA Haloes XIII. Molecular gas in $z \sim 0.5$ HI-selected galaxies](https://arxiv.org/abs/2601.08633)
+### [90] [MUSE-ALMA Haloes XIII. Molecular gas in $z \sim 0.5$ HI-selected galaxies](https://arxiv.org/abs/2601.08633)
 *Victoria Bollo,Celine Peroux,Martin Zwaan,Jianhang Chen,Varsha Kulkarni,Capucine Barfety,Simon Weng,Natascha Forster Schreiber,Linda Tacconi,Benedetta Casavecchia,Tamsyn O'Beirne,Laurent Chemin,Ramona Augustin,Mitchell Halley*
 
 Main category: astro-ph.GA
@@ -6807,7 +6724,7 @@ Key Figures:
 </details>
 
 
-### [92] [Fast rotations in galaxies at cosmic noon indicate central concentration of stars, dark matter or massive black holes](https://arxiv.org/abs/2601.03338)
+### [91] [Fast rotations in galaxies at cosmic noon indicate central concentration of stars, dark matter or massive black holes](https://arxiv.org/abs/2601.03338)
 *Fernanda Roman-Oliveira,Francesca Rizzo,Filippo Fraternali*
 
 Main category: astro-ph.GA
@@ -6888,7 +6805,7 @@ Key Figures:
 </details>
 
 
-### [93] [A first systematic study of [OIII] 88$μ$m at $z>8$: two luminous oxygen lines and a powerful ionized outflow in the first 600 million years](https://arxiv.org/abs/2512.14486)
+### [92] [A first systematic study of [OIII] 88$μ$m at $z>8$: two luminous oxygen lines and a powerful ionized outflow in the first 600 million years](https://arxiv.org/abs/2512.14486)
 *Hiddo S. B. Algera,John R. Weaver,Tom J. L. C. Bakx,Manuel Aravena,Rychard J. Bouwens,Karin Cescon,Chian-Chou Chen,Elisabete da Cunha,Pratika Dayal,Andreas Faisst,Andrea Ferrara,Seiji Fujimoto,Takuya Hashimoto,Kasper Heintz,Rodrigo Herrera-Camus,Jacqueline Hodge,Hanae Inami,Akio K. Inoue,Jorryt Matthee,Romain Meyer,Shoichiro Mizukoshi,Chayan Mondal,Themiya Nanayakkara,Pascal A. Oesch,Andrea Pallottini,Huub Röttgering,Lucie E. Rowland,Sander Schouws,Renske Smit,Laura Sommovigo,Daniel P. Stark,Yuma Sugahara,Livia Vallini,Bovornpratch Vijarnwannaluk,Paul van der Werf,Norbert Werner,Joris Witstok,Mengyuan Xiao*
 
 Main category: astro-ph.GA
@@ -6971,7 +6888,7 @@ Key Figures:
 </details>
 
 
-### [94] [AtLAST -- A five fold increase in the number of identified Strongly Lensed Galaxies in the sub-millimetre and its consequences](https://arxiv.org/abs/2512.13896)
+### [93] [AtLAST -- A five fold increase in the number of identified Strongly Lensed Galaxies in the sub-millimetre and its consequences](https://arxiv.org/abs/2512.13896)
 *Joaquín González-Nuevo,Laura Bonavera,Juan Alberto Cano,David Crespo,Rebeca Fernández-Fernández,Valentina Franco,Marcos M. Cueli,José Manuel Casas,Tom J. L. C. Bakx*
 
 Main category: astro-ph.GA
@@ -7011,7 +6928,7 @@ Key Figures:
 </details>
 
 
-### [95] [MUSE-DARK-II: 3D morpho-kinematic modelling of lensed galaxies. Tully-Fisher relation of $z \sim 1$ star-forming galaxies](https://arxiv.org/abs/2603.28856)
+### [94] [MUSE-DARK-II: 3D morpho-kinematic modelling of lensed galaxies. Tully-Fisher relation of $z \sim 1$ star-forming galaxies](https://arxiv.org/abs/2603.28856)
 *Alexandre Jeanneau,Johan Richard,Nicolas F. Bouché,Davor Krajnović,Bianca-Iulia Ciocan,Jonathan Freundlich,Benoît Epinat,Thierry Contini*
 
 Main category: astro-ph.GA
@@ -7096,7 +7013,7 @@ Key Figures:
 </details>
 
 
-### [96] [Origins of the UV continuum and Balmer emission lines in Little Red Dots: observational validation of dense gas envelope models enshrouding the AGN](https://arxiv.org/abs/2601.10573)
+### [95] [Origins of the UV continuum and Balmer emission lines in Little Red Dots: observational validation of dense gas envelope models enshrouding the AGN](https://arxiv.org/abs/2601.10573)
 *Yoshihisa Asada,Kohei Inayoshi,Qinyue Fei,Seiji Fujimoto,Chris Willott*
 
 Main category: astro-ph.GA
@@ -7181,7 +7098,7 @@ Key Figures:
 </details>
 
 
-### [97] [Suppression of star formation at the centre of barred AGN galaxies](https://arxiv.org/abs/2605.23269)
+### [96] [Suppression of star formation at the centre of barred AGN galaxies](https://arxiv.org/abs/2605.23269)
 *Takashi Yamamoto,Nario Kuno,Daisuke Iono,Takuya Hashimoto,Sophia K. Stuber,Daizhong Liu,Thomas G. Williams,Akio K. Inoue*
 
 Main category: astro-ph.GA
@@ -7266,7 +7183,7 @@ Key Figures:
 </details>
 
 
-### [98] [Gaia Data Release 4: A catalogue of sources around quasars to search for strongly lensed quasars](https://arxiv.org/abs/2612.05683)
+### [97] [Gaia Data Release 4: A catalogue of sources around quasars to search for strongly lensed quasars](https://arxiv.org/abs/2612.05683)
 *L. Galluccio,L. Delchambre,J. -F. Le Campion,C. Ducourant,J. Braine,T. Pichard,A. Krone-Martins,R. Teixeira,I. Oreshina-Slezak,A. Barbier,W. Roux,D. Mohamed,E. Slezak,F. Mignard,G. Gracia-Abril,J. Portell,D. Teyssier*
 
 Main category: astro-ph.GA
@@ -7349,7 +7266,7 @@ Key Figures:
 </details>
 
 
-### [99] [VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15](https://arxiv.org/abs/2612.02562)
+### [98] [VENUS: An Intrinsically Ultra-faint, Strongly Lensed Galaxy Candidate at z~15](https://arxiv.org/abs/2612.02562)
 *Vasily Kokorev,Seiji Fujimoto,Minami Nakane,John Chisholm,Steven L. Finkelstein,Joseph F. V. Allingham,Masamune Oguri,Michael Boylan-Kolchin,Connor A. Painter,Lukas J. Furtak,Eros Vanzella,Jose M. Diego,Miriam Golubchik,Adi Zitrin,Richard Pan,Abdurro'uf,Angela Adamo,Hollis B. Akins,Hakim Atek,Maruša Bradač,Larry D. Bradley,Gabriel Brammer,Dan Coe,Christopher J. Conselice,Pratika Dayal,Miroslava Dessauges-Zavadsky,Daniel J. Eisenstein,Andreas L. Faisst,Qinyue Fei,Nimish P. Hathi,Tiger Yu-Yang Hsiao,Kohei Inayoshi,Christian Kragh Jespersen,Jon Judež,Claudia D. P. Lagos,Paulo A. A. Lopes,Ray A. Lucas,Vladan Markov,Nicholas S. Martis,Jorryt Matthee,Matteo Messa,Julian B. Muñoz,Rohan P. Naidu,Masami Ouchi,Casey Papovich,Massimo Ricotti,Pierluigi Rinaldi,Daniel Schaerer,Anthony J. Taylor,Francesco Valentino,Hayley Williams,Chris Willott,Rogier A. Windhorst,Anita Zanella*
 
 Main category: astro-ph.GA
@@ -7430,7 +7347,7 @@ Key Figures:
 </details>
 
 
-### [100] [Lenses in the Lines: Eight Strongly Lensed Ly$α$ Emitter Candidates from Spectroscopic Searches and Euclid Imaging](https://arxiv.org/abs/2612.01542)
+### [99] [Lenses in the Lines: Eight Strongly Lensed Ly$α$ Emitter Candidates from Spectroscopic Searches and Euclid Imaging](https://arxiv.org/abs/2612.01542)
 *Dingfeng Huang,Ran Li,Xiaoyue Cao,Yunlong Yin,Rui Li,Liang Gao,Xianghao Ma,Zheng Fang,Kaihao Wang*
 
 Main category: astro-ph.GA
@@ -7499,5 +7416,88 @@ Key Figures:
 图5：候选体（g）EUCL J175804.75+661103.9（EUCL J1758+6611）的椭圆幂律（EPL）加外部剪切透镜建模结果。面板显示（a）观测到的Euclid VIS图像，（b）最佳拟合总模型，（c）前景透镜光模型，（d）建模的透镜源发射，（e）在 \(2\arcsec\) 半径圆形拟合掩模内的归一化残差图（灰色区域被排除），以及（f）重建的源平面表面亮度分布。面板（a）和（b）中的白色虚线曲线表示切向临界曲线，而面板（f）中的青色虚线曲线表示相应的切向焦散线。
 
 <small>Figure 5: Elliptical power-law (EPL) plus external shear lens modelling results for candidate (g), EUCL J175804.75+661103.9 (EUCL J1758+6611). The panels show (a) the observed Euclid VIS image, (b) the best-fitting total model, (c) the foreground lens-light model, (d) the modelled lensed source emission, (e) the normalized residuals map within the \(2\arcsec\) -radius circular fitting mask (grey regions are excluded), and (f) the reconstructed source-plane surface brightness distribution. The white dashed curves in panels (a) and (b) denote the tangential critical curve, while the cyan dashed curve in panel (f) indicates the corresponding tangential caustic.</small>
+
+</details>
+
+
+<div id='gr-qc'></div>
+
+# gr-qc [[Back]](#toc)
+
+### [100] [Prospects of Detection of Strongly Lensed Gravitational Wave Sources with International Gravitational Wave Observatory Network of Five Detectors](https://arxiv.org/abs/2612.12498)
+*Aniruddha Chakraborty,Suvodip Mukherjee*
+
+Main category: gr-qc
+
+Recommendation: ★★★★★ (92/100) - 论文主题为强引力透镜引力波事件的探测可行性，属于强引力透镜范畴，与用户核心领域有交集；但研究对象是引力波而非星系-星系强透镜成像，方法为SIS透镜模型加宇宙学模拟的统计预测，未涉及高红移星系动力学、多相气体、偏振或暗物质子晕等用户重点方向，作者也不在核心作者列表中，因此仅给中等分数。
+
+TL;DR: 基于MICECATv2.0宇宙学模拟与SIS透镜模型，评估LIGO/Virgo/KAGRA/LIGO-India等探测器网络探测强引力透镜引力波事件的可探测性及天体物理误报率。
+
+
+<details>
+  <summary>Details</summary>
+Motivation: 引力波在几何光学区被强透镜后会形成多像，各像具有相同源性质但不同放大率、相位差与透镜时延。需要评估未来引力波探测器网络探测此类强透镜事件是否可行，并区分真正的同源透镜像与偶然属性相似的无关源。
+
+Method: 采用MICECATv2.0宇宙学模拟生成真实分布的引力波源，结合奇异等温球（SIS）透镜模型，计算现有及规划中引力波探测器（LIGO、Virgo、KAGRA、LIGO-India）探测透镜事件的概率；并用匹配滤波信噪比阈值（大于8）判定事件，同时估计天体物理误报率。
+
+Result: 约60%的透镜化源至少有一个像的匹配滤波信噪比超过阈值（大于8）从而可被认证为事件，而另一个像处于亚阈值；其余40%的模拟透镜事件中两个像均处于亚阈值。五台探测器网络结合当前已知的双黑洞并合率下，透镜时延小于6天的强透镜事件能比更长时延更可靠地从天体物理背景中区分出来，因为长时延情形下天体物理源会造成大量误报。
+
+Conclusion: 强透镜引力波探测在未来探测器网络中是可行的，但仅凭单个像难以确认同源性；短时延（小于6天）的透镜事件可以被较有把握地从天体物理误报背景中分离，而长时延事件的误报风险显著，需要在确认透镜探测时加以权衡。
+
+Abstract: Gravitational lensing of gravitational waves (GWs) in the geometric-optics regime produces multiple images of a source with same source properties, but with different magnifications, phase-shifts, and lensing time-delays. This work aims to assess the feasibility of the detection of strongly lensed GWs from future observations with GW detectors, such as LIGO, Virgo, KAGRA, and LIGO-India. Starting from a realistic simulation of GW sources embedded in a cosmological simulation MICECATv2.0, and considering the singular isothermal sphere lens model, we calculate the probability of detecting lensed events with the aforesaid GW detectors. As distant sources are more likely to be lensed, we find that about 60% of these sources have at least one lensed image with a matched-filtering signal-to-noise ratio in super-threshold (above eight) to qualify as an event and the other image of the lensed pair is sub-threshold, while for the remaining 40% of the simulated lensed events, both the lensed images are sub-threshold. Furthermore, to assure confirm detection of strongly lensed images from the same source and not from different sources whose properties match and that are also within the sky-localization error, we estimate the astrophysical false alarm rate for the detection of strongly lensed events. We find that with a network of five detectors and the currently known merger rate of binary black holes, strongly lensed events having a lensing time-delay less than six days can be isolated from astrophysical background more confidently than otherwise, as astrophysical sources can produce a large false alarm for longer time-delays.
+
+Abstract Translation:
+在几何光学机制下，引力波（GW）的引力透镜效应会产生同一源的多个像，这些像具有相同的源属性，但放大率、相位偏移和透镜时间延迟不同。本工作旨在评估利用LIGO、Virgo、KAGRA和LIGO-India等引力波探测器在未来观测中探测强透镜引力波的可行性。我们从嵌入宇宙学模拟MICECATv2.0的引力波源的真实模拟出发，并考虑奇异等温球透镜模型，计算了上述引力波探测器探测到透镜事件的概率。由于遥远源更可能被透镜化，我们发现约60%的这类源至少有一个透镜像的匹配滤波信噪比处于超阈值（高于八）而符合事件标准，且透镜对中的另一个像为亚阈值；而对于其余40%的模拟透镜事件，两个透镜像均为亚阈值。此外，为确保确认探测到的是来自同一源的强透镜像，而非来自属性匹配且也位于天区定位误差内的不同源，我们估计了探测强透镜事件的天体物理误报率。我们发现，利用五个探测器的网络和目前已知的双黑洞并合率，透镜时间延迟小于六天的强透镜事件可以比其他情况更有把握地从天体物理背景中分离出来，因为天体物理源在更长的时间延迟下会产生较大的误报。
+
+Conclusion Translation:
+基于现有摘要：强透镜引力波探测在未来探测器网络中是可行的，但仅凭单个像难以确认同源性；短时延（小于6天）的透镜事件可以被较有把握地从天体物理误报背景中分离，而长时延事件的误报风险显著，需要在确认透镜探测时加以权衡。
+
+Key Figures:
+
+#### Figure 1
+![Figure 1](https://arxiv.org/html/2612.12498v1/figures/overview_project.png)
+
+图1：在本图中，我们描述了本工作的概要，旨在探究利用升级后的地面引力波探测器网络是否可能实现透镜探测。我们模拟引力波源和星系透镜。然后，假设暗物质的SIS晕，对引力波源进行透镜化。引力波源的搜索使用匹配滤波搜索进行，这引导我们得到超阈值和亚阈值信号。我们使用应变级互相关方法GLANCE在引力波信号中搜索透镜效应。
+
+<small>Figure 1: In this diagram, we describe the outline of this work, intending to find whether a lensing detection can be made possible with an upgraded ground-based GW detector network. We simulate GW sources and galaxy lenses. We then do lensing of GW sources assuming an SIS halo of dark matter. The search of GW sources is performed using matched-filtering searches, which leads us to super-threshold and sub-threshold signals. We search for lensing among the GW signals using the strain-level cross-correlation method GLANCE.</small>
+
+#### Figure 2
+表1：该表总结了用于生成引力波源的并合双黑洞模型及相关参数。
+
+<small>Table 1: The table summarises the merging BBH models and the associated parameters used for the generation of GW sources.</small>
+
+#### Figure 2
+图2：在本图中，我们展示了通过MICECAT星表透镜化的引力波源的光学深度。灰色实线表示未透镜引力波源（探测到的+未探测到的）的分数。绿线分别表示MICECAT星表中正在被透镜化的未透镜事件的分数。当红移接近模拟终点\(z_{max}=1.4\)时，这两条曲线均趋于\(4-5\times 10^{-4}\)，曲线上的点表示透镜化引力波源的源红移。为使比较公平，未透镜源也取自MICECAT天空的同一八分之一区域。
+
+<small>Figure 2: In this figure, we show the optical depth of GW sources lensed through the MICECAT catalog. The gray solid line shows the fractional number of unlensed GW sources (detected + undetected). The green lines shows the fraction of unlensed events that are getting lensed for the MICECAT catalog, respectively. Both these curves tend to \(4-5\times 10^{-4}\) as the redshift approaches the end of the simulation at \(z_{max}=1.4\) , with dots along the curve representing the source redshifts of the lensed GW sources. To make the comparison even, the unlensed sources are also taken from the same octant of the MICECAT sky.</small>
+
+#### Figure 4
+表2：透镜事件的源属性（质量和距离）、透镜效应（放大率和时间延迟）以及网络匹配滤波信噪比。
+
+<small>Table 2: Source properties (masses and distances), lensing effects (magnification and time-delay) and network matched-filter signal-to-noise ratios of lensed events.</small>
+
+#### Figure 3
+图3：在本图中，我们展示了未透镜和透镜化引力波源的网络匹配滤波信噪比分布。对于引力波事件的选择，我们选取三个探测器各自信噪比达到或超过10的事件。我们观察到，使用O5探测器时未透镜引力波事件的最高信噪比约为200。另一方面，透镜事件分布在信噪比较低的一端，最高信噪比事件的网络信噪比达到15.697，其去放大对应体的信噪比为8.73。所有其他透镜事件无论放大像还是去放大像的信噪比都更低。
+
+<small>Figure 3: In this figure, we show the distribution of network matched-filter SNR of the unlensed and lensed GW sources. For the selection of GW events, we pick events with three detector individual SNR of or above 10. We observe that the highest SNR of the unlensed GW events reached with O5 detectors is around 200. On the other side, the lensed events are distributed in the lower ends of the SNRs, with the highest-SNR event reaching a network SNR of 15.697 and its demagnified counterpart is at an SNR of 8.73. All other lensed events have lower SNRs for both the magnified and the demagnifed images.</small>
+
+#### Figure 4
+图4：在本图中，我们展示了未透镜全部事件、未透镜选中事件和透镜化全部事件的源参数分布。具体而言，我们展示了主质量（左图）、次质量（中图）、光度距离和红移（右图）的分布。
+
+<small>Figure 4: In this figure, we show the distribution of the source parameters of the unlensed all events, unlensed selected events, and lensed all events. In particular, we show the distributions of the primary mass (left panel), secondary mass (middle panel), luminosity distance and redshift (right) panel.</small>
+
+#### Figure 5
+![Figure 5](https://arxiv.org/html/2612.12498v1/figures/overview_glance.png)
+
+图5：在本图中，我们展示了透镜化引力波信号探测的示意图。第一步是通过基于匹配滤波的搜索选择引力波事件。对这些选中的引力波事件，我们执行三项检查以从噪声中去除误报。通过这些检查的事件对可能包含天体物理假透镜误报。为去除这些，我们使用到达时间差的信息。如果事件对通过噪声误报识别测试以及天体物理误报识别测试，则被分类为候选透镜事件对。
+
+<small>Figure 5: In this figure, we show the schematic diagram for the detection of lensed GW signals. The first step is the selection of GW events through a matched-filter based search. On those selected GW events, we perform a set of three checks to remove the false alarms from noise. The event pairs passing through these three checks can contain astrophysical false lensing alarms. To remove those, we use the information of the arrival time difference. An event pair are classified as candidate lensed event pairs, if it passes through the noise false alarm identification tests as well as the astrophysical false alarm identification test.</small>
+
+#### Figure 6
+![Figure 6](https://arxiv.org/html/2612.12498v1/snr_scatter.png)
+
+图6：在本图中，我们展示了透镜事件对（左图）和未透镜选中事件对（右图）的互相关信噪比作为事件对中事件的网络匹配滤波信噪比的函数。
+
+<small>Figure 6: In this figure, we show the cross-correlation SNR of the lensed event pairs (left panel) and of the unlensed selected event pairs (right panel) as a function of the network matched-filter SNR of the events in the pair.</small>
 
 </details>

@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-15T05:46:39.136513Z",
+  "input_count": 70,
+  "selected_count": 5,
+  "archived_count": 65,
+  "mandatory_count": 1,
+  "limit": -1,
+  "minimum_score": 35,
+  "estimated_ai_calls_saved": 130,
+  "selected_ids": [
+    "2612.01542",
+    "2612.00145",
+    "2612.02330",
+    "2612.01786",
+    "2612.00156"
+  ]
+}

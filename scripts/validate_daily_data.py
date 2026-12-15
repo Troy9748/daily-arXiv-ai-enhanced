@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 import json
+from datetime import timedelta
 from pathlib import Path
 
 
@@ -28,6 +29,23 @@ def validate(path: Path) -> int:
     if count == 0:
         raise ValueError(f"{path} contains no records")
     return count
+
+
+def missing_weekdays(today, language, directory=Path("data")):
+    missing = []
+    for offset in range(7):
+        day = today - timedelta(days=offset)
+        if day.weekday() >= 5:
+            continue
+        try:
+            validate(directory / f"{day}.jsonl")
+            validate(directory / f"{day}_AI_enhanced_{language}.jsonl")
+            if (directory / f"{day}.md").stat().st_size:
+                continue
+        except (ValueError, FileNotFoundError):
+            pass
+        missing.append(day.isoformat())
+    return missing
 
 
 def main() -> None:

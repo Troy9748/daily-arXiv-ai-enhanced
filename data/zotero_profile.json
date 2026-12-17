@@ -9,75 +9,75 @@
     },
     {
       "term": "strong gravitational",
-      "weight": 2493.0
+      "weight": 2490.0
     },
     {
       "term": "lensing",
-      "weight": 2383.4
+      "weight": 2363.0
     },
     {
       "term": "lensed",
-      "weight": 2061.25
+      "weight": 2048.5
     },
     {
       "term": "dark matter",
-      "weight": 2024.0
+      "weight": 2015.0
     },
     {
       "term": "strong gravitational lensing",
-      "weight": 1856.4
+      "weight": 1818.6
     },
     {
       "term": "magnetic fields",
-      "weight": 1831.0
+      "weight": 1771.0
     },
     {
       "term": "strong gravitational lenses",
-      "weight": 1626.8
+      "weight": 1660.4
     },
     {
       "term": "magnetic",
-      "weight": 1559.75
+      "weight": 1508.75
     },
     {
       "term": "strongly lensed",
-      "weight": 1512.0
+      "weight": 1491.0
     },
     {
       "term": "euclid",
-      "weight": 1336.2
+      "weight": 1463.7
+    },
+    {
+      "term": "lens",
+      "weight": 1354.9
     },
     {
       "term": "gravitational lensing",
-      "weight": 1326.0
+      "weight": 1299.0
     },
     {
-      "term": "cosmic time",
-      "weight": 1263.0
+      "term": "dust",
+      "weight": 1290.3
     },
     {
       "term": "dark matter subhalo",
       "weight": 1260.0
     },
     {
-      "term": "dust",
-      "weight": 1259.7
+      "term": "gravitational lenses",
+      "weight": 1240.0
     },
     {
       "term": "strong lensing",
-      "weight": 1246.0
+      "weight": 1225.0
     },
     {
-      "term": "gravitational lenses",
-      "weight": 1204.0
-    },
-    {
-      "term": "lens",
-      "weight": 1191.7
+      "term": "cosmic time",
+      "weight": 1221.0
     },
     {
       "term": "dense gas",
-      "weight": 945.0
+      "weight": 918.0
     },
     {
       "term": "matter subhalo",
@@ -85,294 +85,230 @@
     },
     {
       "term": "cosmic noon",
-      "weight": 897.0
-    },
-    {
-      "term": "ordered magnetic fields",
-      "weight": 882.0
+      "weight": 876.0
     },
     {
       "term": "massive main-sequence galaxy",
-      "weight": 882.0
+      "weight": 856.8
+    },
+    {
+      "term": "ordered magnetic fields",
+      "weight": 852.6
     },
     {
       "term": "molecular gas",
-      "weight": 834.0
-    },
-    {
-      "term": "lack evidence shocks",
-      "weight": 781.2
-    },
-    {
-      "term": "magnetic fields around",
-      "weight": 781.2
-    },
-    {
-      "term": "fields around galaxies",
-      "weight": 781.2
-    },
-    {
-      "term": "detection dark matter",
-      "weight": 760.2
-    },
-    {
-      "term": "evidence shocks",
-      "weight": 744.0
-    },
-    {
-      "term": "detection dense gas",
-      "weight": 735.0
-    },
-    {
-      "term": "dense gas massive",
-      "weight": 735.0
-    },
-    {
-      "term": "gas massive main-sequence",
-      "weight": 735.0
-    },
-    {
-      "term": "main-sequence galaxy cosmic",
-      "weight": 735.0
-    },
-    {
-      "term": "galaxy cosmic noon",
-      "weight": 735.0
+      "weight": 816.0
     },
     {
       "term": "strong lenses",
-      "weight": 733.0
+      "weight": 775.0
+    },
+    {
+      "term": "detection dark matter",
+      "weight": 756.0
+    },
+    {
+      "term": "lack evidence shocks",
+      "weight": 756.0
+    },
+    {
+      "term": "magnetic fields around",
+      "weight": 756.0
+    },
+    {
+      "term": "fields around galaxies",
+      "weight": 756.0
+    },
+    {
+      "term": "evidence shocks",
+      "weight": 720.0
+    },
+    {
+      "term": "detection dense gas",
+      "weight": 714.0
+    },
+    {
+      "term": "dense gas massive",
+      "weight": 714.0
+    },
+    {
+      "term": "gas massive main-sequence",
+      "weight": 714.0
+    },
+    {
+      "term": "main-sequence galaxy cosmic",
+      "weight": 714.0
+    },
+    {
+      "term": "galaxy cosmic noon",
+      "weight": 714.0
     },
     {
       "term": "molecular",
-      "weight": 708.9
-    },
-    {
-      "term": "resolving molecular gas",
-      "weight": 672.0
-    },
-    {
-      "term": "molecular gas emission",
-      "weight": 672.0
-    },
-    {
-      "term": "gas emission starburst",
-      "weight": 672.0
-    },
-    {
-      "term": "emission starburst galaxies",
-      "weight": 672.0
-    },
-    {
-      "term": "starburst galaxies spt0125-47",
-      "weight": 672.0
-    },
-    {
-      "term": "galaxies spt0125-47 spt",
-      "weight": 672.0
-    },
-    {
-      "term": "lack evidence",
-      "weight": 654.0
-    },
-    {
-      "term": "gravitational lensing euclid",
-      "weight": 651.0
-    },
-    {
-      "term": "cosmology strong gravitational",
-      "weight": 651.0
-    },
-    {
-      "term": "leggos shocking lack",
-      "weight": 651.0
-    },
-    {
-      "term": "shocking lack evidence",
-      "weight": 651.0
-    },
-    {
-      "term": "evidence shocks sub-kiloparsec",
-      "weight": 651.0
-    },
-    {
-      "term": "shocks sub-kiloparsec scales",
-      "weight": 651.0
-    },
-    {
-      "term": "what scales does",
-      "weight": 651.0
-    },
-    {
-      "term": "scales does strong",
-      "weight": 651.0
-    },
-    {
-      "term": "does strong lensing",
-      "weight": 651.0
-    },
-    {
-      "term": "strong lensing robustly",
-      "weight": 651.0
-    },
-    {
-      "term": "lensing robustly constrain",
-      "weight": 651.0
-    },
-    {
-      "term": "robustly constrain mass",
-      "weight": 651.0
-    },
-    {
-      "term": "constrain mass profile",
-      "weight": 651.0
-    },
-    {
-      "term": "mass profile low-mass",
-      "weight": 651.0
-    },
-    {
-      "term": "profile low-mass perturbers",
-      "weight": 651.0
-    },
-    {
-      "term": "galaxy-lrd strong lenses",
-      "weight": 651.0
-    },
-    {
-      "term": "strong lenses missing",
-      "weight": 651.0
-    },
-    {
-      "term": "lenses missing population",
-      "weight": 651.0
-    },
-    {
-      "term": "probing magnetic fields",
-      "weight": 651.0
-    },
-    {
-      "term": "around galaxies near",
-      "weight": 651.0
-    },
-    {
-      "term": "galaxies near far",
-      "weight": 651.0
-    },
-    {
-      "term": "pilot sample planck-selected",
-      "weight": 651.0
-    },
-    {
-      "term": "sample planck-selected strongly",
-      "weight": 651.0
-    },
-    {
-      "term": "planck-selected strongly lensed",
-      "weight": 651.0
-    },
-    {
-      "term": "strongly lensed sub-mm",
-      "weight": 651.0
-    },
-    {
-      "term": "lensed sub-mm galaxies",
-      "weight": 651.0
-    },
-    {
-      "term": "sub-mm galaxies noema",
-      "weight": 651.0
-    },
-    {
-      "term": "galaxies noema observations",
-      "weight": 651.0
-    },
-    {
-      "term": "noema observations physical",
-      "weight": 651.0
-    },
-    {
-      "term": "observations physical characterisation",
-      "weight": 651.0
+      "weight": 693.6
     },
     {
       "term": "dust average galaxy",
-      "weight": 651.0
+      "weight": 672.0
     },
     {
       "term": "average galaxy attenuation",
-      "weight": 651.0
+      "weight": 672.0
     },
     {
       "term": "galaxy attenuation emission",
-      "weight": 651.0
+      "weight": 672.0
     },
     {
       "term": "attenuation emission opacity",
+      "weight": 672.0
+    },
+    {
+      "term": "resolving molecular gas",
       "weight": 651.0
     },
     {
-      "term": "tracing small-scale structure",
+      "term": "molecular gas emission",
+      "weight": 651.0
+    },
+    {
+      "term": "gas emission starburst",
+      "weight": 651.0
+    },
+    {
+      "term": "emission starburst galaxies",
+      "weight": 651.0
+    },
+    {
+      "term": "starburst galaxies spt0125-47",
+      "weight": 651.0
+    },
+    {
+      "term": "galaxies spt0125-47 spt",
+      "weight": 651.0
+    },
+    {
+      "term": "lack evidence",
+      "weight": 633.0
+    },
+    {
+      "term": "gravitational lensing euclid",
       "weight": 630.0
     },
     {
-      "term": "small-scale structure formation",
+      "term": "cosmology strong gravitational",
       "weight": 630.0
     },
     {
-      "term": "structure formation cosmic",
+      "term": "leggos shocking lack",
       "weight": 630.0
     },
     {
-      "term": "formation cosmic time",
+      "term": "shocking lack evidence",
       "weight": 630.0
     },
     {
-      "term": "cosmic time strong",
+      "term": "evidence shocks sub-kiloparsec",
       "weight": 630.0
     },
     {
-      "term": "time strong gravitational",
+      "term": "shocks sub-kiloparsec scales",
       "weight": 630.0
     },
     {
-      "term": "gravitational lensing case",
+      "term": "what scales does",
       "weight": 630.0
     },
     {
-      "term": "lensing case next-generation",
+      "term": "scales does strong",
       "weight": 630.0
     },
     {
-      "term": "case next-generation sub-millimetre",
+      "term": "does strong lensing",
       "weight": 630.0
     },
     {
-      "term": "next-generation sub-millimetre millimetre",
+      "term": "strong lensing robustly",
       "weight": 630.0
     },
     {
-      "term": "sub-millimetre millimetre interferometer",
+      "term": "lensing robustly constrain",
       "weight": 630.0
     },
     {
-      "term": "ordered magnetic",
+      "term": "robustly constrain mass",
       "weight": 630.0
     },
     {
-      "term": "probing ordered magnetic",
+      "term": "constrain mass profile",
       "weight": 630.0
     },
     {
-      "term": "magnetic fields galaxies",
+      "term": "mass profile low-mass",
       "weight": 630.0
     },
     {
-      "term": "fields galaxies cosmic",
+      "term": "profile low-mass perturbers",
       "weight": 630.0
     },
     {
-      "term": "galaxies cosmic time",
+      "term": "galaxy-lrd strong lenses",
+      "weight": 630.0
+    },
+    {
+      "term": "strong lenses missing",
+      "weight": 630.0
+    },
+    {
+      "term": "lenses missing population",
+      "weight": 630.0
+    },
+    {
+      "term": "probing magnetic fields",
+      "weight": 630.0
+    },
+    {
+      "term": "around galaxies near",
+      "weight": 630.0
+    },
+    {
+      "term": "galaxies near far",
+      "weight": 630.0
+    },
+    {
+      "term": "pilot sample planck-selected",
+      "weight": 630.0
+    },
+    {
+      "term": "sample planck-selected strongly",
+      "weight": 630.0
+    },
+    {
+      "term": "planck-selected strongly lensed",
+      "weight": 630.0
+    },
+    {
+      "term": "strongly lensed sub-mm",
+      "weight": 630.0
+    },
+    {
+      "term": "lensed sub-mm galaxies",
+      "weight": 630.0
+    },
+    {
+      "term": "sub-mm galaxies noema",
+      "weight": 630.0
+    },
+    {
+      "term": "galaxies noema observations",
+      "weight": 630.0
+    },
+    {
+      "term": "noema observations physical",
+      "weight": 630.0
+    },
+    {
+      "term": "observations physical characterisation",
       "weight": 630.0
     },
     {
@@ -433,11 +369,83 @@
     },
     {
       "term": "massive main-sequence",
-      "weight": 630.0
+      "weight": 612.0
     },
     {
       "term": "main-sequence galaxy",
-      "weight": 630.0
+      "weight": 612.0
+    },
+    {
+      "term": "euclid data release",
+      "weight": 611.8
+    },
+    {
+      "term": "data release dr1",
+      "weight": 611.8
+    },
+    {
+      "term": "tracing small-scale structure",
+      "weight": 609.0
+    },
+    {
+      "term": "small-scale structure formation",
+      "weight": 609.0
+    },
+    {
+      "term": "structure formation cosmic",
+      "weight": 609.0
+    },
+    {
+      "term": "formation cosmic time",
+      "weight": 609.0
+    },
+    {
+      "term": "cosmic time strong",
+      "weight": 609.0
+    },
+    {
+      "term": "time strong gravitational",
+      "weight": 609.0
+    },
+    {
+      "term": "gravitational lensing case",
+      "weight": 609.0
+    },
+    {
+      "term": "lensing case next-generation",
+      "weight": 609.0
+    },
+    {
+      "term": "case next-generation sub-millimetre",
+      "weight": 609.0
+    },
+    {
+      "term": "next-generation sub-millimetre millimetre",
+      "weight": 609.0
+    },
+    {
+      "term": "sub-millimetre millimetre interferometer",
+      "weight": 609.0
+    },
+    {
+      "term": "ordered magnetic",
+      "weight": 609.0
+    },
+    {
+      "term": "probing ordered magnetic",
+      "weight": 609.0
+    },
+    {
+      "term": "magnetic fields galaxies",
+      "weight": 609.0
+    },
+    {
+      "term": "fields galaxies cosmic",
+      "weight": 609.0
+    },
+    {
+      "term": "galaxies cosmic time",
+      "weight": 609.0
     },
     {
       "term": "noema3d resolving radial",
@@ -469,31 +477,31 @@
     },
     {
       "term": "starburst",
-      "weight": 586.5
+      "weight": 568.65
     },
     {
       "term": "starburst galaxies",
-      "weight": 585.0
+      "weight": 567.0
     },
     {
       "term": "galaxies spt0125-47",
-      "weight": 576.0
-    },
-    {
-      "term": "fields around",
       "weight": 558.0
     },
     {
-      "term": "around galaxies",
-      "weight": 558.0
-    },
-    {
-      "term": "formation cosmic",
-      "weight": 555.0
+      "term": "data release",
+      "weight": 554.0
     },
     {
       "term": "detection dark",
-      "weight": 543.0
+      "weight": 540.0
+    },
+    {
+      "term": "fields around",
+      "weight": 540.0
+    },
+    {
+      "term": "around galaxies",
+      "weight": 540.0
     },
     {
       "term": "machine learning",
@@ -504,63 +512,55 @@
       "weight": 540.0
     },
     {
-      "term": "detection dense",
-      "weight": 525.0
+      "term": "formation cosmic",
+      "weight": 537.0
     },
     {
-      "term": "gas massive",
-      "weight": 525.0
-    },
-    {
-      "term": "galaxy cosmic",
-      "weight": 525.0
+      "term": "euclid data",
+      "weight": 527.0
     },
     {
       "term": "disk galaxies",
       "weight": 522.0
     },
     {
-      "term": "resolving molecular",
+      "term": "detection dense",
+      "weight": 510.0
+    },
+    {
+      "term": "gas massive",
+      "weight": 510.0
+    },
+    {
+      "term": "galaxy cosmic",
+      "weight": 510.0
+    },
+    {
+      "term": "dust average",
       "weight": 480.0
+    },
+    {
+      "term": "average galaxy",
+      "weight": 480.0
+    },
+    {
+      "term": "galaxy attenuation",
+      "weight": 480.0
+    },
+    {
+      "term": "attenuation emission",
+      "weight": 480.0
+    },
+    {
+      "term": "emission opacity",
+      "weight": 480.0
+    },
+    {
+      "term": "resolving molecular",
+      "weight": 465.0
     },
     {
       "term": "gas emission",
-      "weight": 480.0
-    },
-    {
-      "term": "emission starburst",
-      "weight": 480.0
-    },
-    {
-      "term": "spt0125-47 spt",
-      "weight": 480.0
-    },
-    {
-      "term": "euclid data release",
-      "weight": 477.4
-    },
-    {
-      "term": "data release dr1",
-      "weight": 477.4
-    },
-    {
-      "term": "lensing euclid",
-      "weight": 465.0
-    },
-    {
-      "term": "cosmology strong",
-      "weight": 465.0
-    },
-    {
-      "term": "leggos shocking",
-      "weight": 465.0
-    },
-    {
-      "term": "shocking lack",
-      "weight": 465.0
-    },
-    {
-      "term": "shocks sub-kiloparsec",
       "weight": 465.0
     }
   ],
@@ -568,806 +568,806 @@
   "authors": [
     {
       "name": "daizhong liu",
-      "weight": 298.875,
+      "weight": 303.262,
       "count": 285.0
     },
     {
       "name": "jianhang chen",
-      "weight": 297.525,
-      "count": 282.0
+      "weight": 293.512,
+      "count": 276.0
     },
     {
       "name": "simona vegetti",
-      "weight": 291.337,
-      "count": 273.0
+      "weight": 281.887,
+      "count": 264.0
     },
     {
       "name": "jean-baptiste jolly",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "reinhard genzel",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "natascha m förster schreiber",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "stavros pastras",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "giulia tozzi",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "ric davies",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "frank eisenhauer",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "juan manuel espejo salcedo",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "minju m lee",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "dieter lutz",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "giovanni mazzolari",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "claudia pulsoni",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "alvio renzini",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "hannah übler",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
+    },
+    {
+      "name": "richard massey",
+      "weight": 197.588,
+      "count": 186.0
     },
     {
       "name": "andreas l faisst",
-      "weight": 194.025,
-      "count": 183.0
-    },
-    {
-      "name": "rosita paladino",
-      "weight": 194.625,
+      "weight": 196.125,
       "count": 183.0
     },
     {
       "name": "simon dye",
-      "weight": 193.575,
-      "count": 183.0
-    },
-    {
-      "name": "richard massey",
-      "weight": 192.375,
-      "count": 183.0
+      "weight": 190.312,
+      "count": 180.0
     },
     {
       "name": "aristeidis amvrosiadis",
-      "weight": 191.175,
-      "count": 180.0
-    },
-    {
-      "name": "dieu d nguyen",
-      "weight": 192.675,
-      "count": 180.0
+      "weight": 187.988,
+      "count": 177.0
     },
     {
       "name": "james w nightingale",
-      "weight": 191.175,
-      "count": 180.0
+      "weight": 187.988,
+      "count": 177.0
     },
     {
-      "name": "françoise combes",
+      "name": "rosita paladino",
       "weight": 188.325,
       "count": 177.0
     },
     {
+      "name": "françoise combes",
+      "weight": 185.1,
+      "count": 174.0
+    },
+    {
+      "name": "dieu d nguyen",
+      "weight": 186.375,
+      "count": 174.0
+    },
+    {
       "name": "pierre cox",
-      "weight": 188.175,
-      "count": 177.0
+      "weight": 184.95,
+      "count": 174.0
     },
     {
       "name": "rodrigo herrera camus",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "lilian l lee",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "sebastián arriagada-neira",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "capucine barfety",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "linda tacconi",
-      "weight": 109.35,
-      "count": 105.0
-    },
-    {
-      "name": "k kade",
-      "weight": 100.463,
-      "count": 96.0
-    },
-    {
-      "name": "m bredberg",
-      "weight": 100.463,
-      "count": 96.0
-    },
-    {
-      "name": "k knudsen",
-      "weight": 100.463,
-      "count": 96.0
-    },
-    {
-      "name": "s könig",
-      "weight": 100.463,
-      "count": 96.0
-    },
-    {
-      "name": "g drouart",
-      "weight": 100.463,
-      "count": 96.0
-    },
-    {
-      "name": "a b romeo",
-      "weight": 100.463,
-      "count": 96.0
-    },
-    {
-      "name": "t j l c bakx",
-      "weight": 100.463,
-      "count": 96.0
-    },
-    {
-      "name": "alessandro sonnenfeld",
-      "weight": 99.112,
-      "count": 93.0
-    },
-    {
-      "name": "tommaso treu",
-      "weight": 98.963,
-      "count": 93.0
-    },
-    {
-      "name": "nikko j cleri",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "taylor a hutchison",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "brian welch",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "gourav khullar",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "matthew b bayliss",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "håkon dahle",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "michael florian",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "michael d gladders",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "connor luettgenau",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "rion oh",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "jane r rigby",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "t emil rivera-thorsen",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "julissa sarmiento",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "keren sharon",
-      "weight": 98.812,
-      "count": 93.0
-    },
-    {
-      "name": "maryam tajalli",
-      "weight": 98.662,
-      "count": 93.0
-    },
-    {
-      "name": "zizhao he",
-      "weight": 98.513,
-      "count": 93.0
-    },
-    {
-      "name": "nan li",
-      "weight": 98.513,
-      "count": 93.0
-    },
-    {
-      "name": "xinzhong er",
-      "weight": 98.513,
-      "count": 93.0
-    },
-    {
-      "name": "fuwen shu",
-      "weight": 98.513,
-      "count": 93.0
-    },
-    {
-      "name": "s a mao",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "rainer beck",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "aritra basu",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "lerato baidoo",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "andrea bracco",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "ralf-jürgen dettmar",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "volker hessen",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "cathy horellou",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "timea o kovacs",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "kohei kurahara",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "yu-qing lou",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "yik ki ma",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "rikuto omae",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "amit seta",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "fatemeh tabatabaei",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "theresa wiegert",
-      "weight": 98.362,
-      "count": 93.0
-    },
-    {
-      "name": "leonardo trobbiani",
-      "weight": 98.213,
-      "count": 93.0
-    },
-    {
-      "name": "matteo bonato",
-      "weight": 98.213,
-      "count": 93.0
-    },
-    {
-      "name": "ivano baronchelli",
-      "weight": 98.213,
-      "count": 93.0
-    },
-    {
-      "name": "gianfranco de zotti",
-      "weight": 98.213,
-      "count": 93.0
-    },
-    {
-      "name": "mattia negrello",
-      "weight": 98.213,
-      "count": 93.0
-    },
-    {
-      "name": "marika giulietti",
-      "weight": 98.213,
-      "count": 93.0
-    },
-    {
-      "name": "cristian vignali",
-      "weight": 98.213,
-      "count": 93.0
-    },
-    {
-      "name": "marcella massardi",
-      "weight": 98.213,
-      "count": 93.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "caitlin m casey",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "hollis b akins",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "andrew j battisti",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "jed mckinney",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "ezequiel treister",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "jorge a zavala",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "hiddo algera",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "manuel aravena",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "yingjie cheng",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "nicole e drakos",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "maximilien franco",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "seiji fujimoto",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "ghassem gozaliasl",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "ali hadi",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "santosh harish",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "michaela hirschmann",
-      "weight": 97.612,
-      "count": 93.0
+      "weight": 102.862,
+      "count": 96.0
     },
     {
       "name": "olivier ilbert",
-      "weight": 97.612,
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "kohei inayoshi",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "jeyhan s kartaltepe",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "anton m koekemoer",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "claudia del p lagos",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "erini lambrides",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "ronaldo laishram",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "arianna s long",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "georgios e magdis",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "sinclaire m manning",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "crystal l martin",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "felix martinez",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "jacqueline e mccleary",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "henry joy mccracken",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "lauro moscardini",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "desika narayanan",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "louise paquereau",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "jason rhodes",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "brant e robertson",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "rasha m samir",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "claudia scarlata",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "marko shuntov",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "laura sommovigo",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "aswin p vijayan",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "wuji wang",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "can xu",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "dhruv zimmerman",
+      "weight": 102.862,
+      "count": 96.0
+    },
+    {
+      "name": "k kade",
+      "weight": 99.713,
       "count": 93.0
+    },
+    {
+      "name": "m bredberg",
+      "weight": 99.713,
+      "count": 93.0
+    },
+    {
+      "name": "k knudsen",
+      "weight": 99.713,
+      "count": 93.0
+    },
+    {
+      "name": "s könig",
+      "weight": 99.713,
+      "count": 93.0
+    },
+    {
+      "name": "g drouart",
+      "weight": 99.713,
+      "count": 93.0
+    },
+    {
+      "name": "a b romeo",
+      "weight": 99.713,
+      "count": 93.0
+    },
+    {
+      "name": "t j l c bakx",
+      "weight": 99.713,
+      "count": 93.0
+    },
+    {
+      "name": "alessandro sonnenfeld",
+      "weight": 95.963,
+      "count": 90.0
+    },
+    {
+      "name": "tommaso treu",
+      "weight": 95.812,
+      "count": 90.0
+    },
+    {
+      "name": "nikko j cleri",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "taylor a hutchison",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "brian welch",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "gourav khullar",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "matthew b bayliss",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "håkon dahle",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "michael florian",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "michael d gladders",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "connor luettgenau",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "rion oh",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "jane r rigby",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "t emil rivera-thorsen",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "julissa sarmiento",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "keren sharon",
+      "weight": 95.662,
+      "count": 90.0
+    },
+    {
+      "name": "maryam tajalli",
+      "weight": 95.513,
+      "count": 90.0
+    },
+    {
+      "name": "zizhao he",
+      "weight": 95.362,
+      "count": 90.0
+    },
+    {
+      "name": "nan li",
+      "weight": 95.362,
+      "count": 90.0
     }
   ],
   "core_authors": [
     {
       "name": "daizhong liu",
-      "weight": 298.875,
+      "weight": 303.262,
       "count": 285.0
     },
     {
       "name": "jianhang chen",
-      "weight": 297.525,
-      "count": 282.0
+      "weight": 293.512,
+      "count": 276.0
     },
     {
       "name": "simona vegetti",
-      "weight": 291.337,
-      "count": 273.0
+      "weight": 281.887,
+      "count": 264.0
     },
     {
       "name": "jean-baptiste jolly",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "reinhard genzel",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "natascha m förster schreiber",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "stavros pastras",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "giulia tozzi",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "ric davies",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "frank eisenhauer",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "juan manuel espejo salcedo",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "minju m lee",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "dieter lutz",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "giovanni mazzolari",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "claudia pulsoni",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "alvio renzini",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
     },
     {
       "name": "hannah übler",
-      "weight": 201.262,
-      "count": 192.0
+      "weight": 200.4,
+      "count": 189.0
+    },
+    {
+      "name": "richard massey",
+      "weight": 197.588,
+      "count": 186.0
     },
     {
       "name": "andreas l faisst",
-      "weight": 194.025,
-      "count": 183.0
-    },
-    {
-      "name": "rosita paladino",
-      "weight": 194.625,
+      "weight": 196.125,
       "count": 183.0
     },
     {
       "name": "simon dye",
-      "weight": 193.575,
-      "count": 183.0
-    },
-    {
-      "name": "richard massey",
-      "weight": 192.375,
-      "count": 183.0
+      "weight": 190.312,
+      "count": 180.0
     },
     {
       "name": "aristeidis amvrosiadis",
-      "weight": 191.175,
-      "count": 180.0
-    },
-    {
-      "name": "dieu d nguyen",
-      "weight": 192.675,
-      "count": 180.0
+      "weight": 187.988,
+      "count": 177.0
     },
     {
       "name": "james w nightingale",
-      "weight": 191.175,
-      "count": 180.0
+      "weight": 187.988,
+      "count": 177.0
     },
     {
-      "name": "françoise combes",
+      "name": "rosita paladino",
       "weight": 188.325,
       "count": 177.0
     },
     {
+      "name": "françoise combes",
+      "weight": 185.1,
+      "count": 174.0
+    },
+    {
+      "name": "dieu d nguyen",
+      "weight": 186.375,
+      "count": 174.0
+    },
+    {
       "name": "pierre cox",
-      "weight": 188.175,
-      "count": 177.0
+      "weight": 184.95,
+      "count": 174.0
     },
     {
       "name": "rodrigo herrera camus",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "lilian l lee",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "sebastián arriagada-neira",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "capucine barfety",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
       "name": "linda tacconi",
-      "weight": 109.35,
-      "count": 105.0
+      "weight": 108.562,
+      "count": 102.0
     },
     {
-      "name": "k kade",
-      "weight": 100.463,
+      "name": "caitlin m casey",
+      "weight": 102.862,
       "count": 96.0
     },
     {
-      "name": "m bredberg",
-      "weight": 100.463,
+      "name": "hollis b akins",
+      "weight": 102.862,
       "count": 96.0
     },
     {
-      "name": "k knudsen",
-      "weight": 100.463,
+      "name": "andrew j battisti",
+      "weight": 102.862,
       "count": 96.0
     },
     {
-      "name": "s könig",
-      "weight": 100.463,
+      "name": "jed mckinney",
+      "weight": 102.862,
       "count": 96.0
     },
     {
-      "name": "g drouart",
-      "weight": 100.463,
+      "name": "ezequiel treister",
+      "weight": 102.862,
       "count": 96.0
     },
     {
-      "name": "a b romeo",
-      "weight": 100.463,
+      "name": "jorge a zavala",
+      "weight": 102.862,
       "count": 96.0
     },
     {
-      "name": "t j l c bakx",
-      "weight": 100.463,
+      "name": "hiddo algera",
+      "weight": 102.862,
       "count": 96.0
     },
     {
-      "name": "alessandro sonnenfeld",
-      "weight": 99.112,
-      "count": 93.0
+      "name": "manuel aravena",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "tommaso treu",
-      "weight": 98.963,
-      "count": 93.0
+      "name": "yingjie cheng",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "nikko j cleri",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "nicole e drakos",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "taylor a hutchison",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "maximilien franco",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "brian welch",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "seiji fujimoto",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "gourav khullar",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "ghassem gozaliasl",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "matthew b bayliss",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "ali hadi",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "håkon dahle",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "santosh harish",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "michael florian",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "michaela hirschmann",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "michael d gladders",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "olivier ilbert",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "connor luettgenau",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "kohei inayoshi",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "rion oh",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "jeyhan s kartaltepe",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "jane r rigby",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "anton m koekemoer",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "t emil rivera-thorsen",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "claudia del p lagos",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "julissa sarmiento",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "erini lambrides",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "keren sharon",
-      "weight": 98.812,
-      "count": 93.0
+      "name": "ronaldo laishram",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "maryam tajalli",
-      "weight": 98.662,
-      "count": 93.0
+      "name": "arianna s long",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "zizhao he",
-      "weight": 98.513,
-      "count": 93.0
+      "name": "georgios e magdis",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "nan li",
-      "weight": 98.513,
-      "count": 93.0
+      "name": "sinclaire m manning",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "xinzhong er",
-      "weight": 98.513,
-      "count": 93.0
+      "name": "crystal l martin",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "fuwen shu",
-      "weight": 98.513,
-      "count": 93.0
+      "name": "felix martinez",
+      "weight": 102.862,
+      "count": 96.0
     },
     {
-      "name": "s a mao",
-      "weight": 98.362,
-      "count": 93.0
+      "name": "jacqueline e mccleary",
+      "weight": 102.862,
+      "count": 96.0
     }
   ],
-  "summary": "Interest profile inferred from Zotero papers. Top topics: daily_arxiv, strong gravitational, lensing, lensed, dark matter, strong gravitational lensing, magnetic fields, strong gravitational lenses, magnetic, strongly lensed, euclid, gravitational lensing. Core authors: daizhong liu, jianhang chen, simona vegetti, jean-baptiste jolly, reinhard genzel, natascha m förster schreiber, stavros pastras, giulia tozzi"
+  "summary": "Interest profile inferred from Zotero papers. Top topics: daily_arxiv, strong gravitational, lensing, lensed, dark matter, strong gravitational lensing, magnetic fields, strong gravitational lenses, magnetic, strongly lensed, euclid, lens. Core authors: daizhong liu, jianhang chen, simona vegetti, jean-baptiste jolly, reinhard genzel, natascha m förster schreiber, stavros pastras, giulia tozzi"
 }

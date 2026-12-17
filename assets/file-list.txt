@@ -517,6 +517,8 @@
 2026-12-15_AI_enhanced_Chinese.jsonl
 2026-12-16.jsonl
 2026-12-16_AI_enhanced_Chinese.jsonl
+2026-12-17.jsonl
+2026-12-17_AI_enhanced_Chinese.jsonl
 llm_recommendation_cache.jsonl
 paper_artifact_cache.jsonl
 top_100_AI_enhanced.jsonl
